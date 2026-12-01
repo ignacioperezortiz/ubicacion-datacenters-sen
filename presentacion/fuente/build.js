@@ -264,8 +264,6 @@ function grafico(s, g, x, y, w, h) {
       const L = redondo(hi * 1.35); Object.assign(o, { valAxisMinVal: 0, valAxisMaxVal: L, valAxisMajorUnit: L / 3 });
     }
   }
-  if (g.paso) o.valAxisMajorUnit = g.paso;   // distancia entre marcas del eje de valores
-  if (g.borde) o.dataBorder = { pt: 0.75, color: "FFFFFF" };   // filete blanco entre segmentos apilados
   if (g.etiquetas_datos) {
     Object.assign(o, { showValue: true, dataLabelFontSize: 9, dataLabelFontFace: "+mn-lt", dataLabelFormatCode: fmt,
       dataLabelPosition: apil ? "ctr" : (tipo === pres.charts.LINE ? "t" : "outEnd"),
@@ -538,21 +536,14 @@ K.literatura.forEach((lam) => {
     `Componentes del costo total ${PER[0]}–${FIN} que minimiza Switch, millones de USD en valor presente ${CF.anio_base}`);
   const CT = CF.costos_tipo, nc = CT.columnas.length;
   const UBIC = { base: "proyectada", libre: "óptima", "": "–" };
-  // Izquierda: costo total por tipo de cada caso. Derecha: costo extra frente al caso sin data centers, por tipo.
-  // Mismas series y tonos en los dos gráficos; el total va en la etiqueta de cada barra.
-  const LEYENDA = { "Inversión: generación y almacenamiento": "Inversión en generación y almacenamiento", "O&M fijo: generación y almacenamiento": "O&M fijo",
-    "Transmisión: inversión y O&M fijo": "Transmisión", "Energía no suministrada": "Energía no suministrada" };
-  const TONOS = ["111111", "4D4D4D", "7F7F7F", "A6A6A6", "C8C8C8", "E3E3E3", "F2F2F2"];
-  const partes = CT.columnas.slice(0, nc - 1);
-  const etiqueta = (f, total) => `${f.escenario}${f.modo ? `, ${UBIC[f.modo]}` : ""} (${fnum(total)})`;
-  const cw = (W - 0.45) / 2, ch = 3.75;
-  grafico(s, { forma: "barras_apiladas", titulo: `Costo total por tipo (millones de USD, VP ${CF.anio_base})`, borde: true, colores: TONOS, paso: 4000,
-    etiquetas: CT.filas.map((f) => etiqueta(f, f.valores[nc - 1])),
-    series: partes.map((c, j) => ({ nombre: LEYENDA[c] || c, valores: CT.filas.map((f) => f.valores[j]) })) }, X0, YC - 0.1, cw, ch);
-  const conDC = CT.filas.slice(1), sinDC = CT.filas[0].valores;
-  grafico(s, { forma: "barras_apiladas", titulo: "Costo extra frente al sistema sin data centers, por tipo (millones de USD)", borde: true, colores: TONOS,
-    etiquetas: conDC.map((f) => etiqueta(f, f.valores[nc - 1] - sinDC[nc - 1])),
-    series: partes.map((c, j) => ({ nombre: LEYENDA[c] || c, valores: conDC.map((f) => f.valores[j] - sinDC[j]) })) }, X0 + cw + 0.45, YC - 0.1, cw, ch);
+  const wEsc = 1.5, wUb = 1.25, wNum = (W - wEsc - wUb) / nc;
+  const filas = CT.filas.map((f, k) => [
+    k === 0 || CT.filas[k - 1].escenario !== f.escenario ? f.escenario : "",
+    UBIC[f.modo],
+    ...f.valores.map((v, j) => ({ text: fnum(v), options: Object.assign({}, R, j === nc - 1 ? { bold: true } : {}) })),
+  ]);
+  acadTable(s, ["Escenario", "Ubicación", ...CT.columnas.map((c) => ({ text: c, options: R }))], filas,
+    { x: X0, y: YC - 0.05, w: W, colW: [wEsc, wUb, ...Array(nc).fill(wNum)], fontSize: 12, margin: [3, 6, 3, 6] });
   // Mensajes: qué explica el costo extra y qué cambia con la ubicación óptima
   const val = (e, m) => CT.filas.find((f) => f.escenario === e && f.modo === m).valores;
   const sin = CT.filas[0].valores, iT = nc - 1;
@@ -573,11 +564,10 @@ K.literatura.forEach((lam) => {
   tb(s, bullets([
     `El costo extra de los data centers es sobre todo inversión en generación y combustible: ${rango(parte, 0)} % del extra con la ubicación proyectada`,
     `Con la ubicación óptima bajan ${lista(bajan.map((c) => NOMBRE[c] || c))} en los cuatro escenarios${mixtos.length ? `; ${mixtos.map(frase).join("; ")}` : ""}`,
-  ], { size: 14, after: 6 }), { x: X0, y: 5.45, w: W, h: 0.95 });
-  fuenteLinea(s, "Entre paréntesis, el total. Switch suma inversión y O&M fijo de generación y almacenamiento en un componente; se separan con la anualidad de inversión y el O&M fijo de cada proyecto. La transmisión incluye la red existente. Elaboración propia.", X0, 6.4, W);
+  ], { size: 14, after: 6 }), { x: X0, y: 5.2, w: W, h: 1.15 });
+  fuenteLinea(s, "Switch suma inversión y O&M fijo de generación y almacenamiento en un componente; se separan con la anualidad de inversión y el O&M fijo de cada proyecto. La transmisión incluye la red existente. Elaboración propia.", X0, 6.4, W);
   s.addNotes("Componentes del objetivo de Switch (cost_components.csv): TotalGenFixedCosts (inversión + O&M fijo de generación y almacenamiento, separados aquí con GenCapitalRecovery y GenFixedOMCosts de gen_cap.csv), TxFixedCosts (transmisión, incluida la anualidad de la red existente), FuelCostsPerTP (combustible), GenVariableOMCostsInTP (O&M variable), EmissionsCosts (impuesto al CO₂) y UnservedLoadPenalty (energía no suministrada, cero en todos los casos). " +
-    "La inversión es la anualidad de lo construido dentro del horizonte; la flota existente y la real entran con inversión cero (costo hundido) y su O&M fijo. Proyectada = caso base; óptima = caso libre (el modelo elige la ubicación desde 2030). " +
-    "Cifras por caso (MMUSD, VP): " + CT.filas.map((f) => `${f.escenario}${f.modo ? " " + UBIC[f.modo] : ""}: ${f.valores.map((v, j) => `${CT.columnas[j].toLowerCase()} ${fnum(v)}`).join(", ")}`).join("; ") + ".");
+    "La inversión es la anualidad de lo construido dentro del horizonte; la flota existente y la real entran con inversión cero (costo hundido) y su O&M fijo. Proyectada = caso base; óptima = caso libre (el modelo elige la ubicación desde 2030).");
 }
 
 // ================================================================ 14. Resultados: de dónde sale el ahorro (pedido del profesor)

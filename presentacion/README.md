@@ -94,7 +94,7 @@ Después de cada cambio, corra `.\presentacion\fuente\construir.ps1` desde la ra
   - Los maestros (`PORTADA`, `CONTENIDO`) y el pie están en la sección «layouts». La regla de estilo es blanco y negro (ver «Reglas de estilo»).
 - **Tablas y gráficos de cada lámina** → bloques numerados de `fuente\build.js`, que empiezan con una línea `// ======… N. Título` (búsquelos como `==== 11. Resultados`). Las tablas usan `acadTable(s, encabezado, filas, opciones)`: cada fila es un arreglo de celdas, que son texto o `{ text, options }` (`options: R` alinea a la derecha) y admiten `$...$`. Los gráficos nativos usan `grafico()` o `s.addChart()`. Para agregar una fila:
   - Láminas 6–8 (formulación): las filas están escritas en el bloque; se agrega un arreglo más a la lista de filas de `acadTable`.
-  - Láminas 11, 14 y 16 (resultados) y el anexo «ubicación por zona»: las filas se arman desde `cifras.json` (`CF.escenarios`, `CF.costos_tipo`, `CF.ahorro_focos`, `CF.sens_capex_propio`, `CF.ubicacion_por_zona`, …). Una fila nueva es una cifra nueva: se agrega en `extraer_cifras.py` (ver «Cifras de casos y resultados») y luego en el `map` que arma las filas del bloque.
+  - Láminas 11, 13, 14 y 16 (resultados) y el anexo «ubicación por zona»: las filas se arman desde `cifras.json` (`CF.escenarios`, `CF.costos_tipo`, `CF.ahorro_focos`, `CF.sens_capex_propio`, `CF.ubicacion_por_zona`, …). Una fila nueva es una cifra nueva: se agrega en `extraer_cifras.py` (ver «Cifras de casos y resultados») y luego en el `map` que arma las filas del bloque.
   - Anexos: en el bloque `tabla` del `.js` (`filas`), o en su script si es `10_`, `15_`, `20_` o `30_`.
   - Cada fila ocupa unos 0,29–0,31 in (letra de 11–12 pt) y el área útil termina en y = 6,55 in; revise con `render.ps1` que la tabla no se salga de la lámina.
 - **Ecuaciones** → en cualquier texto de `build.js` o `contenido.js`, lo que va entre `$...$` es LaTeX y queda como ecuación nativa y editable.
@@ -103,7 +103,7 @@ Después de cada cambio, corra `.\presentacion\fuente\construir.ps1` desde la ra
 ### Imágenes y gráficos nativos
 
 - **Imágenes** (3): el logo, `graficos\diagrama_red.png` (lámina 9) y `graficos\mapa_dc.png` (lámina 12). Para cambiarlas, se edita su script de Python y se regenera.
-- **Gráficos nativos de PowerPoint** (13 en la versión actual, editables en PowerPoint): los de motivación (láminas 2 y 3, datos en `contenido.js`), los de escenarios de data centers (lámina 10), el de costo extra y ahorro (lámina 11), los de costos por tipo (lámina 13), los de expansión del sistema (lámina 15) y los del escenario propio con y sin CAPEX eólico +10 % (lámina 16). Los anexos pueden tener gráficos (bloque `grafico` de `FORMATO.md`), pero hoy no tienen. Se definen en `build.js` y en los `.js` de anexos.
+- **Gráficos nativos de PowerPoint** (11 en la versión actual, editables en PowerPoint): los de motivación (láminas 2 y 3, datos en `contenido.js`), los de escenarios de data centers (lámina 10), el de costo extra y ahorro (lámina 11), los de expansión del sistema (lámina 15) y los del escenario propio con y sin CAPEX eólico +10 % (lámina 16). Los anexos pueden tener gráficos (bloque `grafico` de `FORMATO.md`), pero hoy no tienen. Se definen en `build.js` y en los `.js` de anexos.
 - **Tablas**: todas son tablas nativas.
 
 ### Láminas de resultados (desde el 30-nov-2026)
@@ -112,7 +112,7 @@ Después de cada cambio, corra `.\presentacion\fuente\construir.ps1` desde la ra
 |---|---|---|
 | 11 | Costo extra y ahorro de ubicar bien | `extra_libre`, `ahorro`, `ahorro_pct_extra` |
 | 12 | Mapa de ubicación por región | `graficos\mapa_dc.png` |
-| 13 | Costos del sistema por tipo: dos gráficos de barras apiladas, costo total y costo extra frente al caso sin data centers, por componente del objetivo de Switch (inversión y O&M fijo separados) | `costos_tipo` |
+| 13 | Costos del sistema por tipo: tabla escenario × componente del objetivo de Switch, con inversión y O&M fijo separados | `costos_tipo` |
 | 14 | De dónde sale el ahorro, por foco | `ahorro_focos`, `cambio_capacidad` |
 | 15 | Expansión del sistema: cambio de capacidad y ahorro por tipo de costo | `cambio_capacidad`, `ahorro_componentes` |
 | 16 | Sensibilidades: costo extra y ahorro (referencia, CAPEX eólico +10 %, libre desde 2027) y escenario propio con y sin CAPEX +10 % | `sensibilidad`, `sens_capex_eolica_10`, `sens_capex_propio` |
