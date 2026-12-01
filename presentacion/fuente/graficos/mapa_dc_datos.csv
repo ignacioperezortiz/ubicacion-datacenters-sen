@@ -1,0 +1,29 @@
+escenario,modo,region,mw_medios,mw_capacidad
+PELP_E2,base,Metropolitana,213.860,427.720
+PELP_E2,base,Valparaíso,37.740,75.480
+PELP_E2,libre,Los Lagos,152.600,305.200
+PELP_E2,libre,Metropolitana,84.150,168.300
+PELP_E2,libre,Valparaíso,14.850,29.700
+CEN,base,Metropolitana,605.425,1210.850
+CEN,base,Valparaíso,72.402,144.804
+CEN,libre,Metropolitana,342.515,685.030
+CEN,libre,Los Lagos,296.175,592.350
+CEN,libre,Valparaíso,39.136,78.272
+PELP_N1,base,Antofagasta,675.000,1350.000
+PELP_N1,base,Metropolitana,213.860,427.720
+PELP_N1,base,Valparaíso,37.740,75.480
+PELP_N1,libre,Los Lagos,505.055,1010.110
+PELP_N1,libre,Antofagasta,225.000,450.000
+PELP_N1,libre,Metropolitana,84.150,168.300
+PELP_N1,libre,Los Ríos,48.881,97.762
+PELP_N1,libre,Araucanía,48.663,97.326
+PELP_N1,libre,Valparaíso,14.850,29.700
+PROPIO,base,Metropolitana,1723.209,3446.418
+PROPIO,base,Valparaíso,427.236,854.472
+PROPIO,libre,Los Lagos,862.753,1725.506
+PROPIO,libre,Araucanía,421.691,843.382
+PROPIO,libre,Metropolitana,406.533,813.066
+PROPIO,libre,Los Ríos,203.101,406.202
+PROPIO,libre,Antofagasta,148.168,296.336
+PROPIO,libre,Valparaíso,100.000,200.000
+PROPIO,libre,Biobío,8.198,16.396

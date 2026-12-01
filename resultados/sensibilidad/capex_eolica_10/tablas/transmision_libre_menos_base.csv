@@ -1,0 +1,91 @@
+escenario,corredor,nombre,orden,capacidad_existente_MW,ampliacion_maxima_MW,sin_dc_MW,base_MW,libre_MW,dif_MW,base_inversion_MMUSD,libre_inversion_MMUSD,dif_inversion_MMUSD,primer_periodo_base,primer_periodo_libre,dif_2025,dif_2027,dif_2030,dif_2033,sin_dc_en_tope,base_en_tope,libre_en_tope
+PELP_E2,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,5.5,0.0,99999.0,0.0,52.741,0.0,-52.741,0.0,0.0,-0.0,2033.0,,0.0,0.0,0.0,-52.741,False,False,False
+PELP_E2,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,6.0,0.0,99999.0,1896.915,1896.915,1896.915,-0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,29.592,0.0,-29.592,False,False,False
+PELP_E2,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,10.0,1500.0,500.0,500.0,500.0,500.0,0.0,30.86,30.86,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,10.0,525.0,500.0,137.611,140.172,137.611,-2.561,7.209,7.077,-0.132,2033.0,2033.0,0.0,0.0,0.0,-2.561,False,False,False
+PELP_E2,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,11.5,660.0,500.0,500.0,500.0,500.0,0.0,43.0,43.0,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,12.5,0.0,99999.0,2238.118,2238.118,2238.118,0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_E2,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,13.0,0.0,2000.0,2000.0,2000.0,2000.0,0.0,1251.2,1251.2,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,13.0,1500.0,500.0,500.0,500.0,500.0,0.0,27.835,27.835,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,14.5,0.0,99999.0,1313.815,1430.37,1410.854,-19.516,0.001,0.001,-0.0,2027.0,2027.0,0.0,-19.516,0.0,0.0,False,False,False
+PELP_E2,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,15.0,2090.0,500.0,500.0,500.0,500.0,0.0,28.5,28.5,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,16.5,2368.0,500.0,500.0,500.0,500.0,0.0,22.28,22.28,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,17.5,2375.0,500.0,460.087,460.087,460.087,0.0,31.925,31.925,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_E2,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,19.0,2500.0,500.0,500.0,500.0,500.0,0.0,66.805,66.805,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,20.5,1880.0,500.0,341.033,253.263,253.263,0.0,15.52,15.52,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_E2,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,22.5,4000.0,500.0,389.559,435.95,372.697,-63.252,58.443,49.964,-8.48,2033.0,2033.0,0.0,0.0,0.0,-63.252,False,False,False
+PELP_E2,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,25.0,3000.0,500.0,500.0,500.0,500.0,0.0,61.915,61.915,0.0,2033.0,2033.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,25.5,260.0,500.0,496.849,471.601,475.863,4.262,18.789,18.958,0.17,2027.0,2027.0,0.0,0.0,4.262,0.0,False,False,False
+PELP_E2,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,26.5,1540.0,500.0,500.0,500.0,500.0,0.0,18.46,18.46,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_E2,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,27.5,1290.0,500.0,250.605,327.029,250.605,-76.424,7.672,5.879,-1.793,2030.0,2033.0,0.0,0.0,-72.049,-4.375,False,False,False
+PELP_E2,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,28.5,483.0,1160.0,660.0,660.0,660.0,0.0,107.54,107.54,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_E2,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,29.5,805.0,500.0,57.523,63.246,17.464,-45.782,5.994,1.655,-4.339,2033.0,2033.0,0.0,0.0,0.0,-45.782,False,False,False
+PELP_E2,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,30.5,660.0,500.0,33.312,33.312,0.0,-33.312,1.716,0.0,-1.716,2030.0,,0.0,0.0,-33.312,0.0,False,False,False
+CEN,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,5.5,0.0,99999.0,0.0,402.29,65.575,-336.715,0.0,0.0,-0.0,2033.0,2033.0,0.0,0.0,0.0,-336.715,False,False,False
+CEN,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,6.0,0.0,99999.0,1896.915,1896.915,1896.915,-0.0,0.002,0.002,-0.0,2027.0,2027.0,0.0,-451.722,0.0,451.722,False,False,False
+CEN,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,10.0,1500.0,500.0,500.0,500.0,500.0,0.0,30.86,30.86,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,10.0,525.0,500.0,137.611,148.893,147.993,-0.9,7.658,7.611,-0.046,2033.0,2033.0,0.0,0.0,0.0,-0.9,False,False,False
+CEN,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,11.5,660.0,500.0,500.0,500.0,500.0,0.0,43.0,43.0,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,12.5,0.0,99999.0,2238.118,2238.118,2238.118,0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+CEN,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,13.0,0.0,2000.0,2000.0,2000.0,2000.0,0.0,1251.2,1251.2,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,13.0,1500.0,500.0,500.0,500.0,500.0,0.0,27.835,27.835,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,14.5,0.0,99999.0,1313.815,1458.836,1471.123,12.287,0.001,0.001,0.0,2027.0,2027.0,0.0,12.287,0.0,0.0,False,False,False
+CEN,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,15.0,2090.0,500.0,500.0,500.0,500.0,0.0,28.5,28.5,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,16.5,2368.0,500.0,500.0,500.0,500.0,0.0,22.28,22.28,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,17.5,2375.0,500.0,460.087,500.0,500.0,0.0,34.695,34.695,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,True,True
+CEN,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,19.0,2500.0,500.0,500.0,500.0,500.0,0.0,66.805,66.805,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,20.5,1880.0,500.0,341.033,0.0,26.44,26.44,0.0,1.62,1.62,,2027.0,0.0,26.44,0.0,0.0,False,False,False
+CEN,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,22.5,4000.0,500.0,389.559,450.796,339.989,-110.807,60.434,45.579,-14.855,2033.0,2033.0,0.0,0.0,0.0,-110.807,False,False,False
+CEN,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,25.0,3000.0,500.0,500.0,500.0,500.0,0.0,61.915,61.915,0.0,2033.0,2033.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,25.5,260.0,500.0,496.849,455.422,458.472,3.05,18.144,18.266,0.122,2027.0,2027.0,0.0,0.0,3.05,0.0,False,False,False
+CEN,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,26.5,1540.0,500.0,500.0,500.0,500.0,0.0,18.46,18.46,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+CEN,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,27.5,1290.0,500.0,250.605,328.881,250.605,-78.276,7.716,5.879,-1.836,2030.0,2030.0,0.0,0.0,-60.645,-17.631,False,False,False
+CEN,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,28.5,483.0,1160.0,660.0,660.0,660.0,0.0,107.54,107.54,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,False,False,False
+CEN,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,29.5,805.0,500.0,57.523,69.942,0.0,-69.942,6.629,0.0,-6.629,2033.0,,0.0,0.0,0.0,-69.942,False,False,False
+CEN,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,30.5,660.0,500.0,33.312,33.312,0.0,-33.312,1.716,0.0,-1.716,2030.0,,0.0,0.0,-33.312,0.0,False,False,False
+PELP_N1,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,5.5,0.0,99999.0,0.0,612.454,612.454,0.0,0.001,0.001,0.0,2033.0,2033.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_N1,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,6.0,0.0,99999.0,1896.915,2012.956,2012.956,0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_N1,PDGE-ANF-B1_LosChangos500,Los Changos 500 – Polo Antofagasta B1,9.0,0.0,99999.0,0.0,152.674,0.0,-152.674,0.0,0.0,-0.0,2033.0,,0.0,0.0,0.0,-152.674,False,False,False
+PELP_N1,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,10.0,1500.0,500.0,500.0,500.0,500.0,0.0,30.86,30.86,0.0,2027.0,2027.0,0.0,-49.578,49.578,0.0,True,True,True
+PELP_N1,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,10.0,525.0,500.0,137.611,161.05,145.839,-15.211,8.283,7.5,-0.782,2033.0,2033.0,0.0,0.0,0.0,-15.211,False,False,False
+PELP_N1,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,11.5,660.0,500.0,500.0,500.0,500.0,0.0,43.0,43.0,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,12.5,0.0,99999.0,2238.118,2238.118,2238.118,0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_N1,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,13.0,0.0,2000.0,2000.0,2000.0,2000.0,0.0,1251.2,1251.2,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,13.0,1500.0,500.0,500.0,500.0,500.0,0.0,27.835,27.835,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,14.5,0.0,99999.0,1313.815,1313.815,1294.271,-19.544,0.001,0.001,-0.0,2027.0,2027.0,0.0,-19.544,0.0,0.0,False,False,False
+PELP_N1,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,15.0,2090.0,500.0,500.0,500.0,500.0,0.0,28.5,28.5,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,16.5,2368.0,500.0,500.0,500.0,500.0,0.0,22.28,22.28,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,17.5,2375.0,500.0,460.087,460.087,460.087,0.0,31.925,31.925,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_N1,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,19.0,2500.0,500.0,500.0,500.0,500.0,0.0,66.805,66.805,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,20.5,1880.0,500.0,341.033,253.263,253.263,0.0,15.52,15.52,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_N1,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,22.5,4000.0,500.0,389.559,428.593,339.989,-88.604,57.457,45.579,-11.878,2033.0,2033.0,0.0,0.0,0.0,-88.604,False,False,False
+PELP_N1,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,25.0,3000.0,500.0,500.0,500.0,500.0,0.0,61.915,61.915,0.0,2033.0,2033.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,25.5,260.0,500.0,496.849,458.472,455.422,-3.05,18.266,18.144,-0.122,2027.0,2027.0,0.0,0.0,-3.05,0.0,False,False,False
+PELP_N1,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,26.5,1540.0,500.0,500.0,500.0,500.0,0.0,18.46,18.46,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PELP_N1,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,27.5,1290.0,500.0,250.605,317.228,250.605,-66.623,7.442,5.879,-1.563,2030.0,2033.0,0.0,0.0,-121.16,54.537,False,False,False
+PELP_N1,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,28.5,483.0,1160.0,660.0,660.0,660.0,0.0,107.54,107.54,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,False,False,False
+PELP_N1,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,29.5,805.0,500.0,57.523,69.942,22.176,-47.766,6.629,2.102,-4.527,2033.0,2033.0,0.0,0.0,0.0,-47.766,False,False,False
+PELP_N1,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,30.5,660.0,500.0,33.312,32.415,0.0,-32.415,1.669,0.0,-1.669,2030.0,,0.0,0.0,-32.415,0.0,False,False,False
+PROPIO,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,5.5,0.0,99999.0,0.0,612.454,612.454,0.0,0.001,0.001,0.0,2033.0,2033.0,0.0,0.0,0.0,0.0,False,False,False
+PROPIO,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,6.0,0.0,99999.0,1896.915,1896.915,1896.915,0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,-154.83,0.0,154.83,False,False,False
+PROPIO,PDGE-ANF-B1_LosChangos500,Los Changos 500 – Polo Antofagasta B1,9.0,0.0,99999.0,0.0,940.082,0.0,-940.082,0.001,0.0,-0.001,2033.0,,0.0,0.0,0.0,-940.082,False,False,False
+PROPIO,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,10.0,1500.0,500.0,500.0,500.0,500.0,0.0,30.86,30.86,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,10.0,525.0,500.0,137.611,353.864,248.467,-105.396,18.199,12.779,-5.421,2030.0,2033.0,0.0,0.0,-40.895,-64.502,False,False,False
+PROPIO,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,11.5,660.0,500.0,500.0,500.0,500.0,0.0,43.0,43.0,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,12.5,0.0,99999.0,2238.118,2238.118,2238.118,0.0,0.002,0.002,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,False,False
+PROPIO,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,13.0,0.0,2000.0,2000.0,2000.0,2000.0,0.0,1251.2,1251.2,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,13.0,1500.0,500.0,500.0,500.0,500.0,0.0,27.835,27.835,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,14.5,0.0,99999.0,1313.815,1471.123,1506.771,35.648,0.001,0.002,0.0,2027.0,2027.0,0.0,35.648,0.0,0.0,False,False,False
+PROPIO,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,15.0,2090.0,500.0,500.0,500.0,500.0,0.0,28.5,28.5,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,16.5,2368.0,500.0,500.0,483.814,492.541,8.726,21.559,21.948,0.389,2027.0,2027.0,0.0,8.726,0.0,0.0,True,False,False
+PROPIO,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,17.5,2375.0,500.0,460.087,500.0,500.0,0.0,34.695,34.695,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,False,True,True
+PROPIO,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,19.0,2500.0,500.0,500.0,500.0,500.0,0.0,66.805,66.805,0.0,2027.0,2027.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,20.5,1880.0,500.0,341.033,366.597,293.165,-73.433,22.465,17.965,-4.5,2027.0,2027.0,0.0,-73.433,0.0,0.0,False,False,False
+PROPIO,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,22.5,4000.0,500.0,389.559,490.154,339.989,-150.165,65.71,45.579,-20.131,2030.0,2033.0,0.0,0.0,-135.037,-15.129,False,False,False
+PROPIO,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,25.0,3000.0,500.0,500.0,500.0,500.0,0.0,61.915,61.915,0.0,2030.0,2030.0,0.0,0.0,-325.878,325.878,True,True,True
+PROPIO,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,25.5,260.0,500.0,496.849,500.0,455.422,-44.578,19.92,18.144,-1.776,2027.0,2027.0,0.0,-9.462,85.904,-121.02,False,True,False
+PROPIO,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,26.5,1540.0,500.0,500.0,500.0,500.0,0.0,18.46,18.46,0.0,2030.0,2030.0,0.0,0.0,0.0,0.0,True,True,True
+PROPIO,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,27.5,1290.0,500.0,250.605,250.605,217.338,-33.268,5.879,5.099,-0.78,2030.0,2033.0,0.0,0.0,-142.671,109.404,False,False,False
+PROPIO,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,28.5,483.0,1160.0,660.0,660.0,764.094,104.094,107.54,124.502,16.961,2030.0,2030.0,0.0,0.0,0.0,104.094,False,False,False
+PROPIO,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,29.5,805.0,500.0,57.523,80.373,364.062,283.689,7.618,34.506,26.888,2033.0,2033.0,0.0,0.0,0.0,283.689,False,False,False
+PROPIO,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,30.5,660.0,500.0,33.312,31.197,0.0,-31.197,1.607,0.0,-1.607,2030.0,,0.0,0.0,-31.197,0.0,False,False,False

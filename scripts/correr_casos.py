@@ -52,7 +52,7 @@ def correr(escenario, modo):
     texto = costo.read_text().strip() if costo.exists() and resultado.returncode == 0 else 'sin solución'
     linea = f'{escenario:8} {modo:5}  código {resultado.returncode}  {minutos:5.1f} min  costo total {texto}'
     print(linea, flush=True)
-    with open(RAIZ / 'casos' / 'corrida_registro.txt', 'a', encoding='utf-8') as registro:
+    with open(RAIZ / args.casos / 'corrida_registro.txt', 'a', encoding='utf-8') as registro:   # tiempos_computo.py lee solo casos/
         registro.write(linea + '\n')
     return escenario, modo, resultado.returncode, minutos, texto
 

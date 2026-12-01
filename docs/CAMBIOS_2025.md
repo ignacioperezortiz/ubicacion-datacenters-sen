@@ -1,5 +1,7 @@
 # Cambios de la versión con inicio en 2025
 
+> Versión histórica. La vigente es la de [CAMBIOS_2035.md](CAMBIOS_2035.md).
+
 La primera versión publicada del estudio partía en 2026, con seis períodos (2026, 2030, …, 2050) y valor presente a 2026, y tomaba como capacidad existente lo que AMEBA, el modelo de la PELP 2023–2027, decidió construir en 2024–2026. Esta versión parte en 2025, con siete períodos y valor presente a 2025, y Switch decide toda la expansión desde 2025.
 
 **Por qué.** Se decidió no usar como dato ninguna inversión decidida por AMEBA: esas inversiones son una salida de su optimización, y tomarlas como capacidad existente fijaba una parte de la expansión que el modelo debe decidir.

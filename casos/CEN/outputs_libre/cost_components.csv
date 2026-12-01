@@ -1,9 +1,9 @@
 component,npv_cost
-TotalGenFixedCosts,31302497818.35309
+TotalGenFixedCosts,6840752063.265257
 StorageEnergyFixedCost,0
-TxFixedCosts,4562730052.295576
-EmissionsCosts,768864154.5092137
+TxFixedCosts,1831736763.739352
+EmissionsCosts,137055937.9025127
 DCCostoAnual,0
-GenVariableOMCostsInTP,869033454.9807051
-FuelCostsPerTP,8112231072.304771
+GenVariableOMCostsInTP,649906462.8121786
+FuelCostsPerTP,6267533560.758375
 UnservedLoadPenalty,0

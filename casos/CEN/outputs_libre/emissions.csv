@@ -1,8 +1,5 @@
 PERIOD,AnnualEmissions_tCO2_per_yr,carbon_cap_tco2_per_yr,carbon_cap_dual_future_dollar_per_tco2,carbon_cost_dollar_per_tco2,carbon_cost_annual_total
-2025,1.25572e+07,inf,.,0,0
-2027,1.41202e+07,inf,.,3.3333,4.70669e+07
-2030,2.77919e+06,inf,.,10,2.77919e+07
-2035,3.38198e+06,inf,.,23.48,7.94089e+07
-2040,2.83032e+06,inf,.,35,9.90612e+07
-2045,2.81523e+06,inf,.,35,9.85331e+07
-2050,2.30253e+06,inf,.,35,8.05885e+07
+2025,2.60779e+07,inf,.,0,0
+2027,7.31411e+06,inf,.,3.3333,2.43801e+07
+2030,1.5222e+06,inf,.,9,1.36998e+07
+2033,2.3832e+06,inf,.,12.9333,3.08226e+07

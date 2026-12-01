@@ -1,0 +1,10 @@
+tipo,proyecto,zona,anio,mw,mwh
+comprometida,ESS_Kimal500_5h_exist,Kimal500,2026,200.0,959.2
+comprometida,ESS_Kimal500_6h_exist,Kimal500,2026,270.1,1564.5511
+comprometida,ESS_LosChangos220_5h_exist,LosChangos220,2026,48.0,253.4206
+comprometida,ESS_NuevaCardones500_2h_exist,NuevaCardones500,2026,110.0,211.024
+comprometida,ESS_NuevaZaldivar220_3h_exist,NuevaZaldivar220,2026,171.3,492.9329
+comprometida,ESS_NuevaZaldivar220_5h_exist,NuevaZaldivar220,2026,220.0,1055.12
+ley,ESS_Cumbres_4H_ley,Cumbre500,,500.0,
+ley,ESS_Kimal_4h_ley,Kimal500,,1000.0,
+ley,ESS_NuevaCardones_4h_ley,NuevaCardones500,,500.0,

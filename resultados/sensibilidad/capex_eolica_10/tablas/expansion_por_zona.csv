@@ -1,0 +1,977 @@
+escenario,modo,zona,nombre,orden,macrozona,periodo,tipo,familia,MW
+CEN,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+CEN,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1639.209
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,723.865
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,228.235
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+CEN,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,535.835
+CEN,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,2173.227
+CEN,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,287.153
+CEN,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+CEN,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,807.01
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,333.5
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Solar,624.443
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2100.74
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1193.659
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2033,Almacenamiento,Almacenamiento,277.778
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,376.712
+CEN,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,131.5
+CEN,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1783.094
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Generación,Solar,41.315
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+CEN,base,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+CEN,base,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+CEN,base,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+CEN,base,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,88.006
+CEN,base,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+CEN,base,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,524.9
+CEN,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+CEN,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+CEN,base,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+CEN,base,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+CEN,base,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+CEN,base,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,509.9
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,468.5
+CEN,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1506.878
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,572.365
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,860.352
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,32.514
+CEN,base,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+CEN,base,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,715.134
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,405.316
+CEN,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,347.574
+CEN,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,599.0
+CEN,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+CEN,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1639.209
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,390.7
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,561.4
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+CEN,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,87.344
+CEN,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,1621.1
+CEN,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,839.28
+CEN,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+CEN,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1430.034
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,333.5
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2085.0
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1203.234
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Almacenamiento,Almacenamiento,92.943
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,234.991
+CEN,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,131.5
+CEN,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1798.113
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Generación,Solar,41.315
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+CEN,libre,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+CEN,libre,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+CEN,libre,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+CEN,libre,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,121.299
+CEN,libre,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+CEN,libre,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,524.9
+CEN,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+CEN,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+CEN,libre,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+CEN,libre,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+CEN,libre,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+CEN,libre,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,509.9
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,468.5
+CEN,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1476.591
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,716.224
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,956.273
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,125.727
+CEN,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+CEN,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,667.229
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,450.3
+CEN,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,353.067
+CEN,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,Generación,Eólica,6.958
+CEN,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,788.524
+CEN,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,Generación,Eólica,17.767
+PELP_E2,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+PELP_E2,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1639.209
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,390.7
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,561.4
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+PELP_E2,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,70.249
+PELP_E2,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,1548.768
+PELP_E2,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,911.612
+PELP_E2,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+PELP_E2,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1504.572
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,327.7
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2085.0
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1184.862
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,159.957
+PELP_E2,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,131.5
+PELP_E2,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1748.302
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,51.0
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,54.768
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,322.7
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,655.7
+PELP_E2,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1227.88
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,714.12
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,875.212
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,22.13
+PELP_E2,base,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+PELP_E2,base,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,712.918
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,414.085
+PELP_E2,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,253.127
+PELP_E2,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,Generación,Eólica,87.594
+PELP_E2,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,599.0
+PELP_E2,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+PELP_E2,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1639.209
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,390.7
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,559.605
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+PELP_E2,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,1584.937
+PELP_E2,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,875.443
+PELP_E2,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+PELP_E2,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1467.3
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,327.7
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2085.0
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1099.801
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,245.018
+PELP_E2,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,88.9
+PELP_E2,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1724.448
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,51.0
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,54.768
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,322.7
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,655.7
+PELP_E2,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,997.834
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,879.456
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,950.215
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,131.785
+PELP_E2,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+PELP_E2,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,590.713
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,450.3
+PELP_E2,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,219.087
+PELP_E2,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,Generación,Eólica,98.229
+PELP_E2,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,675.344
+PELP_E2,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,Generación,Eólica,56.391
+PELP_N1,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+PELP_N1,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1838.386
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,746.9
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,205.2
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+PELP_N1,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,815.766
+PELP_N1,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,2460.38
+PELP_N1,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+PELP_N1,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+PELP_N1,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,Generación,Solar,205.464
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1129.56
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,333.5
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Solar,427.594
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2263.199
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1089.253
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2033,Almacenamiento,Almacenamiento,277.778
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,324.018
+PELP_N1,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,131.5
+PELP_N1,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1605.84
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,Generación,Eólica,329.3
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,51.0
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2033,Generación,Eólica,14.6
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,86.054
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,509.9
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,468.5
+PELP_N1,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1715.083
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,441.68
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,888.829
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,32.195
+PELP_N1,base,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+PELP_N1,base,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,691.894
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,404.176
+PELP_N1,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,347.574
+PELP_N1,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,599.0
+PELP_N1,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+PELP_N1,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1838.386
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,390.7
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,561.4
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+PELP_N1,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,815.766
+PELP_N1,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,2460.38
+PELP_N1,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+PELP_N1,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1326.059
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,333.5
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Solar,119.092
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2208.632
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1089.356
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Almacenamiento,Almacenamiento,124.091
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,252.978
+PELP_N1,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,131.5
+PELP_N1,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1581.951
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,51.0
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,86.054
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,509.9
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,468.5
+PELP_N1,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1210.916
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,1109.747
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,1006.257
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,75.743
+PELP_N1,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+PELP_N1,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,831.7
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,450.3
+PELP_N1,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,299.388
+PELP_N1,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,Generación,Eólica,132.791
+PELP_N1,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,836.313
+PELP_N1,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,Generación,Eólica,125.145
+PROPIO,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+PROPIO,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1838.386
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,746.9
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,205.2
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+PROPIO,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,815.766
+PROPIO,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,1870.734
+PROPIO,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,589.646
+PROPIO,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+PROPIO,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+PROPIO,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,Generación,Solar,1265.13
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1420.69
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,Generación,Eólica,226.088
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,107.412
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Solar,441.121
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2085.0
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1193.252
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2033,Almacenamiento,Almacenamiento,1223.12
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,1025.49
+PROPIO,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2030,Generación,Eólica,88.9
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,42.6
+PROPIO,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1798.113
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Generación,Solar,96.574
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Eólica,184.8
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,202.8
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,Generación,Eólica,674.2
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,539.372
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2033,Generación,Eólica,14.6
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,25.4
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,524.9
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2030,Generación,Eólica,45.2
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,509.9
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,468.5
+PROPIO,base,Concepcion500,Concepción 500,25,Centro-Sur,2030,Generación,Eólica,385.341
+PROPIO,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1656.206
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,1265.797
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,10.2
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,1082.0
+PROPIO,base,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,1166.487
+PROPIO,base,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,305.564
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,433.791
+PROPIO,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,361.908
+PROPIO,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,599.0
+PROPIO,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+PROPIO,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1838.386
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,746.9
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,205.2
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+PROPIO,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,Generación,Solar,815.766
+PROPIO,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,1681.49
+PROPIO,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,778.89
+PROPIO,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+PROPIO,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1569.531
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,333.5
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Solar,169.806
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2085.0
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1426.196
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Almacenamiento,Almacenamiento,277.778
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,406.568
+PROPIO,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,88.9
+PROPIO,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1841.685
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Generación,Solar,74.346
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,Generación,Eólica,332.884
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,445.719
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2033,Generación,Eólica,14.6
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,173.1
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.9
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.5
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,524.9
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,509.9
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,468.5
+PROPIO,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,1250.36
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,1554.301
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,984.628
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,1082.0
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,8.2
+PROPIO,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,1463.86
+PROPIO,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,316.094
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,450.3
+PROPIO,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,496.467
+PROPIO,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,Generación,Eólica,474.659
+PROPIO,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,1005.713
+PROPIO,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,Generación,Eólica,207.897
+SIN_DC,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,Generación,Solar,127.2
+SIN_DC,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,Almacenamiento,Almacenamiento,322.0
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,Generación,Solar,3.1
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Almacenamiento,Almacenamiento,685.0
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,Generación,Solar,200.0
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,Almacenamiento,Almacenamiento,98.0
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Almacenamiento,Almacenamiento,795.0
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,Generación,Solar,196.0
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,Generación,Solar,1639.209
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2025,Generación,Solar,444.4
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2027,Almacenamiento,Almacenamiento,1688.9
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Eólica,150.0
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2027,Generación,Solar,211.1
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2030,Generación,Eólica,390.7
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2033,Generación,Eólica,356.2
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2025,Almacenamiento,Almacenamiento,468.3
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Biomasa y otras,200.0
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2025,Generación,Solar,105.0
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2027,Almacenamiento,Almacenamiento,635.0
+SIN_DC,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,Generación,Solar,1463.176
+SIN_DC,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,Generación,Solar,997.204
+SIN_DC,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Eólica,17.5
+SIN_DC,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,Generación,Gas,300.0
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Almacenamiento,Almacenamiento,48.0
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,Generación,Solar,12.6
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Almacenamiento,Almacenamiento,300.0
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,Generación,Eólica,156.0
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,Generación,Solar,147.0
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Almacenamiento,Almacenamiento,877.0
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,Generación,Solar,1500.764
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,Generación,Eólica,327.7
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2027,Almacenamiento,Almacenamiento,617.0
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2027,Generación,Eólica,2111.439
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2030,Generación,Eólica,1065.063
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2033,Generación,Eólica,252.426
+SIN_DC,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,Generación,Eólica,2290.74
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,Generación,Solar,6.0
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,Almacenamiento,Almacenamiento,697.0
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,Generación,Eólica,131.5
+SIN_DC,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,Generación,Solar,1605.84
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Almacenamiento,Almacenamiento,110.0
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,Generación,Solar,316.5
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Almacenamiento,Almacenamiento,420.0
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,Generación,Solar,345.0
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,Generación,Solar,162.7
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,Almacenamiento,Almacenamiento,804.0
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Almacenamiento,Almacenamiento,141.0
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,Generación,Carbón,275.37
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Carbón,701.3
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,Generación,Eólica,387.6
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,Generación,Solar,160.3
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Almacenamiento,Almacenamiento,201.0
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,Generación,Solar,211.5
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2025,Almacenamiento,Almacenamiento,8.0
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2025,Generación,Solar,98.6
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2027,Almacenamiento,Almacenamiento,64.5
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2027,Generación,Solar,51.0
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2030,Almacenamiento,Almacenamiento,50.0
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2030,Generación,Eólica,183.2
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2025,Generación,Solar,213.6
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2027,Almacenamiento,Almacenamiento,199.0
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2027,Generación,Solar,158.412
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2030,Generación,Eólica,5.609
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2033,Generación,Eólica,19.791
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Almacenamiento,Almacenamiento,5.0
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,Generación,Solar,224.5
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Almacenamiento,Almacenamiento,103.0
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,Generación,Solar,52.0
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,Almacenamiento,Almacenamiento,18.0
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2025,Generación,Solar,300.4
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2027,Almacenamiento,Almacenamiento,200.0
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2027,Generación,Solar,18.0
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Eólica,105.4
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2025,Generación,Solar,137.3
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2027,Almacenamiento,Almacenamiento,269.5
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2027,Generación,Solar,107.0
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2030,Almacenamiento,Almacenamiento,18.0
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2033,Generación,Eólica,45.2
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,Generación,Solar,208.7
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Almacenamiento,Almacenamiento,116.5
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,Generación,Solar,30.3
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,Generación,Eólica,322.7
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,Generación,Eólica,655.7
+SIN_DC,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,Generación,Eólica,931.971
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Eólica,77.4
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,Generación,Solar,187.1
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Almacenamiento,Almacenamiento,273.5
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,Generación,Solar,49.0
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Almacenamiento,Almacenamiento,20.0
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,Generación,Eólica,770.4
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,Generación,Eólica,842.889
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Eólica,109.8
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,Generación,Solar,3.0
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,Generación,Solar,9.0
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,Generación,Eólica,917.039
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,Generación,Eólica,164.961
+SIN_DC,base,RioMalleco500,Río Malleco 500,28,Sur,2030,Generación,Eólica,853.8
+SIN_DC,base,RioMalleco500,Río Malleco 500,28,Sur,2033,Generación,Eólica,460.557
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,Generación,Solar,12.0
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,Almacenamiento,Almacenamiento,10.5
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,Almacenamiento,Almacenamiento,27.0
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,Generación,Eólica,423.991
+SIN_DC,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,Generación,Eólica,118.861
+SIN_DC,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,Generación,Eólica,216.003
+SIN_DC,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,Generación,Eólica,599.0

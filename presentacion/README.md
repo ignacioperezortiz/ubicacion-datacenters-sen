@@ -1,16 +1,16 @@
-# Presentación de avance
+# Presentación final
 
-Presentación de avance del estudio «Ubicación de data centers en el SEN» (curso Economía, Resiliencia y Mercados Energéticos, UAI, 2026-S2). Se genera con código desde los resultados del repositorio: para cambiar algo, se edita la fuente y se regenera. No se edita el PPTX a mano.
+Presentación final (4-dic-2026) del estudio «Ubicación de data centers en el SEN» (curso Economía, Resiliencia y Mercados Energéticos, UAI, 2026-S2). Se genera con código desde los resultados del repositorio: para cambiar algo, se edita la fuente y se regenera. No se edita el PPTX a mano.
 
-- `Presentacion de avance - Ubicacion de data centers en el SEN.pptx`: la presentación (editable, ecuaciones nativas de PowerPoint).
-- `Presentacion de avance - Ubicacion de data centers en el SEN.pdf`: la misma, en PDF.
+- `Presentacion final - Ubicacion de data centers en el SEN.pptx`: la presentación (editable, ecuaciones nativas de PowerPoint).
+- `Presentacion final - Ubicacion de data centers en el SEN.pdf`: la misma, en PDF.
 
 ## Requisitos
 
 - **Windows con Microsoft PowerPoint** (Office 2016 o posterior). Hace falta para dos cosas: el archivo `MML2OMML.XSL` de Office, que convierte las ecuaciones a formato nativo, y la exportación a PDF (PowerPoint por COM). Si `MML2OMML.XSL` no está en la ruta habitual, defina la variable de entorno `MML2OMML_XSL` con su ruta.
 - **Node.js** 20 o posterior, con npm. `construir.ps1` instala solo los módulos (`npm ci` en `fuente\`) la primera vez.
 - **Python 3.11** con `pip install -r presentacion\requirements.txt` (pandas, matplotlib, lxml, python-pptx y, solo con el catastro privado, openpyxl). `latex2mathml` va incluido en `fuente\eq\pylib\`.
-- **Internet la primera vez**: `mapa_dc_2050_fig.py` descarga los límites regionales de GADM (ver «Datos de terceros»).
+- **Internet la primera vez**: `mapa_dc_fig.py` descarga los límites regionales de GADM (ver «Datos de terceros»).
 
 ## Regenerar
 
@@ -19,7 +19,7 @@ Desde la raíz del repositorio, en PowerShell:
 ```powershell
 pip install -r presentacion\requirements.txt
 .\presentacion\regenerar.ps1               # todo: cifras, gráficos, anexos, PPTX y PDF
-.\presentacion\regenerar.ps1 -SinAnexos    # sin recalcular los anexos 10/20/30
+.\presentacion\regenerar.ps1 -SinAnexos    # sin recalcular los anexos 10/15/20/30
 .\presentacion\regenerar.ps1 -Salida C:\temp\prueba.pptx   # escribe en otra parte
 .\presentacion\regenerar.ps1 -SinPdf       # sin exportar el PDF (no abre PowerPoint)
 .\presentacion\fuente\construir.ps1        # solo arma el PPTX y el PDF (tras editar textos o layout); acepta -Salida y -SinPdf
@@ -31,27 +31,31 @@ Antes de regenerar, cierre la presentación en PowerPoint: el PPTX y el PDF se s
 
 | Paso | Script | Lee | Escribe |
 |---|---|---|---|
-| 1 | `fuente\extraer_cifras.py` | `resultados\tablas\*.csv`, `casos\SIN_DC\inputs\` | `fuente\cifras.json` |
-| 2 | `fuente\graficos\mapa_dc_2050_fig.py` | `resultados\tablas\ubicacion_dc.csv`, `zonas.csv`, GADM | `fuente\graficos\mapa_dc_2050.png/.svg`, `mapa_dc_2050_datos.csv` |
+| 1 | `fuente\extraer_cifras.py` | `resultados\tablas\*.csv`, `resultados\sensibilidad\capex_eolica_10\tablas\*.csv`, `casos\SIN_DC\inputs\`, `casos\<CASO>\outputs_base\` y `outputs_libre_desde2027\dc_ubicacion.csv` | `fuente\cifras.json` |
+| 2 | `fuente\graficos\mapa_dc_fig.py` | `resultados\tablas\ubicacion_dc.csv`, `zonas.csv`, GADM | `fuente\graficos\mapa_dc.png/.svg`, `mapa_dc_datos.csv` |
 | 3 | `fuente\graficos\diagrama_red.py` | `resultados\tablas\zonas.csv`, `casos\SIN_DC\inputs\transmission_lines.csv` | `fuente\graficos\diagrama_red.png/.svg` |
 | 4 | `fuente\anexos\anexo_generacion.py` | `casos\SIN_DC\inputs\`, `resultados\tablas\zonas.csv` | `fuente\anexos\10_generacion.js` |
-| 5 | `fuente\anexos\anexos_tx_dc.py` | `casos\<CASO>\inputs\`, `fuente\datos\` | `fuente\anexos\20_transmision.js`, `30_data_centers.js`, `verificacion_transmision_dc.md` |
-| 6 | `fuente\construir.ps1` | todo lo anterior | PPTX y PDF |
+| 5 | `fuente\anexos\anexo_flota_real.py` | `fuente\datos\flota_real_2024_2026.csv`, `bess_ameba_quitadas.csv`, `casos\SIN_DC\inputs\`, `resultados\tablas\zonas.csv` | `fuente\anexos\15_flota_real.js` |
+| 6 | `fuente\anexos\anexos_tx_dc.py` | `casos\<CASO>\inputs\`, `fuente\datos\` | `fuente\anexos\20_transmision.js`, `30_data_centers.js`, `verificacion_transmision_dc.md` |
+| 7 | `fuente\construir.ps1` | todo lo anterior | PPTX y PDF |
 
-Todas las rutas son relativas al repositorio: los scripts encuentran `casos\` y `resultados\` subiendo desde su propia carpeta.
+Todas las rutas son relativas al repositorio: los scripts encuentran `casos\` y `resultados\` subiendo desde su propia carpeta. Para probar con otra carpeta de casos: `python -B anexo_generacion.py <salida.js> <carpeta SIN_DC\inputs>`, `python -B anexo_flota_real.py <salida.js> <carpeta SIN_DC\inputs>` y `python -P anexos_tx_dc.py <carpeta con <CASO>\inputs>` (este último escribe siempre en `fuente\anexos\`).
 
-Los dos scripts de anexos comprueban cada cifra contra los datos y se detienen con `FALLA: ...` o `AssertionError` si algo no cuadra. Están escritos para los casos con inicio en 2025 (períodos 2025, 2027, 2030, ..., 2050). Con otros casos fallan a propósito: hay que revisar el anexo y actualizar sus comprobaciones, o regenerar con `-SinAnexos`.
+Los tres scripts de anexos comprueban cada cifra contra los datos y se detienen con `FALLA: ...` o `AssertionError` si algo no cuadra. Están escritos para los casos con horizonte 2035 (períodos 2025, 2027, 2030 y 2033, sin inversiones del modelo en 2025–2026 y con la flota real desde 2024). Con otros casos fallan a propósito: hay que revisar el anexo y actualizar sus comprobaciones, o regenerar con `-SinAnexos`.
 
-`40_modelo.js` y `FORMATO.md` se escriben a mano; ningún script los toca.
+Antes del paso 1, las tablas de resultados tienen que estar al día (`scripts\resultados.py`, `analisis.py` y `sensibilidad.py`, y para la sensibilidad de CAPEX eólico, `resultados.py` y `analisis.py` con `--casos casos_sensibilidad/capex_eolica_10 --salida resultados/sensibilidad/capex_eolica_10/tablas`; ver el README de la raíz). `regenerar.ps1` no las recalcula.
+
+Anexos, en el orden del deck: `10_generacion.js` (tecnologías candidatas y candidatos por zona, 3 láminas), `15_flota_real.js` (flota real desde 2024 y por barra, 2), `20_transmision.js` (corredores y ampliación, 3), `30_data_centers.js` (escenarios y campus del escenario propio, 3) y `40_modelo.js` (decisiones, adaptaciones de los datos de la PELP y validación, 3). `40_modelo.js` y `FORMATO.md` se escriben a mano; ningún script los toca. Al final va el anexo de resultados «ubicación por zona», que arma `build.js` desde `cifras.json` (`ANEXOS_RESULTADOS`), porque sus cifras cambian con los resultados.
 
 ## Estructura
 
 ```
 presentacion\
-  regenerar.ps1            regenera todo (pasos 1 a 6)
+  regenerar.ps1            regenera todo (pasos 1 a 7)
   requirements.txt         paquetes de Python
   VERIFICACION_EMPAQUETADO.md   prueba de regeneración de este paquete
-  VERIFICACION_3PCT.md     verificación independiente de las cifras del deck vigente (crecimiento de 3 %)
+  VERIFICACION_FINAL.md    verificación de la presentación final (horizonte 2035, flota real, matriz de costos y sensibilidades)
+  VERIFICACION_3PCT.md     verificación de la versión con crecimiento de 3 % y horizonte 2054
   VERIFICACION_V2.md       verificación de la versión anterior (crecimiento de 5 % y 8 %)
   AUDITORIA_REPRODUCIBILIDAD.md auditoría previa a la publicación: privacidad, regeneración y documentación
   fuente\
@@ -90,17 +94,30 @@ Después de cada cambio, corra `.\presentacion\fuente\construir.ps1` desde la ra
   - Los maestros (`PORTADA`, `CONTENIDO`) y el pie están en la sección «layouts». La regla de estilo es blanco y negro (ver «Reglas de estilo»).
 - **Tablas y gráficos de cada lámina** → bloques numerados de `fuente\build.js`, que empiezan con una línea `// ======… N. Título` (búsquelos como `==== 11. Resultados`). Las tablas usan `acadTable(s, encabezado, filas, opciones)`: cada fila es un arreglo de celdas, que son texto o `{ text, options }` (`options: R` alinea a la derecha) y admiten `$...$`. Los gráficos nativos usan `grafico()` o `s.addChart()`. Para agregar una fila:
   - Láminas 6–8 (formulación): las filas están escritas en el bloque; se agrega un arreglo más a la lista de filas de `acadTable`.
-  - Láminas 11 y 13 (resultados): las filas se arman desde `cifras.json` (`CF.escenarios`, `CF.ubicacion_por_zona`, …). Una fila nueva es una cifra nueva: se agrega en `extraer_cifras.py` (ver «Cifras de casos y resultados») y luego en el `map` que arma las filas del bloque.
-  - Anexos: en el bloque `tabla` del `.js` (`filas`), o en su script si es `10_`, `20_` o `30_`.
+  - Láminas 11, 13, 14 y 16 (resultados) y el anexo «ubicación por zona»: las filas se arman desde `cifras.json` (`CF.escenarios`, `CF.costos_tipo`, `CF.ahorro_focos`, `CF.sens_capex_propio`, `CF.ubicacion_por_zona`, …). Una fila nueva es una cifra nueva: se agrega en `extraer_cifras.py` (ver «Cifras de casos y resultados») y luego en el `map` que arma las filas del bloque.
+  - Anexos: en el bloque `tabla` del `.js` (`filas`), o en su script si es `10_`, `15_`, `20_` o `30_`.
   - Cada fila ocupa unos 0,29–0,31 in (letra de 11–12 pt) y el área útil termina en y = 6,55 in; revise con `render.ps1` que la tabla no se salga de la lámina.
 - **Ecuaciones** → en cualquier texto de `build.js` o `contenido.js`, lo que va entre `$...$` es LaTeX y queda como ecuación nativa y editable.
-- **Anexos** → `fuente\anexos\NN_tema.js` según `fuente\anexos\FORMATO.md` (esquema de datos, área útil y alto por fila). `build.js` incluye todos los `NN_*.js` de la carpeta en orden de nombre, así que un anexo nuevo es un archivo nuevo (por ejemplo, `50_tema.js`). `10_`, `20_` y `30_` se regeneran con sus scripts: los cambios de contenido van en el script (`anexo_generacion.py`, `anexos_tx_dc.py`), no en el `.js`; después se corre ese script (`python -B presentacion\fuente\anexos\<script>.py`) y `construir.ps1`. `40_modelo.js` se edita a mano.
+- **Anexos** → `fuente\anexos\NN_tema.js` según `fuente\anexos\FORMATO.md` (esquema de datos, área útil y alto por fila). `build.js` incluye todos los `NN_*.js` de la carpeta en orden de nombre, así que un anexo nuevo es un archivo nuevo (por ejemplo, `50_tema.js`). `10_`, `15_`, `20_` y `30_` se regeneran con sus scripts: los cambios de contenido van en el script (`anexo_generacion.py`, `anexo_flota_real.py`, `anexos_tx_dc.py`), no en el `.js`; después se corre ese script (`python -B presentacion\fuente\anexos\<script>.py`) y `construir.ps1`. `40_modelo.js` se edita a mano.
 
 ### Imágenes y gráficos nativos
 
-- **Imágenes** (3): el logo, `graficos\diagrama_red.png` (lámina 9) y `graficos\mapa_dc_2050.png` (lámina 12). Para cambiarlas, se edita su script de Python y se regenera.
-- **Gráficos nativos de PowerPoint** (9 en la versión actual, editables en PowerPoint): los de motivación (datos en `contenido.js`), el de costo extra y ahorro (lámina 11), los de expansión del sistema (lámina 14) y los de los anexos. Se definen en `build.js` y en los `.js` de anexos.
+- **Imágenes** (3): el logo, `graficos\diagrama_red.png` (lámina 9) y `graficos\mapa_dc.png` (lámina 12). Para cambiarlas, se edita su script de Python y se regenera.
+- **Gráficos nativos de PowerPoint** (11 en la versión actual, editables en PowerPoint): los de motivación (láminas 2 y 3, datos en `contenido.js`), los de escenarios de data centers (lámina 10), el de costo extra y ahorro (lámina 11), los de expansión del sistema (lámina 15) y los del escenario propio con y sin CAPEX eólico +10 % (lámina 16). Los anexos pueden tener gráficos (bloque `grafico` de `FORMATO.md`), pero hoy no tienen. Se definen en `build.js` y en los `.js` de anexos.
 - **Tablas**: todas son tablas nativas.
+
+### Láminas de resultados (desde el 30-nov-2026)
+
+| Lámina | Contenido | Cifras (`cifras.json`) |
+|---|---|---|
+| 11 | Costo extra y ahorro de ubicar bien | `extra_libre`, `ahorro`, `ahorro_pct_extra` |
+| 12 | Mapa de ubicación por región | `graficos\mapa_dc.png` |
+| 13 | Costos del sistema por tipo: escenario × componente del objetivo de Switch, con inversión y O&M fijo separados | `costos_tipo` |
+| 14 | De dónde sale el ahorro, por foco | `ahorro_focos`, `cambio_capacidad` |
+| 15 | Expansión del sistema: cambio de capacidad y ahorro por tipo de costo | `cambio_capacidad`, `ahorro_componentes` |
+| 16 | Sensibilidades: costo extra y ahorro (referencia, CAPEX eólico +10 %, libre desde 2027) y escenario propio con y sin CAPEX +10 % | `sensibilidad`, `sens_capex_eolica_10`, `sens_capex_propio` |
+
+La tabla de ubicación por zona, que era la lámina 13 de la versión del 26-nov, está en los anexos.
 
 ## Reglas de estilo
 
@@ -128,7 +145,10 @@ La lista completa de referencias de la presentación, con la literatura (Newbery
 
 ## Datos de anexos
 
-`fuente\datos\` guarda copias pequeñas de lo que usa `anexos_tx_dc.py` y no está en `casos\`:
+`fuente\datos\` guarda copias pequeñas de lo que usan los scripts de anexos y no está en `casos\`:
+
+- `flota_real_2024_2026.csv`: la flota real desde 2024 que el modelo carga como costo hundido (409 proyectos, con nombre, titular, tecnología, estado, fecha, MW, MWh, barra del modelo y fuente). La columna `accion` dice qué hace el modelo con cada uno: `agregar`, `ya_en_ameba` (ya es una unidad de AMEBA y no se suma) o `reemplaza_candidato` (se descuenta del potencial del candidato de AMEBA). Es la lista conciliada del modelo, armada desde los reportes mensuales de proyectos del Ministerio de Energía (ene-2024 a oct-2026) y la declaración en construcción de la CNE (oct-2026). `anexo_flota_real.py` reconstruye desde ella, con la regla del punto medio, cada fila de proyectos reales de las entradas del caso. Los MWh de la lista son nominales; el caso usa la energía entregable (nominal × eficiencia de descarga, 0,9592).
+- `bess_ameba_quitadas.csv`: las baterías de AMEBA que la flota real reemplaza: las de entrada desde 2025 (1.019,4 MW) y las 3 «ley» (2.000 MW candidatas a costo 0). Ya no están en las entradas, así que se guardan aquí. Si la variable `INPUTS_SIN_FLOTA` apunta a la carpeta `SIN_DC\inputs` de una versión sin flota real, `anexo_flota_real.py` reescribe este CSV desde ahí y comprueba además lo que se mantuvo y el descuento de los candidatos de AMEBA ya construidos.
 
 - `campus_escenario_propio.csv`: las 35 solicitudes vigentes con fecha que usa el escenario propio, con la clase que les dan las reglas del anexo (`existente`, `repetida`, `sin_mw`, `incluida`). Origen: catastro de solicitudes de conexión del CEN cruzado con el SEIA, elaborado por Raúl Ugarte. El catastro completo (`Catastro_DataCenters_CEN_SEIA.xlsx`) es privado y no se versiona. Si se tiene, se deja en `fuente\datos\` o se indica con la variable `CATASTRO_DC_XLSX`; el script lo lee y reescribe este CSV con la misma lógica. Sin él, el script lee el CSV y comprueba que las clases coinciden. Las dos vías dan los mismos `20_transmision.js` y `30_data_centers.js`, byte a byte.
 - `inversion_ameba_hasta_2025.csv`: los 2.672 MW de transmisión que AMEBA construyó hasta 2025 en 7 corredores, que ya no entran como existentes; el anexo de transmisión lo menciona en sus notas. Los datos de la PELP (por ejemplo, la lista de líneas de AMEBA) no se publican en este repositorio; con ellos, `anexos_tx_dc.py` corre además una verificación de trazabilidad que aquí se omite.
@@ -136,6 +156,6 @@ La lista completa de referencias de la presentación, con la literatura (Newbery
 
 ## Datos de terceros
 
-- **Límites regionales (GADM 4.1)**: el mapa usa `gadm41_CHL_1.json.zip` de https://geodata.ucdavis.edu/gadm/gadm4.1/json/. La licencia de GADM no permite redistribuir los datos, así que `fuente\graficos\geo\` va en `.gitignore` y `mapa_dc_2050_fig.py` lo descarga si falta. La PNG y la SVG del mapa sí se versionan.
+- **Límites regionales (GADM 4.1)**: el mapa usa `gadm41_CHL_1.json.zip` de https://geodata.ucdavis.edu/gadm/gadm4.1/json/. La licencia de GADM no permite redistribuir los datos, así que `fuente\graficos\geo\` va en `.gitignore` y `mapa_dc_fig.py` lo descarga si falta. La PNG y la SVG del mapa sí se versionan.
 - **latex2mathml 3.81.1** (licencia MIT), incluido en `fuente\eq\pylib\`.
 - **pptxgenjs 4.0.1** (MIT), se instala con npm.

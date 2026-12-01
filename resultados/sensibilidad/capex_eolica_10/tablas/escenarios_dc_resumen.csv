@@ -1,0 +1,5 @@
+escenario,dc_2025_MW,dc_ultimo_MW,reubicable_ultimo_MW,reubicable_ultimo_pct,energia_dc_vp_TWh,energia_reubicable_vp_TWh,costo_base_MMUSD,costo_libre_MMUSD,ahorro_MMUSD,ahorro_usd_por_mwh_dc,ahorro_usd_por_mwh_reubicable
+PELP_E2,0.0,251.6,152.6,60.652,9.458,4.209,15274.158,15244.55,29.608,3.13,7.035
+CEN,138.328,677.827,296.175,43.695,30.84,8.38,16234.689,16172.507,62.183,2.016,7.42
+PELP_N1,37.5,926.6,602.6,65.033,32.54,14.757,16067.432,15954.94,112.491,3.457,7.623
+PROPIO,19.52,2150.445,1643.911,76.445,73.316,47.102,17627.016,17255.178,371.838,5.072,7.894

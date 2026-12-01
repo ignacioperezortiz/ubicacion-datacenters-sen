@@ -1,0 +1,257 @@
+PERIOD,Component,Component_type,AnnualCost_NPV,AnnualCost_Real,escenario,modo,tipo
+2025,DCCostoAnual,annual,0.0,0.0,PELP_E2,base,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,PELP_E2,base,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2141962191.432023,2141962191.432023,PELP_E2,base,Combustible
+2025,GenVariableOMCostsInTP,timepoint,184233425.67440143,184233425.67440143,PELP_E2,base,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,PELP_E2,base,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,PELP_E2,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,base,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,PELP_E2,base,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,19010058.965101007,21359702.253187496,PELP_E2,base,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,489184194.15147495,549647360.5485973,PELP_E2,base,Combustible
+2027,GenVariableOMCostsInTP,timepoint,64255965.81499507,72198003.18972847,PELP_E2,base,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,619990887.1449891,696621760.7961099,PELP_E2,base,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,168004874.28711042,188770276.7489973,PELP_E2,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,base,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,PELP_E2,base,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,9622112.155673193,12876556.597257745,PELP_E2,base,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,89550358.81060739,119838580.64361234,PELP_E2,base,Combustible
+2030,GenVariableOMCostsInTP,timepoint,20362379.117057186,27249456.55523403,PELP_E2,base,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,860154859.4823449,1151081233.656208,PELP_E2,base,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,213927591.92620137,286283375.270018,PELP_E2,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,base,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,PELP_E2,base,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,18872892.473539125,30080523.329777963,PELP_E2,base,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,131879026.47541262,210195132.4188384,PELP_E2,base,Combustible
+2033,GenVariableOMCostsInTP,timepoint,21775422.54827744,34706715.30066749,PELP_E2,base,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1071863657.8500727,1708387827.2239242,PELP_E2,base,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,185436565.4951755,295557712.8620979,PELP_E2,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,base,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,PELP_E2,libre,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,PELP_E2,libre,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2141962191.4320228,2141962191.4320228,PELP_E2,libre,Combustible
+2025,GenVariableOMCostsInTP,timepoint,184233425.67440143,184233425.67440143,PELP_E2,libre,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,PELP_E2,libre,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,PELP_E2,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,libre,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,PELP_E2,libre,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,19062118.783854004,21418196.665538363,PELP_E2,libre,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,490616250.953131,551256419.5709381,PELP_E2,libre,Combustible
+2027,GenVariableOMCostsInTP,timepoint,64390289.88712958,72348929.7171788,PELP_E2,libre,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,618737290.2903142,695213219.370197,PELP_E2,libre,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,168004874.88308918,188770277.41863903,PELP_E2,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,libre,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,PELP_E2,libre,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,9449946.21481638,12646159.731611587,PELP_E2,libre,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,87208453.43192042,116704582.96553443,PELP_E2,libre,Combustible
+2030,GenVariableOMCostsInTP,timepoint,20102207.49509316,26901288.2361561,PELP_E2,libre,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,861074865.7835411,1152312409.620022,PELP_E2,libre,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,213766879.12502524,286068305.2888364,PELP_E2,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,libre,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,PELP_E2,libre,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,17570070.44287264,28004022.944743823,PELP_E2,libre,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,124104406.82619616,197803569.86072508,PELP_E2,libre,Combustible
+2033,GenVariableOMCostsInTP,timepoint,21182662.61524392,33761946.02274298,PELP_E2,libre,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,PELP_E2,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1072786727.9979008,1709859060.8016963,PELP_E2,libre,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,184757323.41473135,294475104.18004173,PELP_E2,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_E2,libre,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,CEN,base,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,CEN,base,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2245050949.7478185,2245050949.7478185,CEN,base,Combustible
+2025,GenVariableOMCostsInTP,timepoint,190245274.26927957,190245274.26927957,CEN,base,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,CEN,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,CEN,base,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,CEN,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,base,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,CEN,base,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,21659202.067995176,24336279.443599384,CEN,base,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,568866492.4408909,639178390.9065851,CEN,base,Combustible
+2027,GenVariableOMCostsInTP,timepoint,70328822.15171865,79021464.56967108,CEN,base,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,CEN,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,644440418.1988044,724093253.8881767,CEN,base,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,167250713.94408563,187922902.18757465,CEN,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,base,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,CEN,base,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,11307038.555214472,15131368.20149736,CEN,base,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,107026922.98562013,143226165.83118224,CEN,base,Combustible
+2030,GenVariableOMCostsInTP,timepoint,22197711.13799132,29705544.809036396,CEN,base,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,CEN,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,919971903.1723824,1231129931.498633,CEN,base,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,213317112.0428408,285466415.47549456,CEN,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,base,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,CEN,base,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,21056000.655492906,33560066.10207752,CEN,base,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,148072032.06299204,236004323.19546905,CEN,base,Combustible
+2033,GenVariableOMCostsInTP,timepoint,23028464.724750344,36703874.16094476,CEN,base,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,CEN,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1144873367.2630315,1824754211.9938247,CEN,base,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,185007998.09632772,294874641.53863776,CEN,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,base,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,CEN,libre,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,CEN,libre,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2245050949.747818,2245050949.747818,CEN,libre,Combustible
+2025,GenVariableOMCostsInTP,timepoint,190245274.2692795,190245274.2692795,CEN,libre,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,CEN,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,CEN,libre,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,CEN,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,libre,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,CEN,libre,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,21425421.832224187,24073603.9706871,CEN,libre,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,561014689.179719,630356104.7623323,CEN,libre,Combustible
+2027,GenVariableOMCostsInTP,timepoint,69719708.77887087,78337064.78393932,CEN,libre,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,CEN,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,650542772.2297353,730949858.8773307,CEN,libre,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,167346526.51826888,188030557.19592693,CEN,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,libre,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,CEN,libre,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,11235606.63176882,15035776.174485223,CEN,libre,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,103958702.99406534,139120195.36077997,CEN,libre,Combustible
+2030,GenVariableOMCostsInTP,timepoint,21872447.6030179,29270268.82707437,CEN,libre,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,CEN,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,921047918.565044,1232569882.818984,CEN,libre,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,213247733.50317132,285373571.3391724,CEN,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,libre,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,CEN,libre,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,20022208.905054893,31912359.111176025,CEN,libre,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,139872769.65055728,222935944.5868368,CEN,libre,Combustible
+2033,GenVariableOMCostsInTP,timepoint,22471112.02251318,35815538.6296495,CEN,libre,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,CEN,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1137328685.731687,1812729135.8621428,CEN,libre,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,184034725.09224257,293323392.2350837,CEN,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,CEN,libre,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,PELP_N1,base,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,PELP_N1,base,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2169567640.6393824,2169567640.6393824,PELP_N1,base,Combustible
+2025,GenVariableOMCostsInTP,timepoint,185793746.3378937,185793746.3378937,PELP_N1,base,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,PELP_N1,base,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,PELP_N1,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,base,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,PELP_N1,base,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,19731497.845915355,22170310.97967049,PELP_N1,base,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,512910128.6975842,576305820.6046057,PELP_N1,base,Combustible
+2027,GenVariableOMCostsInTP,timepoint,65865235.28073166,74006178.36143011,PELP_N1,base,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,650936072.7673099,731391771.3613495,PELP_N1,base,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,168525575.58891365,189355336.7317034,PELP_N1,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,base,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,PELP_N1,base,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,11351390.49339861,15190721.099591509,PELP_N1,base,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,106649092.76844232,142720543.7705647,PELP_N1,base,Combustible
+2030,GenVariableOMCostsInTP,timepoint,22246399.64865913,29770701.01934731,PELP_N1,base,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,922331847.6660516,1234288069.5817776,PELP_N1,base,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,213956572.74986523,286322158.1495049,PELP_N1,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,base,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,PELP_N1,base,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,23195389.143378016,36969926.324166656,PELP_N1,base,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,164714972.85860333,262530642.3370849,PELP_N1,base,Combustible
+2033,GenVariableOMCostsInTP,timepoint,24502722.405712333,39053616.92710833,PELP_N1,base,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1168307679.6245818,1862104945.629236,PELP_N1,base,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,185433382.96200585,295552640.3877333,PELP_N1,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,base,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,PELP_N1,libre,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,PELP_N1,libre,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2169567640.6393824,2169567640.6393824,PELP_N1,libre,Combustible
+2025,GenVariableOMCostsInTP,timepoint,185793746.3378937,185793746.3378937,PELP_N1,libre,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,PELP_N1,libre,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,PELP_N1,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,libre,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,PELP_N1,libre,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,19559167.37871548,21976680.46672472,PELP_N1,libre,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,507277304.9199628,569976779.8080703,PELP_N1,libre,Combustible
+2027,GenVariableOMCostsInTP,timepoint,65367792.21983683,73447251.33820868,PELP_N1,libre,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,655789012.3995689,736844534.3321557,PELP_N1,libre,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,168344575.34748608,189151964.8604354,PELP_N1,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,libre,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,PELP_N1,libre,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,11432866.505333526,15299754.382723656,PELP_N1,libre,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,104159501.66433834,139388909.27728736,PELP_N1,libre,Combustible
+2030,GenVariableOMCostsInTP,timepoint,21940083.61008477,29360781.06169799,PELP_N1,libre,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,921183895.5101448,1232751850.6448815,PELP_N1,libre,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,213726462.98141763,286014219.3717127,PELP_N1,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,libre,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,PELP_N1,libre,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,19502390.99493259,31083848.336020943,PELP_N1,libre,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,132938897.90307228,211884406.453064,PELP_N1,libre,Combustible
+2033,GenVariableOMCostsInTP,timepoint,22192332.78626604,35371206.88073781,PELP_N1,libre,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,PELP_N1,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1170582729.9354482,1865731030.186671,PELP_N1,libre,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,184576815.90662935,294187402.635815,PELP_N1,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,PELP_N1,libre,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,PROPIO,base,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,PROPIO,base,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2156354873.8313246,2156354873.8313246,PROPIO,base,Combustible
+2025,GenVariableOMCostsInTP,timepoint,185050054.56016025,185050054.56016025,PROPIO,base,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,PROPIO,base,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,PROPIO,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,base,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,PROPIO,base,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,20710573.838861637,23270400.765344933,PROPIO,base,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,546660050.588235,614227232.840941,PROPIO,base,Combustible
+2027,GenVariableOMCostsInTP,timepoint,67758083.62698211,76132982.7632771,PROPIO,base,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,684913165.5606941,769568432.823996,PROPIO,base,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,168573837.9527557,189409564.3237163,PROPIO,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,base,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,PROPIO,base,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,18461988.42127532,24706305.118705686,PROPIO,base,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,174853249.2820659,233993090.51572943,PROPIO,base,Combustible
+2030,GenVariableOMCostsInTP,timepoint,28093261.224670656,37595120.72905258,PROPIO,base,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,1077728563.577737,1442243929.489836,PROPIO,base,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,218346330.304335,292196643.98835915,PROPIO,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,base,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,PROPIO,base,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,27914056.48268166,44490765.17726734,PROPIO,base,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,201259717.50077963,320777413.2192389,PROPIO,base,Combustible
+2033,GenVariableOMCostsInTP,timepoint,28342557.713630542,45173731.039149314,PROPIO,base,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,base,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1403462324.260371,2236905723.198973,PROPIO,base,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,186608497.9096021,297425595.084312,PROPIO,base,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,base,Energía no suministrada (VOLL)
+2025,DCCostoAnual,annual,0.0,0.0,PROPIO,libre,Ubicación de data centers (conexión/terreno)
+2025,EmissionsCosts,annual,0.0,0.0,PROPIO,libre,Impuesto al CO2
+2025,FuelCostsPerTP,timepoint,2156354873.8313246,2156354873.8313246,PROPIO,libre,Combustible
+2025,GenVariableOMCostsInTP,timepoint,185050054.56016025,185050054.56016025,PROPIO,libre,O&M variable
+2025,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2025,TotalGenFixedCosts,annual,20992431.0689,20992431.0689,PROPIO,libre,Generación y almacenamiento: inversión + O&M fijo
+2025,TxFixedCosts,annual,175550139.8486166,175550139.8486166,PROPIO,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2025,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,libre,Energía no suministrada (VOLL)
+2027,DCCostoAnual,annual,0.0,0.0,PROPIO,libre,Ubicación de data centers (conexión/terreno)
+2027,EmissionsCosts,annual,20984357.532503884,23578024.12352137,PROPIO,libre,Impuesto al CO2
+2027,FuelCostsPerTP,timepoint,554337820.8276298,622853975.4819249,PROPIO,libre,Combustible
+2027,GenVariableOMCostsInTP,timepoint,68638889.05538058,77122655.74262564,PROPIO,libre,O&M variable
+2027,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2027,TotalGenFixedCosts,annual,679745012.5226172,763761496.0704128,PROPIO,libre,Generación y almacenamiento: inversión + O&M fijo
+2027,TxFixedCosts,annual,168308358.4319358,189111271.53412303,PROPIO,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2027,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,libre,Energía no suministrada (VOLL)
+2030,DCCostoAnual,annual,0.0,0.0,PROPIO,libre,Ubicación de data centers (conexión/terreno)
+2030,EmissionsCosts,annual,14761742.12518248,19754540.881854583,PROPIO,libre,Impuesto al CO2
+2030,FuelCostsPerTP,timepoint,128879985.93975852,172470493.62531325,PROPIO,libre,Combustible
+2030,GenVariableOMCostsInTP,timepoint,24160267.979199845,32331888.571435507,PROPIO,libre,O&M variable
+2030,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2030,TotalGenFixedCosts,annual,1098207841.7973728,1469649823.414139,PROPIO,libre,Generación y almacenamiento: inversión + O&M fijo
+2030,TxFixedCosts,annual,215039749.84538588,287771693.4438011,PROPIO,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2030,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,libre,Energía no suministrada (VOLL)
+2033,DCCostoAnual,annual,0.0,0.0,PROPIO,libre,Ubicación de data centers (conexión/terreno)
+2033,EmissionsCosts,annual,22518800.411568303,35891546.67672248,PROPIO,libre,Impuesto al CO2
+2033,FuelCostsPerTP,timepoint,160073519.54736254,255132870.9139389,PROPIO,libre,Combustible
+2033,GenVariableOMCostsInTP,timepoint,24025580.414819475,38293125.08364594,PROPIO,libre,O&M variable
+2033,StorageEnergyFixedCost,annual,0.0,0.0,PROPIO,libre,Almacenamiento: inversión + O&M fijo en energía (MWh)
+2033,TotalGenFixedCosts,annual,1347869601.1793213,2148299368.558316,PROPIO,libre,Generación y almacenamiento: inversión + O&M fijo
+2033,TxFixedCosts,annual,187026421.8270124,298091702.3153769,PROPIO,libre,Transmisión: inversión + O&M fijo (incluye la existente)
+2033,UnservedLoadPenalty,timepoint,0.0,0.0,PROPIO,libre,Energía no suministrada (VOLL)

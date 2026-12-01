@@ -15,9 +15,9 @@ Los valores de cada parámetro y su origen están en [DATOS_Y_SUPUESTOS.md](DATO
 
 | Símbolo | Significado | Componente de Switch o archivo |
 |---|---|---|
-| $y\in Y$ | período de inversión: 2025 (2025–2026), 2027 (2027–2029), 2030, 2035, 2040, 2045 y 2050 (2050–2054); $s_y$ es su año de inicio y $L_y$ su largo en años | `PERIODS`, `periods.csv` |
+| $y\in Y$ | período de inversión: 2025 (2025–2026), 2027 (2027–2029), 2030 (2030–2032) y 2033 (2033–2035); $s_y$ es su año de inicio y $L_y$ su largo en años | `PERIODS`, `periods.csv` |
 | $\mathcal Q\subseteq\Theta\times Y$ | pares (tecnología, período) con tope de inversión; $G_\theta$ son los proyectos de la tecnología $\theta$ | `topes_tecnologia.csv`, `GENS_BY_TECHNOLOGY` |
-| $d\in\mathcal D_y$ | día típico del período (6 por período) | `TIMESERIES` |
+| $d\in\mathcal D_y$ | día típico del período (12 por período, uno por mes) | `TIMESERIES` |
 | $t\in T_d$; $T_y$ | hora del día típico (24); horas del período $y$. $y(t)$ es el período de $t$ y $t^-$ la hora anterior, circular dentro del día | `TIMEPOINTS`, `tp_previous` |
 | $\Delta T_t$ | horas del año que representa la hora $t$ | `tp_weight_in_year` |
 | $z\in Z$ | zona: 26 barras eléctricas y 5 polos PDGE | `LOAD_ZONES` |
@@ -71,17 +71,17 @@ Los valores de cada parámetro y su origen están en [DATOS_Y_SUPUESTOS.md](DATO
 
 ## 2. Tiempo y descuento
 
-Cada período tiene 6 días típicos de 24 horas consecutivas. El peso de cada hora es
+Cada período tiene 12 días típicos de 24 horas consecutivas, uno por mes. El peso de cada hora es
 
 $$
 \Delta T_t=\tau_t\,\frac{\sigma_{d(t)}}{L_{y(t)}}\quad[\text{h/año}],\qquad \sum_{t\in T_y}\Delta T_t=8.760,
 $$
 
-con $\tau_t=1$ h y $\sigma_d$ = `ts_scale_to_period`, el número de veces que el día se repite en el período. Cada día típico es el de un mes impar y representa también al mes siguiente: $\sigma_d$ = (días del mes + días del mes siguiente) × $L_y$. Por ejemplo, el día de enero de 2030 vale $(31+28)\times 5=295$ y cada una de sus horas pesa 59 h/año. Febrero tiene siempre 28 días, como en AMEBA.
+con $\tau_t=1$ h y $\sigma_d$ = `ts_scale_to_period`, el número de veces que el día se repite en el período: $\sigma_d$ = días del mes × $L_y$. Por ejemplo, el día de enero de 2030 vale $31\times 3=93$ y cada una de sus horas pesa 31 h/año. Febrero tiene siempre 28 días, como en AMEBA.
 
 - Los días típicos no se conectan entre sí. Almacenamiento e hidro cierran su ciclo dentro de cada día.
 - Demanda y perfiles son los mismos en todos los años de un período.
-- $L_y$ es 2 en el período 2025, 3 en el 2027 y 5 en los demás.
+- $L_y$ es 2 en el período 2025 y 3 en los demás.
 - Cada período usa los datos de AMEBA de su año de inicio.
 
 El factor de VP de un costo anual constante del período es
@@ -90,7 +90,7 @@ $$
 B_y=\frac{1-(1+r)^{-L_y}}{r}\,(1+r)^{-(s_y-y_0)},
 $$
 
-que da 1,8334; 2,3790; 3,1477; 2,3522; 1,7577; 1,3134 y 0,9815 para 2025, 2027, …, 2050.
+que da 1,8334; 2,3790; 1,9974 y 1,6771 para 2025, 2027, 2030 y 2033.
 
 **Frente al curso.** $\Delta T_t$ cumple el papel de $\Delta T_j$ de la Clase 8, pero los bloques son horas cronológicas y no tramos de la curva de duración. Así se conservan la secuencia del día (almacenamiento, solar) y la coincidencia horaria entre zonas.
 
@@ -104,13 +104,13 @@ $$
 
 - **Inversión.** $I_{g,v}=c^{ov}_{g,v}\,CRF(i,\ell_g)$ en USD/MW-año, con $CRF(i,n)=\dfrac{i}{1-(1+i)^{-n}}$. Los existentes tienen $c^{ov}=0$ y solo pagan O&M fijo. El costo de conexión es 0. En almacenamiento todo el costo va por MW (el costo por MWh es 0).
 - **Costo variable.** $MC_{g,y}=VOM_g+HR_g\,c^{f}_{g,y}$, en USD/MWh neto.
-- **Emisiones.** $\varepsilon_g=HR_g\,\phi_{f(g)}$, en tCO₂/MWh. El costo es emisiones anuales × impuesto del período (módulo `carbon_policies`). El impuesto de cada período es el promedio de sus años: 0; 3,33; 10; 23,48; 35; 35 y 35 USD/t para 2025, 2027, …, 2050.
+- **Emisiones.** $\varepsilon_g=HR_g\,\phi_{f(g)}$, en tCO₂/MWh. El costo es emisiones anuales × impuesto del período (módulo `carbon_policies`). El impuesto de cada período es el promedio de sus años: 0; 3,33; 9 y 12,93 USD/t para 2025, 2027, 2030 y 2033.
 - **Transmisión.** $I^{T}_k=c^{T}_k\,CRF(i,40)$, sin O&M, y $F_{k,y}=F^0_k+\sum_{v\le y}T_{k,v}$. Es la estructura $VATT=AVI+COMA$ de la Clase 13, con $COMA=0$.
 - **Cosechas vivas.** $\mathcal V_{g,y}$ son las cosechas de $g$ en servicio en $y$ (sección 4.2).
 
 En Switch, los términos por período son `TotalGenFixedCosts`, `TxFixedCosts`, `EmissionsCosts` y `DCCostoAnual`; los términos por hora, `FuelCostsPerTP`, `GenVariableOMCostsInTP` y `UnservedLoadPenalty`.
 
-**Horizonte.** No hay valor terminal: cada cosecha paga su anualidad solo en los períodos del horizonte en que está viva. Como $i=r$, esto equivale a acreditar como valor residual el VP de las anualidades que quedan después de 2054.
+**Horizonte.** No hay valor terminal: cada cosecha paga su anualidad solo en los períodos del horizonte en que está viva. Como $i=r$, esto equivale a acreditar como valor residual el VP de las anualidades que quedan después de 2035.
 
 **Constantes.** Switch cobra la anualidad de toda la capacidad de transmisión, también la existente y la comprometida, que no son decisiones: unos 176 MUSD/año en 2025–2029 y 266 MUSD/año desde 2030, cuando entran el HVDC Kimal–Alto Jahuel y Río Malleco–Pichirropulli. Lo mismo pasa con el O&M fijo del almacenamiento y la CSP existentes. Son iguales en todos los casos y se cancelan en las diferencias de costo.
 
@@ -138,8 +138,9 @@ $$
 \end{aligned}
 $$
 
-- **Existentes.** Son las unidades de los datos de entrada de AMEBA en servicio el 1 de enero de 2025. Una unidad opera en un período si está en servicio el 1 de enero de su año de inicio; lo comprometido con fecha entra en el primer período que cumple esa regla. Ninguna inversión que decidió AMEBA entra como dato: el modelo decide todas las inversiones desde 2025.
-- **Cosechas admisibles.** Son las filas de `gen_build_costs.csv`; así se fija desde qué período puede entrar cada candidato. Un candidato puede construirse desde el primer período cuyo año de inicio es mayor o igual que su fecha de entrada en AMEBA. Por ejemplo, las tres BESS «ley» (2.000 MW) son candidatas con inversión y O&M fijo 0 desde el período 2027.
+- **Existentes.** Son las unidades de los datos de entrada de AMEBA en servicio el 1 de enero de 2025 y la flota real desde 2024. Una unidad de AMEBA opera en un período si está en servicio el 1 de enero de su año de inicio; lo comprometido con fecha entra en el primer período que cumple esa regla. Ninguna inversión que decidió AMEBA entra como dato: el modelo decide todas las inversiones desde 2027 (sección 4.9).
+- **Obras predeterminadas de la flota real.** Cada proyecto real es una cosecha existente $\bar x_{g,v}$ (`gen_build_predetermined.csv`) en el primer período $v$ cuyo punto medio es posterior a su fecha: 2025, 2027 o 2030. Tiene $c^{ov}_{g,v}=0$, porque es costo hundido, y paga el O&M fijo de la flota existente. En las BESS se fija también la energía: MWh nominal × 0,9592, la energía entregable.
+- **Cosechas admisibles.** Son las filas de `gen_build_costs.csv`; así se fija desde qué período puede entrar cada candidato. Un candidato puede construirse desde el primer período cuyo año de inicio es mayor o igual que su fecha de entrada en AMEBA, y nunca en 2025. Cada obra predeterminada tiene también su fila, con costo 0.
 - **Cosechas vivas.** Una cosecha entra en $s_v$, que es el inicio del período si $v$ es un período y el año $v$ si no lo es. Con la regla `--retire late`, por omisión, opera en $y$ si $s_v\le s_y<s_v+\ell_g$.
 - **Sin compromiso de unidades.** No hay mínimos técnicos, rampas ni costos de partida (`no_commit`). El despacho mínimo es 0.
 - Es la restricción $p_{ij}\le x_i$ de la Clase 8, con disponibilidad $\alpha_g$ y perfil $\kappa_{g,t}$.
@@ -217,8 +218,23 @@ $$
 $$
 
 - Solo suma las cosechas nuevas del propio período; lo existente no cuenta.
-- Con los datos de entrada de AMEBA, el tope de un período es la suma de los topes anuales de sus años: $\bar N_{\text{FV},2025}=3.000+50.000$ MW y $\bar N_{\text{Eolica},2025}=1.000+50.000$ MW, y desde 2027 es mayor. No restringe, así que en los casos de este estudio el módulo no se carga.
+- Con los datos de entrada de AMEBA, el tope de un período es la suma de los topes anuales de sus años: desde 2027, $\bar N_{\theta,y}=3\times 50.000$ MW en FV y en eólica. No restringe, y en 2025 no hay inversión (sección 4.9), así que en los casos de este estudio el módulo no se carga.
 - Un período que no aparece en el archivo no tiene tope. Sin el archivo, el módulo no agrega restricciones.
+
+### 4.9 Primer período sin inversión
+
+En 2025–2026 el sistema es el real: la flota de AMEBA en servicio el 1-ene-2025 y la flota real de ese período. El modelo lo opera, pero no invierte en él:
+
+$$
+x_{g,2025}=\bar x_{g,2025}\quad\forall g,\qquad T_{k,2025}=0\quad\forall k ,
+$$
+
+con $\bar x_{g,2025}=0$ si $g$ no tiene obra predeterminada en 2025. No hay restricción nueva; se impone con los datos:
+
+- **Generación y almacenamiento.** `gen_build_costs.csv` no tiene filas de 2025, salvo las de obras predeterminadas. Switch solo crea $x_{g,v}$ para los pares de ese archivo, así que en 2025 solo están las cosechas fijas. Se quitan 212 opciones de construcción: 107 BESS, 70 FV, 26 CAES, 5 eólicas y 4 Carnot.
+- **Transmisión.** En `trans_build_limits.csv`, el tope de 2025 es igual al mínimo comprometido, que es 0 en los 33 corredores ampliables. Con el máximo acumulado de la sección 4.5, $T_{k,2025}=0$.
+
+Las inversiones en generación, almacenamiento y transmisión se deciden desde 2027.
 
 ---
 
@@ -244,10 +260,12 @@ $$
 
 **Caso libre** (`--dc-modo libre`): el modelo elige la zona de la carga ubicable, con el mismo total por período.
 
-**Ubicación fija antes de 2030** (`--dc-libre-desde 2030`). En el caso libre, los períodos anteriores a $y^{\mathrm{libre}}=2030$ (2025 y 2027) quedan con la ubicación base. Con la regla de no traslado, lo ubicado en 2027 sigue en su zona después; el modelo solo decide dónde va el crecimiento desde 2030. Por eso la carga **reubicable** de un período $y\ge 2030$ es $D^{\mathrm{DC}}_y-D^{\mathrm{DC}}_{2027}$, lo agregado después del último período anterior a $y^{\mathrm{libre}}$. Es lo que se usa en todas las corridas. Las razones:
+**Ubicación fija antes de 2030** (`--dc-libre-desde 2030`). En el caso libre, los períodos anteriores a $y^{\mathrm{libre}}=2030$ (2025 y 2027) quedan con la ubicación base. Con la regla de no traslado, lo ubicado en 2027 sigue en su zona después; el modelo solo decide dónde va el crecimiento desde 2030. Por eso la carga **reubicable** de un período $y\ge 2030$ es $D^{\mathrm{DC}}_y-D^{\mathrm{DC}}_{2027}$, lo agregado después del último período anterior a $y^{\mathrm{libre}}$. Es lo que se usa en todas las corridas, salvo la sensibilidad. Las razones:
 
 - lo que entra en 2025–2029 ya tiene sitio y solicitud de conexión;
 - los períodos 2025 y 2027 se representan con los datos de su año de inicio, sin el HVDC Kimal–Alto Jahuel, que entra en 2030. En la primera versión del modelo, que partía en 2026, la ubicación libre desde el primer período aprovechaba un norte desacoplado y barato que en la realidad dura hasta 2028 (VALIDACION.md, fase 6).
+
+**Sensibilidad: ubicación libre desde 2027** (`--dc-libre-desde 2027`). Solo el período 2025 queda con la ubicación base, y la carga reubicable de un período $y\ge 2027$ es $D^{\mathrm{DC}}_y-D^{\mathrm{DC}}_{2025}$. Salidas en `outputs_libre_desde2027`.
 
 **Costo.** $B_y\sum_z c^{\mathrm{DC}}_z x^{\mathrm{DC}}_{z,y}$ entra en el objetivo (`DCCostoAnual`). En este estudio $c^{\mathrm{DC}}_z=0$ y no hay topes $\bar X^{\mathrm{DC}}_z$: el resultado es la ubicación óptima para el sistema eléctrico, sin costos de terreno ni de conexión.
 
@@ -309,7 +327,7 @@ $C^{*}$ es `total_cost.txt`. El archivo `costs_itemized.csv` de Switch da el cos
 |---|---|---|---|
 | Inversión $x_i$ con costo horario $I_i$ | 8 | $x_{g,v}$ con anualidad $I_{g,v}$ (USD/MW-año $=8.760\,I_i$) | Cosechas, vida útil, varios períodos con descuento |
 | $p_{ij}\le x_i$ | 8 | $p_{g,t}\le\alpha_g\kappa_{g,t}X_{g,y}$ | Disponibilidad y perfil de recurso |
-| Bloques $\Delta T_j$ de la curva de duración | 8 | Horas cronológicas $\Delta T_t$ de 6 días típicos | Conserva la secuencia del día y la coincidencia entre zonas |
+| Bloques $\Delta T_j$ de la curva de duración | 8 | Horas cronológicas $\Delta T_t$ de 12 días típicos | Conserva la secuencia del día y la coincidencia entre zonas |
 | Costo marginal $MC_i$ | 3, 8 | $VOM+HR\cdot c^{f}$, más el impuesto al CO₂ | Varía por central, zona y período |
 | Demanda inelástica con VOLL | 3, 8 | Igual, VOLL de 650 USD/MWh | Un VOLL único |
 | Balance nodal y precio $\rho_n$ | 4, 5 | $\rho_{z,t}$, escalado como en la sección 6 | — |
@@ -321,7 +339,7 @@ $C^{*}$ es `total_cost.txt`. El archivo `costs_itemized.csv` de Switch da el cos
 | Embalse y valor del agua | 7 | Energía fija por día típico | Sin acople entre meses |
 | Bombeo con eficiencia | 7 | Almacenamiento con $\eta$ en la carga | Ciclo diario |
 | Predespacho | 6 | No está | LP sin variables binarias |
-| Un año, sin descuento | 8 | 7 períodos con $B_y$ | — |
+| Un año, sin descuento | 8 | 4 períodos con $B_y$ | — |
 
 ---
 
@@ -421,6 +439,6 @@ switch solve --inputs-dir inputs --outputs-dir outputs_libre --solver gurobi_dir
     --dc-modo libre --dc-libre-desde 2030 --suffixes dual --solver-options-string "Method=2 Threads=6"
 ```
 
-- `--dc-libre-desde` no tiene efecto en el caso base.
+- `--dc-libre-desde` no tiene efecto en el caso base. La sensibilidad usa `--dc-modo libre --dc-libre-desde 2027 --outputs-dir outputs_libre_desde2027`.
 - La regla de vida útil es `--retire late`, la de Switch por omisión; queda registrada en `model_config.json` de cada salida.
-- Cada caso es un LP de unos 1,54 millones de restricciones, 1,35 millones de variables y 8,07 millones de coeficientes. Con Gurobi (barrera y crossover, 8 a 14 hilos), cada corrida tarda entre 10 y 18 minutos. HiGHS (`--solver appsi_highs`) es la alternativa libre, bastante más lenta.
+- Cada caso es un LP de unos 1,70 millones de restricciones, 1,49 millones de variables y 6,96 millones de coeficientes. Con Gurobi (barrera y crossover, 5 hilos), cada corrida tarda entre 5 y 8 minutos. HiGHS (`--solver appsi_highs`) es la alternativa libre, bastante más lenta.

@@ -1,0 +1,1117 @@
+escenario,modo,zona,nombre,orden,macrozona,periodo,precio_carga_plana_usd_mwh
+CEN,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,91.181
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,91.181
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,91.181
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2025,91.181
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2025,91.181
+CEN,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+CEN,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+CEN,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,91.181
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,91.181
+CEN,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,91.181
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2025,91.181
+CEN,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,91.185
+CEN,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,91.185
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,91.185
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,91.185
+CEN,base,Quillota500,Quillota 500,19,Centro,2025,91.189
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2025,91.189
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,94.032
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2025,94.032
+CEN,base,Rapel500,Rapel 500,23,Centro,2025,94.032
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,94.032
+CEN,base,Concepcion500,Concepción 500,25,Centro-Sur,2025,93.959
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,94.032
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,94.032
+CEN,base,RioMalleco500,Río Malleco 500,28,Sur,2025,94.032
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,94.032
+CEN,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,94.032
+CEN,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,94.032
+CEN,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,37.591
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,37.591
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,37.591
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2027,37.591
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2027,37.591
+CEN,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,37.591
+CEN,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,37.591
+CEN,base,LosChangos500,Los Changos 500,8,Norte Grande,2027,37.591
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,37.591
+CEN,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,37.591
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,37.591
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2027,37.415
+CEN,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,37.415
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,51.177
+CEN,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,51.177
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,53.718
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,54.882
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,56.33
+CEN,base,Quillota500,Quillota 500,19,Centro,2027,61.348
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2027,61.348
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,62.429
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2027,62.429
+CEN,base,Rapel500,Rapel 500,23,Centro,2027,62.429
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,62.429
+CEN,base,Concepcion500,Concepción 500,25,Centro-Sur,2027,62.732
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,62.429
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,62.429
+CEN,base,RioMalleco500,Río Malleco 500,28,Sur,2027,62.429
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,62.429
+CEN,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,62.429
+CEN,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,62.429
+CEN,base,Parinacota220,Parinacota 220,1,Norte Grande,2030,27.421
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,27.421
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2030,27.421
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2030,27.421
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2030,27.421
+CEN,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,27.421
+CEN,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,27.421
+CEN,base,LosChangos500,Los Changos 500,8,Norte Grande,2030,27.421
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2030,27.421
+CEN,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,27.421
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,27.421
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2030,24.694
+CEN,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,24.694
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2030,27.358
+CEN,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,27.358
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,27.445
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,27.445
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,27.445
+CEN,base,Quillota500,Quillota 500,19,Centro,2030,27.445
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2030,27.445
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,27.445
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2030,27.445
+CEN,base,Rapel500,Rapel 500,23,Centro,2030,27.445
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,27.445
+CEN,base,Concepcion500,Concepción 500,25,Centro-Sur,2030,27.572
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,27.016
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,25.003
+CEN,base,RioMalleco500,Río Malleco 500,28,Sur,2030,24.825
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,24.825
+CEN,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,24.524
+CEN,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,23.983
+CEN,base,Parinacota220,Parinacota 220,1,Norte Grande,2033,35.53
+CEN,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,35.53
+CEN,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,35.53
+CEN,base,Kimal220,Kimal 220,4,Norte Grande,2033,35.611
+CEN,base,Kimal500,Kimal 500,5,Norte Grande,2033,35.611
+CEN,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,35.611
+CEN,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,35.611
+CEN,base,LosChangos500,Los Changos 500,8,Norte Grande,2033,35.611
+CEN,base,LosChangos220,Los Changos 220,9,Norte Grande,2033,35.611
+CEN,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,35.611
+CEN,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,35.221
+CEN,base,Parinas500,Parinas 500,12,Norte Grande,2033,28.728
+CEN,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,28.728
+CEN,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,35.007
+CEN,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,35.007
+CEN,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,35.646
+CEN,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,35.646
+CEN,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,35.646
+CEN,base,Quillota500,Quillota 500,19,Centro,2033,35.646
+CEN,base,Polpaico500,Polpaico 500,20,Centro,2033,35.646
+CEN,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,35.646
+CEN,base,Candelaria500,Candelaria 500,22,Centro,2033,35.646
+CEN,base,Rapel500,Rapel 500,23,Centro,2033,35.646
+CEN,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,34.629
+CEN,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.604
+CEN,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,29.604
+CEN,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,24.199
+CEN,base,RioMalleco500,Río Malleco 500,28,Sur,2033,24.021
+CEN,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,23.683
+CEN,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,22.964
+CEN,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,22.751
+CEN,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,91.181
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,91.181
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,91.181
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2025,91.181
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2025,91.181
+CEN,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+CEN,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+CEN,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,91.181
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,91.181
+CEN,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,91.181
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2025,91.181
+CEN,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,91.185
+CEN,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,91.185
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,91.185
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,91.185
+CEN,libre,Quillota500,Quillota 500,19,Centro,2025,91.189
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2025,91.189
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,94.032
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2025,94.032
+CEN,libre,Rapel500,Rapel 500,23,Centro,2025,94.032
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,94.032
+CEN,libre,Concepcion500,Concepción 500,25,Centro-Sur,2025,93.959
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,94.032
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,94.032
+CEN,libre,RioMalleco500,Río Malleco 500,28,Sur,2025,94.032
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,94.032
+CEN,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,94.032
+CEN,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,94.032
+CEN,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,37.365
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,37.365
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,37.365
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2027,37.365
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2027,37.365
+CEN,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,37.365
+CEN,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,37.365
+CEN,libre,LosChangos500,Los Changos 500,8,Norte Grande,2027,37.365
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,37.365
+CEN,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,37.365
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,37.365
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2027,37.228
+CEN,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,37.228
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,50.992
+CEN,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,50.992
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,53.588
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,54.746
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,56.263
+CEN,libre,Quillota500,Quillota 500,19,Centro,2027,61.188
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2027,61.188
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,62.371
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2027,62.371
+CEN,libre,Rapel500,Rapel 500,23,Centro,2027,62.371
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,62.371
+CEN,libre,Concepcion500,Concepción 500,25,Centro-Sur,2027,62.673
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,62.371
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,62.371
+CEN,libre,RioMalleco500,Río Malleco 500,28,Sur,2027,62.371
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,62.371
+CEN,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,62.371
+CEN,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,62.371
+CEN,libre,Parinacota220,Parinacota 220,1,Norte Grande,2030,27.218
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,27.218
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2030,27.218
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2030,27.218
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2030,27.218
+CEN,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,27.218
+CEN,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,27.218
+CEN,libre,LosChangos500,Los Changos 500,8,Norte Grande,2030,27.218
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2030,27.218
+CEN,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,27.218
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,27.218
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2030,24.712
+CEN,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,24.712
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2030,27.188
+CEN,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,27.188
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,27.233
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,27.233
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,27.233
+CEN,libre,Quillota500,Quillota 500,19,Centro,2030,27.233
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2030,27.233
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,27.233
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2030,27.233
+CEN,libre,Rapel500,Rapel 500,23,Centro,2030,27.233
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,27.233
+CEN,libre,Concepcion500,Concepción 500,25,Centro-Sur,2030,27.387
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,26.831
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,24.941
+CEN,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,24.763
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,24.763
+CEN,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,24.763
+CEN,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,24.763
+CEN,libre,Parinacota220,Parinacota 220,1,Norte Grande,2033,35.168
+CEN,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,35.168
+CEN,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,35.168
+CEN,libre,Kimal220,Kimal 220,4,Norte Grande,2033,35.252
+CEN,libre,Kimal500,Kimal 500,5,Norte Grande,2033,35.252
+CEN,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,35.252
+CEN,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,35.252
+CEN,libre,LosChangos500,Los Changos 500,8,Norte Grande,2033,35.252
+CEN,libre,LosChangos220,Los Changos 220,9,Norte Grande,2033,35.252
+CEN,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,35.252
+CEN,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,34.862
+CEN,libre,Parinas500,Parinas 500,12,Norte Grande,2033,28.484
+CEN,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,28.484
+CEN,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,34.616
+CEN,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,34.616
+CEN,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,35.275
+CEN,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,35.275
+CEN,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,35.275
+CEN,libre,Quillota500,Quillota 500,19,Centro,2033,35.275
+CEN,libre,Polpaico500,Polpaico 500,20,Centro,2033,35.275
+CEN,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,35.275
+CEN,libre,Candelaria500,Candelaria 500,22,Centro,2033,35.275
+CEN,libre,Rapel500,Rapel 500,23,Centro,2033,35.275
+CEN,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,34.258
+CEN,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.589
+CEN,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,29.589
+CEN,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,25.334
+CEN,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,25.156
+CEN,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,25.156
+CEN,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,24.713
+CEN,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,24.713
+PELP_E2,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,88.55
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,88.55
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,88.55
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2025,88.55
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2025,88.55
+PELP_E2,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+PELP_E2,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+PELP_E2,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,88.55
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,88.55
+PELP_E2,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,88.55
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2025,88.55
+PELP_E2,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,88.553
+PELP_E2,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,88.553
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,88.553
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,88.553
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2025,88.567
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2025,88.567
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,90.99
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2025,90.99
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2025,90.99
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,90.99
+PELP_E2,base,Concepcion500,Concepción 500,25,Centro-Sur,2025,90.956
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,90.99
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,90.99
+PELP_E2,base,RioMalleco500,Río Malleco 500,28,Sur,2025,90.99
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,90.99
+PELP_E2,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,90.99
+PELP_E2,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,90.99
+PELP_E2,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,36.033
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,36.033
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,36.033
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2027,36.033
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2027,36.033
+PELP_E2,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,36.033
+PELP_E2,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,36.033
+PELP_E2,base,LosChangos500,Los Changos 500,8,Norte Grande,2027,36.033
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,36.033
+PELP_E2,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,36.033
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,36.033
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2027,35.883
+PELP_E2,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,35.883
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,47.775
+PELP_E2,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,47.775
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,49.862
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,51.259
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,52.598
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2027,57.367
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2027,57.367
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,58.55
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2027,58.55
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2027,58.55
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,58.55
+PELP_E2,base,Concepcion500,Concepción 500,25,Centro-Sur,2027,58.852
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,58.55
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,58.55
+PELP_E2,base,RioMalleco500,Río Malleco 500,28,Sur,2027,58.55
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,58.55
+PELP_E2,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,58.55
+PELP_E2,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,58.55
+PELP_E2,base,Parinacota220,Parinacota 220,1,Norte Grande,2030,26.572
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,26.572
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2030,26.572
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2030,26.572
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2030,26.572
+PELP_E2,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,26.572
+PELP_E2,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,26.572
+PELP_E2,base,LosChangos500,Los Changos 500,8,Norte Grande,2030,26.572
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2030,26.572
+PELP_E2,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,26.572
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,26.572
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2030,24.342
+PELP_E2,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,24.342
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2030,26.586
+PELP_E2,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,26.586
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,26.586
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,26.586
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,26.586
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2030,26.586
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2030,26.586
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,26.586
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2030,26.586
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2030,26.586
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,26.586
+PELP_E2,base,Concepcion500,Concepción 500,25,Centro-Sur,2030,26.741
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,26.185
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,24.467
+PELP_E2,base,RioMalleco500,Río Malleco 500,28,Sur,2030,24.289
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,24.289
+PELP_E2,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,24.289
+PELP_E2,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,23.752
+PELP_E2,base,Parinacota220,Parinacota 220,1,Norte Grande,2033,34.795
+PELP_E2,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,34.795
+PELP_E2,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,34.795
+PELP_E2,base,Kimal220,Kimal 220,4,Norte Grande,2033,34.874
+PELP_E2,base,Kimal500,Kimal 500,5,Norte Grande,2033,34.874
+PELP_E2,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,34.874
+PELP_E2,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,34.874
+PELP_E2,base,LosChangos500,Los Changos 500,8,Norte Grande,2033,34.874
+PELP_E2,base,LosChangos220,Los Changos 220,9,Norte Grande,2033,34.874
+PELP_E2,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,34.874
+PELP_E2,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,34.484
+PELP_E2,base,Parinas500,Parinas 500,12,Norte Grande,2033,28.313
+PELP_E2,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,28.313
+PELP_E2,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,34.446
+PELP_E2,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,34.446
+PELP_E2,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,34.901
+PELP_E2,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,34.901
+PELP_E2,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,34.901
+PELP_E2,base,Quillota500,Quillota 500,19,Centro,2033,34.901
+PELP_E2,base,Polpaico500,Polpaico 500,20,Centro,2033,34.901
+PELP_E2,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,34.901
+PELP_E2,base,Candelaria500,Candelaria 500,22,Centro,2033,34.901
+PELP_E2,base,Rapel500,Rapel 500,23,Centro,2033,34.901
+PELP_E2,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,33.884
+PELP_E2,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.358
+PELP_E2,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,29.358
+PELP_E2,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,24.107
+PELP_E2,base,RioMalleco500,Río Malleco 500,28,Sur,2033,23.929
+PELP_E2,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,23.588
+PELP_E2,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,22.869
+PELP_E2,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,22.653
+PELP_E2,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,88.55
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,88.55
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,88.55
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2025,88.55
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2025,88.55
+PELP_E2,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+PELP_E2,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+PELP_E2,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,88.55
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,88.55
+PELP_E2,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,88.55
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2025,88.55
+PELP_E2,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,88.553
+PELP_E2,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,88.553
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,88.553
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,88.553
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2025,88.567
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2025,88.567
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,90.99
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2025,90.99
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2025,90.99
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,90.99
+PELP_E2,libre,Concepcion500,Concepción 500,25,Centro-Sur,2025,90.956
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,90.99
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,90.99
+PELP_E2,libre,RioMalleco500,Río Malleco 500,28,Sur,2025,90.99
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,90.99
+PELP_E2,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,90.99
+PELP_E2,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,90.99
+PELP_E2,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,35.964
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,35.964
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,35.964
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2027,35.964
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2027,35.964
+PELP_E2,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,35.964
+PELP_E2,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,35.964
+PELP_E2,libre,LosChangos500,Los Changos 500,8,Norte Grande,2027,35.964
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,35.964
+PELP_E2,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,35.964
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,35.964
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2027,35.817
+PELP_E2,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,35.817
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,47.775
+PELP_E2,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,47.775
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,49.862
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,51.259
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,52.598
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2027,57.368
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2027,57.368
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,58.552
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2027,58.552
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2027,58.552
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,58.552
+PELP_E2,libre,Concepcion500,Concepción 500,25,Centro-Sur,2027,58.854
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,58.552
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,58.552
+PELP_E2,libre,RioMalleco500,Río Malleco 500,28,Sur,2027,58.552
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,58.552
+PELP_E2,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,58.552
+PELP_E2,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,58.552
+PELP_E2,libre,Parinacota220,Parinacota 220,1,Norte Grande,2030,26.362
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,26.362
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2030,26.362
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2030,26.362
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2030,26.362
+PELP_E2,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,26.362
+PELP_E2,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,26.362
+PELP_E2,libre,LosChangos500,Los Changos 500,8,Norte Grande,2030,26.362
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2030,26.362
+PELP_E2,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,26.362
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,26.362
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2030,24.191
+PELP_E2,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,24.191
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2030,26.376
+PELP_E2,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,26.376
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,26.376
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,26.376
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,26.376
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2030,26.376
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2030,26.376
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,26.376
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2030,26.376
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2030,26.376
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,26.376
+PELP_E2,libre,Concepcion500,Concepción 500,25,Centro-Sur,2030,26.468
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,25.975
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,24.388
+PELP_E2,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,24.224
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,24.224
+PELP_E2,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,24.224
+PELP_E2,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,24.224
+PELP_E2,libre,Parinacota220,Parinacota 220,1,Norte Grande,2033,33.922
+PELP_E2,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,33.922
+PELP_E2,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,33.922
+PELP_E2,libre,Kimal220,Kimal 220,4,Norte Grande,2033,33.953
+PELP_E2,libre,Kimal500,Kimal 500,5,Norte Grande,2033,33.953
+PELP_E2,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,33.953
+PELP_E2,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,33.953
+PELP_E2,libre,LosChangos500,Los Changos 500,8,Norte Grande,2033,33.953
+PELP_E2,libre,LosChangos220,Los Changos 220,9,Norte Grande,2033,33.953
+PELP_E2,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,33.953
+PELP_E2,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,33.563
+PELP_E2,libre,Parinas500,Parinas 500,12,Norte Grande,2033,27.728
+PELP_E2,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,27.728
+PELP_E2,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,33.534
+PELP_E2,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,33.534
+PELP_E2,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,33.962
+PELP_E2,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,33.962
+PELP_E2,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,33.962
+PELP_E2,libre,Quillota500,Quillota 500,19,Centro,2033,33.962
+PELP_E2,libre,Polpaico500,Polpaico 500,20,Centro,2033,33.962
+PELP_E2,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,33.962
+PELP_E2,libre,Candelaria500,Candelaria 500,22,Centro,2033,33.962
+PELP_E2,libre,Rapel500,Rapel 500,23,Centro,2033,33.962
+PELP_E2,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,32.945
+PELP_E2,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.155
+PELP_E2,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,29.08
+PELP_E2,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,24.666
+PELP_E2,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,24.488
+PELP_E2,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,24.471
+PELP_E2,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,23.752
+PELP_E2,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,23.752
+PELP_N1,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,89.184
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,89.184
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,89.184
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2025,89.184
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2025,89.184
+PELP_N1,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+PELP_N1,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+PELP_N1,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,89.184
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,89.184
+PELP_N1,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,89.184
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2025,89.184
+PELP_N1,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,89.188
+PELP_N1,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,89.188
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,89.188
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,89.188
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2025,89.191
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2025,89.191
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,91.728
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2025,91.728
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2025,91.728
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,91.728
+PELP_N1,base,Concepcion500,Concepción 500,25,Centro-Sur,2025,91.665
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,91.728
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,91.728
+PELP_N1,base,RioMalleco500,Río Malleco 500,28,Sur,2025,91.728
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,91.728
+PELP_N1,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,91.728
+PELP_N1,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,91.728
+PELP_N1,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,37.828
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,37.828
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,37.828
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2027,37.828
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2027,37.828
+PELP_N1,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,37.828
+PELP_N1,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,37.828
+PELP_N1,base,LosChangos500,Los Changos 500,8,Norte Grande,2027,37.828
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,37.828
+PELP_N1,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,37.828
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,37.828
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2027,37.36
+PELP_N1,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,37.36
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,49.271
+PELP_N1,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,49.271
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,51.352
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,52.768
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,54.108
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2027,58.88
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2027,58.88
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,60.063
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2027,60.063
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2027,60.063
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,60.063
+PELP_N1,base,Concepcion500,Concepción 500,25,Centro-Sur,2027,60.365
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,60.063
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,60.063
+PELP_N1,base,RioMalleco500,Río Malleco 500,28,Sur,2027,60.063
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,60.063
+PELP_N1,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,60.063
+PELP_N1,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,60.063
+PELP_N1,base,Parinacota220,Parinacota 220,1,Norte Grande,2030,27.664
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,27.664
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2030,27.664
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2030,27.664
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2030,27.664
+PELP_N1,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,27.664
+PELP_N1,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,27.664
+PELP_N1,base,LosChangos500,Los Changos 500,8,Norte Grande,2030,27.664
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2030,27.664
+PELP_N1,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,27.664
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,27.664
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2030,24.875
+PELP_N1,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,24.875
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2030,27.653
+PELP_N1,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,27.653
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,27.68
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,27.68
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,27.68
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2030,27.68
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2030,27.68
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,27.68
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2030,27.68
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2030,27.68
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,27.68
+PELP_N1,base,Concepcion500,Concepción 500,25,Centro-Sur,2030,27.78
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,27.25
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,25.152
+PELP_N1,base,RioMalleco500,Río Malleco 500,28,Sur,2030,24.974
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,24.974
+PELP_N1,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,24.797
+PELP_N1,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,24.259
+PELP_N1,base,Parinacota220,Parinacota 220,1,Norte Grande,2033,35.862
+PELP_N1,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,35.862
+PELP_N1,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,35.862
+PELP_N1,base,Kimal220,Kimal 220,4,Norte Grande,2033,36.11
+PELP_N1,base,Kimal500,Kimal 500,5,Norte Grande,2033,36.11
+PELP_N1,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,36.11
+PELP_N1,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,36.11
+PELP_N1,base,LosChangos500,Los Changos 500,8,Norte Grande,2033,36.11
+PELP_N1,base,LosChangos220,Los Changos 220,9,Norte Grande,2033,36.11
+PELP_N1,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,36.11
+PELP_N1,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,35.72
+PELP_N1,base,Parinas500,Parinas 500,12,Norte Grande,2033,29.018
+PELP_N1,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,29.018
+PELP_N1,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,35.614
+PELP_N1,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,35.614
+PELP_N1,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,36.11
+PELP_N1,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,36.11
+PELP_N1,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,36.11
+PELP_N1,base,Quillota500,Quillota 500,19,Centro,2033,36.11
+PELP_N1,base,Polpaico500,Polpaico 500,20,Centro,2033,36.11
+PELP_N1,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,36.11
+PELP_N1,base,Candelaria500,Candelaria 500,22,Centro,2033,36.11
+PELP_N1,base,Rapel500,Rapel 500,23,Centro,2033,36.11
+PELP_N1,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,35.093
+PELP_N1,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.734
+PELP_N1,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,29.765
+PELP_N1,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,24.317
+PELP_N1,base,RioMalleco500,Río Malleco 500,28,Sur,2033,24.139
+PELP_N1,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,23.767
+PELP_N1,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,23.048
+PELP_N1,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,22.832
+PELP_N1,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,89.184
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,89.184
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,89.184
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2025,89.184
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2025,89.184
+PELP_N1,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+PELP_N1,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+PELP_N1,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,89.184
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,89.184
+PELP_N1,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,89.184
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2025,89.184
+PELP_N1,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,89.188
+PELP_N1,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,89.188
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,89.188
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,89.188
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2025,89.191
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2025,89.191
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,91.728
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2025,91.728
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2025,91.728
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,91.728
+PELP_N1,libre,Concepcion500,Concepción 500,25,Centro-Sur,2025,91.665
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,91.728
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,91.728
+PELP_N1,libre,RioMalleco500,Río Malleco 500,28,Sur,2025,91.728
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,91.728
+PELP_N1,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,91.728
+PELP_N1,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,91.728
+PELP_N1,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,37.953
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,37.953
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,37.953
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2027,37.953
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2027,37.953
+PELP_N1,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,37.953
+PELP_N1,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,37.953
+PELP_N1,libre,LosChangos500,Los Changos 500,8,Norte Grande,2027,37.953
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,37.953
+PELP_N1,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,37.953
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,37.953
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2027,37.484
+PELP_N1,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,37.484
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,49.096
+PELP_N1,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,49.096
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,51.177
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,52.657
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,53.997
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2027,58.783
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2027,58.783
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,59.966
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2027,59.966
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2027,59.966
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,59.966
+PELP_N1,libre,Concepcion500,Concepción 500,25,Centro-Sur,2027,60.268
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,59.966
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,59.966
+PELP_N1,libre,RioMalleco500,Río Malleco 500,28,Sur,2027,59.966
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,59.966
+PELP_N1,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,59.966
+PELP_N1,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,59.966
+PELP_N1,libre,Parinacota220,Parinacota 220,1,Norte Grande,2030,27.274
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,27.274
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2030,27.274
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2030,27.274
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2030,27.274
+PELP_N1,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,27.274
+PELP_N1,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,27.274
+PELP_N1,libre,LosChangos500,Los Changos 500,8,Norte Grande,2030,27.274
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2030,27.274
+PELP_N1,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,27.274
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,27.274
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2030,24.904
+PELP_N1,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,24.904
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2030,27.286
+PELP_N1,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,27.286
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,27.286
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,27.286
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,27.286
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2030,27.286
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2030,27.286
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,27.286
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2030,27.286
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2030,27.286
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,27.286
+PELP_N1,libre,Concepcion500,Concepción 500,25,Centro-Sur,2030,27.441
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,26.885
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,25.01
+PELP_N1,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,25.01
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,25.01
+PELP_N1,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,25.01
+PELP_N1,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,25.01
+PELP_N1,libre,Parinacota220,Parinacota 220,1,Norte Grande,2033,35.195
+PELP_N1,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,35.195
+PELP_N1,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,35.195
+PELP_N1,libre,Kimal220,Kimal 220,4,Norte Grande,2033,35.313
+PELP_N1,libre,Kimal500,Kimal 500,5,Norte Grande,2033,35.313
+PELP_N1,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,35.313
+PELP_N1,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,35.313
+PELP_N1,libre,LosChangos500,Los Changos 500,8,Norte Grande,2033,35.313
+PELP_N1,libre,LosChangos220,Los Changos 220,9,Norte Grande,2033,35.313
+PELP_N1,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,35.313
+PELP_N1,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,34.923
+PELP_N1,libre,Parinas500,Parinas 500,12,Norte Grande,2033,28.552
+PELP_N1,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,28.552
+PELP_N1,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,35.089
+PELP_N1,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,35.089
+PELP_N1,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,35.324
+PELP_N1,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,35.324
+PELP_N1,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,35.324
+PELP_N1,libre,Quillota500,Quillota 500,19,Centro,2033,35.324
+PELP_N1,libre,Polpaico500,Polpaico 500,20,Centro,2033,35.324
+PELP_N1,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,35.324
+PELP_N1,libre,Candelaria500,Candelaria 500,22,Centro,2033,35.324
+PELP_N1,libre,Rapel500,Rapel 500,23,Centro,2033,35.324
+PELP_N1,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,34.307
+PELP_N1,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.667
+PELP_N1,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,29.667
+PELP_N1,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,26.19
+PELP_N1,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,26.012
+PELP_N1,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,26.012
+PELP_N1,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,26.012
+PELP_N1,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,26.012
+PROPIO,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,88.698
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,88.698
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,88.698
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2025,88.698
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2025,88.698
+PROPIO,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+PROPIO,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+PROPIO,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,88.698
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,88.698
+PROPIO,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,88.698
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2025,88.698
+PROPIO,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,88.702
+PROPIO,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,88.702
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,88.702
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,88.702
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2025,88.716
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2025,88.716
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,91.162
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2025,91.162
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2025,91.162
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,91.162
+PROPIO,base,Concepcion500,Concepción 500,25,Centro-Sur,2025,91.124
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,91.162
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,91.162
+PROPIO,base,RioMalleco500,Río Malleco 500,28,Sur,2025,91.162
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,91.162
+PROPIO,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,91.162
+PROPIO,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,91.162
+PROPIO,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,35.51
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,35.51
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,35.51
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2027,35.51
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2027,35.51
+PROPIO,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,35.51
+PROPIO,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,35.51
+PROPIO,base,LosChangos500,Los Changos 500,8,Norte Grande,2027,35.51
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,35.51
+PROPIO,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,35.51
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,35.51
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2027,35.408
+PROPIO,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,35.408
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,50.209
+PROPIO,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,50.209
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,52.669
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,53.529
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,55.644
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2027,59.451
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2027,59.451
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,60.634
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2027,60.634
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2027,60.634
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,60.634
+PROPIO,base,Concepcion500,Concepción 500,25,Centro-Sur,2027,60.936
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,60.634
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,60.634
+PROPIO,base,RioMalleco500,Río Malleco 500,28,Sur,2027,60.634
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,60.634
+PROPIO,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,60.634
+PROPIO,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,60.634
+PROPIO,base,Parinacota220,Parinacota 220,1,Norte Grande,2030,32.404
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,32.404
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2030,32.404
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2030,32.404
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2030,32.404
+PROPIO,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,32.404
+PROPIO,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,32.404
+PROPIO,base,LosChangos500,Los Changos 500,8,Norte Grande,2030,32.404
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2030,32.404
+PROPIO,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,32.404
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,32.014
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2030,27.875
+PROPIO,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,27.875
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2030,32.078
+PROPIO,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,32.078
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,32.442
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,32.442
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,32.442
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2030,32.442
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2030,32.442
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,32.442
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2030,32.442
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2030,32.442
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,31.424
+PROPIO,base,Concepcion500,Concepción 500,25,Centro-Sur,2030,30.309
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,30.007
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,26.239
+PROPIO,base,RioMalleco500,Río Malleco 500,28,Sur,2030,26.061
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,26.061
+PROPIO,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,25.418
+PROPIO,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,24.861
+PROPIO,base,Parinacota220,Parinacota 220,1,Norte Grande,2033,40.351
+PROPIO,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,40.351
+PROPIO,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,40.351
+PROPIO,base,Kimal220,Kimal 220,4,Norte Grande,2033,40.58
+PROPIO,base,Kimal500,Kimal 500,5,Norte Grande,2033,40.58
+PROPIO,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,40.58
+PROPIO,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,40.58
+PROPIO,base,LosChangos500,Los Changos 500,8,Norte Grande,2033,40.58
+PROPIO,base,LosChangos220,Los Changos 220,9,Norte Grande,2033,40.58
+PROPIO,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,40.58
+PROPIO,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,40.19
+PROPIO,base,Parinas500,Parinas 500,12,Norte Grande,2033,30.192
+PROPIO,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,30.192
+PROPIO,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,39.621
+PROPIO,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,39.621
+PROPIO,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,40.99
+PROPIO,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,40.99
+PROPIO,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,41.327
+PROPIO,base,Quillota500,Quillota 500,19,Centro,2033,42.564
+PROPIO,base,Polpaico500,Polpaico 500,20,Centro,2033,42.564
+PROPIO,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,42.564
+PROPIO,base,Candelaria500,Candelaria 500,22,Centro,2033,42.564
+PROPIO,base,Rapel500,Rapel 500,23,Centro,2033,42.564
+PROPIO,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,41.547
+PROPIO,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,31.882
+PROPIO,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,32.333
+PROPIO,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,25.622
+PROPIO,base,RioMalleco500,Río Malleco 500,28,Sur,2033,25.444
+PROPIO,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,25.349
+PROPIO,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,24.63
+PROPIO,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,24.437
+PROPIO,libre,Parinacota220,Parinacota 220,1,Norte Grande,2025,88.698
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,88.698
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2025,88.698
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2025,88.698
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2025,88.698
+PROPIO,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+PROPIO,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+PROPIO,libre,LosChangos500,Los Changos 500,8,Norte Grande,2025,88.698
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2025,88.698
+PROPIO,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,88.698
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2025,88.698
+PROPIO,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2025,88.702
+PROPIO,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,88.702
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,88.702
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,88.702
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2025,88.716
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2025,88.716
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,91.162
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2025,91.162
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2025,91.162
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2025,91.162
+PROPIO,libre,Concepcion500,Concepción 500,25,Centro-Sur,2025,91.124
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,91.162
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2025,91.162
+PROPIO,libre,RioMalleco500,Río Malleco 500,28,Sur,2025,91.162
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2025,91.162
+PROPIO,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,91.162
+PROPIO,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,91.162
+PROPIO,libre,Parinacota220,Parinacota 220,1,Norte Grande,2027,36.152
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,36.152
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2027,36.152
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2027,36.152
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2027,36.152
+PROPIO,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,36.152
+PROPIO,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,36.152
+PROPIO,libre,LosChangos500,Los Changos 500,8,Norte Grande,2027,36.152
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2027,36.152
+PROPIO,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,36.152
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,36.152
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2027,36.035
+PROPIO,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,36.035
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2027,50.282
+PROPIO,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,50.282
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,53.091
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,53.952
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,55.955
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2027,60.304
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2027,60.304
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,61.487
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2027,61.487
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2027,61.487
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2027,61.487
+PROPIO,libre,Concepcion500,Concepción 500,25,Centro-Sur,2027,61.789
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,61.487
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2027,61.487
+PROPIO,libre,RioMalleco500,Río Malleco 500,28,Sur,2027,61.487
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2027,61.487
+PROPIO,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,61.487
+PROPIO,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,61.487
+PROPIO,libre,Parinacota220,Parinacota 220,1,Norte Grande,2030,28.565
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,28.565
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2030,28.565
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2030,28.565
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2030,28.565
+PROPIO,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,28.565
+PROPIO,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,28.565
+PROPIO,libre,LosChangos500,Los Changos 500,8,Norte Grande,2030,28.565
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2030,28.565
+PROPIO,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,28.565
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,28.488
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2030,26.048
+PROPIO,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,26.048
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2030,28.406
+PROPIO,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,28.406
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,28.588
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,28.588
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,28.588
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2030,28.588
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2030,28.588
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,28.588
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2030,28.588
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2030,28.588
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2030,28.588
+PROPIO,libre,Concepcion500,Concepción 500,25,Centro-Sur,2030,28.204
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,27.648
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2030,26.708
+PROPIO,libre,RioMalleco500,Río Malleco 500,28,Sur,2030,26.709
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2030,26.709
+PROPIO,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,26.872
+PROPIO,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,26.872
+PROPIO,libre,Parinacota220,Parinacota 220,1,Norte Grande,2033,36.028
+PROPIO,libre,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,36.028
+PROPIO,libre,Lagunas220,Lagunas 220,3,Norte Grande,2033,36.028
+PROPIO,libre,Kimal220,Kimal 220,4,Norte Grande,2033,36.269
+PROPIO,libre,Kimal500,Kimal 500,5,Norte Grande,2033,36.269
+PROPIO,libre,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,36.269
+PROPIO,libre,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,36.269
+PROPIO,libre,LosChangos500,Los Changos 500,8,Norte Grande,2033,36.269
+PROPIO,libre,LosChangos220,Los Changos 220,9,Norte Grande,2033,36.269
+PROPIO,libre,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,36.269
+PROPIO,libre,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,35.878
+PROPIO,libre,Parinas500,Parinas 500,12,Norte Grande,2033,29.329
+PROPIO,libre,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,29.329
+PROPIO,libre,Cumbre500,Cumbre 500,14,Norte Chico,2033,35.521
+PROPIO,libre,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,35.521
+PROPIO,libre,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,36.463
+PROPIO,libre,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,36.463
+PROPIO,libre,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,36.759
+PROPIO,libre,Quillota500,Quillota 500,19,Centro,2033,36.783
+PROPIO,libre,Polpaico500,Polpaico 500,20,Centro,2033,36.783
+PROPIO,libre,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,36.783
+PROPIO,libre,Candelaria500,Candelaria 500,22,Centro,2033,36.783
+PROPIO,libre,Rapel500,Rapel 500,23,Centro,2033,36.783
+PROPIO,libre,Ancoa500,Ancoa 500,24,Centro-Sur,2033,35.766
+PROPIO,libre,Concepcion500,Concepción 500,25,Centro-Sur,2033,30.701
+PROPIO,libre,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,30.701
+PROPIO,libre,Mulchen500,Mulchén 500,27,Centro-Sur,2033,28.574
+PROPIO,libre,RioMalleco500,Río Malleco 500,28,Sur,2033,28.541
+PROPIO,libre,Pichirropulli500,Pichirropulli 500,29,Sur,2033,28.541
+PROPIO,libre,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,28.348
+PROPIO,libre,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,28.348
+SIN_DC,base,Parinacota220,Parinacota 220,1,Norte Grande,2025,88.55
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2025,88.55
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2025,88.55
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2025,88.55
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2025,88.55
+SIN_DC,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2025,650.0
+SIN_DC,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2025,650.0
+SIN_DC,base,LosChangos500,Los Changos 500,8,Norte Grande,2025,88.55
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2025,88.55
+SIN_DC,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2025,650.0
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2025,88.55
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2025,88.55
+SIN_DC,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2025,650.0
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2025,88.553
+SIN_DC,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2025,650.0
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2025,88.553
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2025,88.553
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2025,88.553
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2025,88.567
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2025,88.567
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2025,90.99
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2025,90.99
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2025,90.99
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2025,90.99
+SIN_DC,base,Concepcion500,Concepción 500,25,Centro-Sur,2025,90.956
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2025,90.99
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2025,90.99
+SIN_DC,base,RioMalleco500,Río Malleco 500,28,Sur,2025,90.99
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2025,90.99
+SIN_DC,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2025,90.99
+SIN_DC,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2025,90.99
+SIN_DC,base,Parinacota220,Parinacota 220,1,Norte Grande,2027,36.496
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2027,36.496
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2027,36.496
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2027,36.496
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2027,36.496
+SIN_DC,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2027,36.496
+SIN_DC,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2027,36.496
+SIN_DC,base,LosChangos500,Los Changos 500,8,Norte Grande,2027,36.496
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2027,36.496
+SIN_DC,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2027,36.496
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2027,36.496
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2027,36.028
+SIN_DC,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2027,36.028
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2027,47.796
+SIN_DC,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2027,47.796
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2027,49.865
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2027,51.163
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2027,52.503
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2027,57.051
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2027,57.051
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2027,58.234
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2027,58.234
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2027,58.234
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2027,58.234
+SIN_DC,base,Concepcion500,Concepción 500,25,Centro-Sur,2027,58.536
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2027,58.234
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2027,58.234
+SIN_DC,base,RioMalleco500,Río Malleco 500,28,Sur,2027,58.234
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2027,58.234
+SIN_DC,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2027,58.234
+SIN_DC,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2027,58.234
+SIN_DC,base,Parinacota220,Parinacota 220,1,Norte Grande,2030,25.454
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2030,25.454
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2030,25.454
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2030,25.454
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2030,25.454
+SIN_DC,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2030,25.454
+SIN_DC,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2030,25.454
+SIN_DC,base,LosChangos500,Los Changos 500,8,Norte Grande,2030,25.454
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2030,25.454
+SIN_DC,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2030,25.454
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2030,25.454
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2030,23.781
+SIN_DC,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2030,23.781
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2030,25.467
+SIN_DC,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2030,25.467
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2030,25.467
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2030,25.467
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2030,25.467
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2030,25.467
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2030,25.467
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2030,25.467
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2030,25.467
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2030,25.467
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2030,25.467
+SIN_DC,base,Concepcion500,Concepción 500,25,Centro-Sur,2030,25.582
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2030,25.082
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2030,23.855
+SIN_DC,base,RioMalleco500,Río Malleco 500,28,Sur,2030,23.682
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2030,23.682
+SIN_DC,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2030,23.682
+SIN_DC,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2030,23.144
+SIN_DC,base,Parinacota220,Parinacota 220,1,Norte Grande,2033,32.513
+SIN_DC,base,NuevaPozoAlmonte220,Nueva Pozo Almonte 220,2,Norte Grande,2033,32.513
+SIN_DC,base,Lagunas220,Lagunas 220,3,Norte Grande,2033,32.513
+SIN_DC,base,Kimal220,Kimal 220,4,Norte Grande,2033,32.579
+SIN_DC,base,Kimal500,Kimal 500,5,Norte Grande,2033,32.579
+SIN_DC,base,PDGE-TOC-A1,Polo Tocopilla A1,6,Norte Grande,2033,32.579
+SIN_DC,base,PDGE-TOC-A2,Polo Tocopilla A2,7,Norte Grande,2033,32.579
+SIN_DC,base,LosChangos500,Los Changos 500,8,Norte Grande,2033,32.579
+SIN_DC,base,LosChangos220,Los Changos 220,9,Norte Grande,2033,32.579
+SIN_DC,base,PDGE-ANF-B1,Polo Antofagasta B1,10,Norte Grande,2033,32.579
+SIN_DC,base,NuevaZaldivar220,Nueva Zaldívar 220,11,Norte Grande,2033,32.189
+SIN_DC,base,Parinas500,Parinas 500,12,Norte Grande,2033,26.766
+SIN_DC,base,PDGE-ANF-B2,Polo Antofagasta B2,13,Norte Grande,2033,26.766
+SIN_DC,base,Cumbre500,Cumbre 500,14,Norte Chico,2033,32.368
+SIN_DC,base,PDGE-ANF-B3,Polo Antofagasta B3,15,Norte Chico,2033,32.368
+SIN_DC,base,NuevaCardones500,Nueva Cardones 500,16,Norte Chico,2033,32.589
+SIN_DC,base,NuevaMaitencillo500,Nueva Maitencillo 500,17,Norte Chico,2033,32.589
+SIN_DC,base,NuevaPandeAzucar500,Nueva Pan de Azúcar 500,18,Norte Chico,2033,32.589
+SIN_DC,base,Quillota500,Quillota 500,19,Centro,2033,32.589
+SIN_DC,base,Polpaico500,Polpaico 500,20,Centro,2033,32.589
+SIN_DC,base,AltoJahuel500,Alto Jahuel 500,21,Centro,2033,32.589
+SIN_DC,base,Candelaria500,Candelaria 500,22,Centro,2033,32.589
+SIN_DC,base,Rapel500,Rapel 500,23,Centro,2033,32.589
+SIN_DC,base,Ancoa500,Ancoa 500,24,Centro-Sur,2033,31.572
+SIN_DC,base,Concepcion500,Concepción 500,25,Centro-Sur,2033,29.045
+SIN_DC,base,NuevaCharrua500,Nueva Charrúa 500,26,Centro-Sur,2033,28.978
+SIN_DC,base,Mulchen500,Mulchén 500,27,Centro-Sur,2033,24.292
+SIN_DC,base,RioMalleco500,Río Malleco 500,28,Sur,2033,24.114
+SIN_DC,base,Pichirropulli500,Pichirropulli 500,29,Sur,2033,23.691
+SIN_DC,base,NuevaPuertoMontt500,Nueva Puerto Montt 500,30,Sur,2033,22.972
+SIN_DC,base,NuevaAncud500,Nueva Ancud 500,31,Sur,2033,22.756

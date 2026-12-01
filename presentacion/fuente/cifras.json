@@ -9,126 +9,121 @@
   2025,
   2027,
   2030,
-  2035,
-  2040,
-  2045,
-  2050
+  2033
  ],
  "periodos_rango": [
   "2025–2026",
   "2027–2029",
-  "2030–2034",
-  "2035–2039",
-  "2040–2044",
-  "2045–2049",
-  "2050–2054"
+  "2030–2032",
+  "2033–2035"
  ],
  "anio_base": 2025,
- "costo_sin_dc": 42618.79767465143,
+ "dias_tipicos": 12,
+ "demanda_twh": [
+  98.0,
+  103.0,
+  110.0,
+  135.0
+ ],
+ "flota_real": {
+  "BESS": 10290.0,
+  "EOL": 310.0,
+  "FV": 5090.0
+ },
+ "flota_real_bess_mwh": 43322.0,
+ "costo_sin_dc": 14515.651620797262,
  "extra_base": [
-  1040.0,
-  3496.0,
-  3503.0,
-  9724.0
+  332.0,
+  1277.0,
+  1101.0,
+  2617.0
  ],
  "extra_libre": [
-  861.0,
-  2997.0,
-  2883.0,
-  7322.0
+  301.0,
+  1211.0,
+  983.0,
+  2222.0
  ],
  "ahorro": [
-  179.0,
-  500.0,
-  620.0,
-  2402.0
+  31.0,
+  66.0,
+  119.0,
+  395.0
  ],
  "ahorro_pct_extra": [
-  17.0,
-  14.0,
-  18.0,
-  25.0
+  9.0,
+  5.0,
+  11.0,
+  15.0
  ],
  "extra_usd_mwh_base": [
-  42.0,
-  44.0,
-  40.0,
-  44.0
+  35.0,
+  41.0,
+  34.0,
+  36.0
  ],
  "extra_usd_mwh_libre": [
-  35.0,
-  38.0,
-  33.0,
-  33.0
+  32.0,
+  39.0,
+  30.0,
+  30.0
  ],
  "ahorro_usd_mwh_reubicable": [
-  12.4,
-  13.4,
-  11.9,
-  14.0
+  7.3,
+  7.8,
+  8.0,
+  8.4
  ],
- "reubicable_2050_pct": [
-  70.0,
-  69.0,
-  70.0,
-  86.0
+ "reubicable_ultimo_pct": [
+  61.0,
+  44.0,
+  65.0,
+  76.0
  ],
  "dc_total_por_periodo": {
   "PELP E2": [
    0.0,
    99.0,
-   225.0,
-   273.0,
-   292.0,
-   312.0,
-   331.0
+   211.0,
+   252.0
   ],
   "CEN": [
    138.0,
    382.0,
-   634.0,
-   750.0,
-   886.0,
-   1042.0,
-   1224.0
+   612.0,
+   678.0
   ],
   "PELP N1": [
    38.0,
    324.0,
-   750.0,
-   1023.0,
-   1042.0,
-   1062.0,
-   1081.0
+   661.0,
+   927.0
   ],
   "Propio": [
    20.0,
    460.0,
-   1938.0,
-   2360.0,
-   2752.0,
-   3206.0,
-   3733.0
+   1818.0,
+   2150.0
   ]
  },
  "ubicacion_proyectada_region": {
   "Antofagasta": [
    0.0,
    0.0,
-   750.0,
+   675.0,
    0.0
   ],
   "Metropolitana": [
-   282.0,
-   1090.0,
-   282.0,
-   2973.0
+   214.0,
+   605.0,
+   214.0,
+   1723.0
   ],
   "Valparaíso": [
-   50.0,
-   134.0,
-   50.0,
-   759.0
+   38.0,
+   72.0,
+   38.0,
+   427.0
   ]
  },
  "ubicacion_por_zona": [
@@ -137,26 +132,35 @@
    "celdas": [
     "–",
     "–",
-    "750 → 225",
+    "675 → 225",
     "–"
+   ]
+  },
+  {
+   "zona": "Parinas (Antofagasta)",
+   "celdas": [
+    "–",
+    "–",
+    "–",
+    "0 → 148"
    ]
   },
   {
    "zona": "Quillota (Valparaíso)",
    "celdas": [
-    "50 → 15",
-    "134 → 39",
-    "50 → 15",
-    "759 → 100"
+    "38 → 15",
+    "72 → 39",
+    "38 → 15",
+    "427 → 100"
    ]
   },
   {
    "zona": "Polpaico (Metropolitana)",
    "celdas": [
-    "282 → 84",
-    "1.090 → 343",
-    "282 → 84",
-    "1.658 → 310"
+    "214 → 84",
+    "605 → 343",
+    "214 → 84",
+    "974 → 310"
    ]
   },
   {
@@ -165,7 +169,16 @@
     "–",
     "–",
     "–",
-    "1.315 → 96"
+    "749 → 96"
+   ]
+  },
+  {
+   "zona": "Mulchén (Biobío)",
+   "celdas": [
+    "–",
+    "–",
+    "–",
+    "0 → 8"
    ]
   },
   {
@@ -173,8 +186,8 @@
    "celdas": [
     "–",
     "–",
-    "–",
-    "0 → 176"
+    "0 → 49",
+    "0 → 422"
    ]
   },
   {
@@ -182,85 +195,85 @@
    "celdas": [
     "–",
     "–",
-    "–",
-    "0 → 359"
+    "0 → 49",
+    "0 → 203"
    ]
   },
   {
    "zona": "Nueva Puerto Montt (Los Lagos)",
    "celdas": [
+    "0 → 2",
     "–",
-    "–",
-    "–",
-    "0 → 294"
+    "0 → 58",
+    "0 → 273"
    ]
   },
   {
    "zona": "Nueva Ancud (Los Lagos)",
    "celdas": [
-    "0 → 232",
-    "0 → 843",
-    "0 → 757",
-    "0 → 2.397"
+    "0 → 150",
+    "0 → 296",
+    "0 → 447",
+    "0 → 590"
    ]
   }
  ],
  "cambio_capacidad": {
   "Eólica": [
-   769.0,
-   1851.0,
-   1802.0,
-   4908.0
+   94.0,
+   242.0,
+   588.0,
+   1609.0
   ],
   "Solar FV": [
-   -681.0,
-   -2093.0,
-   -1767.0,
-   -7632.0
+   -8.0,
+   -131.0,
+   -439.0,
+   -1711.0
   ],
   "Baterías": [
-   -121.0,
-   -32.0,
-   -109.0,
-   -836.0
+   0.0,
+   0.0,
+   0.0,
+   0.0
   ],
   "Bombeo": [
-   -219.0,
-   -789.0,
-   -678.0,
-   -1633.0
+   0.0,
+   -76.0,
+   -223.0,
+   -1076.0
   ],
   "Transmisión": [
-   -1997.0,
-   -2566.0,
-   -1651.0,
-   -8075.0
+   -170.0,
+   -152.0,
+   -566.0,
+   -1158.0
   ]
  },
  "ahorro_componentes": {
   "Inversión en generación y almacenamiento": [
-   59.0,
-   295.0,
-   288.0,
-   1726.0
+   -10.0,
+   -5.0,
+   21.0,
+   187.0
   ],
   "Combustible": [
-   79.0,
-   100.0,
-   206.0,
-   340.0
+   33.0,
+   56.0,
+   81.0,
+   159.0
   ],
   "Transmisión": [
-   22.0,
-   70.0,
-   65.0,
-   230.0
+   2.0,
+   3.0,
+   2.0,
+   11.0
   ],
   "Impuesto al CO₂ y O&M variable": [
-   19.0,
-   35.0,
-   60.0,
-   106.0
+   6.0,
+   12.0,
+   15.0,
+   38.0
   ],
   "Energía no suministrada": [
    0.0,
@@ -270,32 +283,34 @@
   ]
  },
  "mw_nuevos_por_mw_dc_base": [
-  5.1,
-  5.4,
-  5.0,
-  5.6
+  2.2,
+  2.9,
+  3.1,
+  3.7
  ],
  "mw_nuevos_por_mw_dc_libre": [
-  4.4,
-  4.5,
-  4.3,
-  4.2
+  2.5,
+  3.0,
+  3.0,
+  3.1
  ],
  "emisiones_menos_libre_Mt": [
+  0.6,
+  1.0,
   1.3,
-  2.3,
-  4.2,
-  7.0
+  3.1
  ],
  "dc_ultimo_periodo": [
-  331.0,
-  1224.0,
-  1081.0,
-  3733.0
+  252.0,
+  678.0,
+  927.0,
+  2150.0
  ],
+ "anio_precio": 2033,
  "zonas_elegidas": [
   "NuevaAncud500",
   "NuevaPuertoMontt500",
+  "Parinas500",
   "Pichirropulli500",
   "RioMalleco500"
  ],
@@ -305,30 +320,38 @@
   "Polpaico500",
   "Quillota500"
  ],
- "precio_2040_elegidas": [
-  23.0,
+ "precio_ref_elegidas": [
+  20.9,
   25.3
  ],
- "precio_2040_proyectadas": [
-  37.5,
-  38.1
+ "precio_ref_proyectadas": [
+  31.4,
+  31.4
  ],
- "filas": 1542353,
- "columnas": 1346239,
+ "filas": 1702127,
+ "columnas": 1487733,
  "minutos_corrida": [
-  10,
-  18
+  5,
+  6
  ],
  "n_corridas": 9,
  "corredores_en_tope_todos": [
   "Ancoa 500 – Nueva Charrúa 500",
-  "Los Changos 220 – Nueva Zaldívar 220"
+  "Cumbre 500 – Nueva Cardones 500",
+  "Kimal 500 – Alto Jahuel 500",
+  "Los Changos 500 – Parinas 500",
+  "Nueva Charrúa 500 – Mulchén 500",
+  "Nueva Pan de Azúcar 500 – Polpaico 500",
+  "Nueva Zaldívar 220 – Parinas 500",
+  "Parinas 500 – Cumbre 500"
  ],
  "macrozonas_elegidas": [
+  "Norte Grande",
   "Sur"
  ],
  "corredores_sur_en_tope_todos": [
-  "Ancoa 500 – Nueva Charrúa 500"
+  "Ancoa 500 – Nueva Charrúa 500",
+  "Nueva Charrúa 500 – Mulchén 500"
  ],
  "macrozonas_por_escenario": {
   "PELP E2": [
@@ -341,14 +364,422 @@
    "Sur"
   ],
   "Propio": [
+   "Norte Grande",
    "Sur"
   ]
  },
- "precio_2040_por_macrozona": {
-  "Sur": [
-   23.0,
+ "precio_ref_por_macrozona": {
+  "Norte Grande": [
+   25.3,
    25.3
+  ],
+  "Sur": [
+   20.9,
+   22.3
   ]
  },
- "otros_cambios_capacidad": []
+ "otros_cambios_capacidad": [],
+ "ahorro_focos": {
+  "Inversión en solar FV": [
+   -6.1,
+   11.0,
+   50.3,
+   172.2
+  ],
+  "Inversión en eólica": [
+   -4.2,
+   -31.8,
+   -76.5,
+   -211.3
+  ],
+  "Inversión en bombeo": [
+   0.0,
+   15.8,
+   46.8,
+   225.7
+  ],
+  "Transmisión": [
+   1.8,
+   2.8,
+   2.1,
+   11.1
+  ],
+  "Combustible: gas natural": [
+   24.4,
+   53.6,
+   73.1,
+   155.9
+  ],
+  "Combustible: carbón": [
+   2.1,
+   0.0,
+   3.1,
+   0.8
+  ],
+  "Combustible: otros": [
+   6.8,
+   2.4,
+   5.1,
+   1.9
+  ],
+  "Impuesto al CO₂": [
+   3.8,
+   6.9,
+   9.0,
+   22.4
+  ],
+  "O&M variable": [
+   2.2,
+   4.9,
+   5.5,
+   15.9
+  ]
+ },
+ "ahorro_focos_total": [
+  30.9,
+  65.6,
+  118.6,
+  394.9
+ ],
+ "ahorro_combustible_pct": [
+  108.0,
+  85.0,
+  69.0,
+  40.0
+ ],
+ "ahorro_inversion_gen_pct": [
+  -33.0,
+  -8.0,
+  17.0,
+  47.0
+ ],
+ "sens_capex_eolica_10": {
+  "ahorro": [
+   30.0,
+   62.0,
+   112.0,
+   372.0
+  ],
+  "pct_sur": [
+   100.0,
+   100.0,
+   100.0,
+   87.0
+  ],
+  "ahorro_pct_extra": [
+   9.0,
+   5.0,
+   10.0,
+   14.0
+  ],
+  "extra_base": [
+   340.0,
+   1301.0,
+   1134.0,
+   2693.0
+  ],
+  "macrozonas": [
+   "Norte Grande",
+   "Sur"
+  ]
+ },
+ "sens_referencia": {
+  "ahorro": [
+   31.0,
+   66.0,
+   119.0,
+   395.0
+  ],
+  "pct_sur": [
+   100.0,
+   100.0,
+   100.0,
+   91.0
+  ],
+  "ahorro_pct_extra": [
+   9.0,
+   5.0,
+   11.0,
+   15.0
+  ],
+  "extra_base": [
+   332.0,
+   1277.0,
+   1101.0,
+   2617.0
+  ],
+  "macrozonas": [
+   "Norte Grande",
+   "Sur"
+  ]
+ },
+ "sensibilidad": [
+  {
+   "escenario": "PELP E2",
+   "libre_desde": 2030,
+   "ahorro": 31.0,
+   "ahorro_pct_extra": 9.0
+  },
+  {
+   "escenario": "PELP E2",
+   "libre_desde": 2027,
+   "ahorro": 89.0,
+   "ahorro_pct_extra": 27.0
+  },
+  {
+   "escenario": "CEN",
+   "libre_desde": 2030,
+   "ahorro": 66.0,
+   "ahorro_pct_extra": 5.0
+  },
+  {
+   "escenario": "CEN",
+   "libre_desde": 2027,
+   "ahorro": 218.0,
+   "ahorro_pct_extra": 17.0
+  },
+  {
+   "escenario": "PELP N1",
+   "libre_desde": 2030,
+   "ahorro": 119.0,
+   "ahorro_pct_extra": 11.0
+  },
+  {
+   "escenario": "PELP N1",
+   "libre_desde": 2027,
+   "ahorro": 203.0,
+   "ahorro_pct_extra": 18.0
+  },
+  {
+   "escenario": "Propio",
+   "libre_desde": 2030,
+   "ahorro": 395.0,
+   "ahorro_pct_extra": 15.0
+  },
+  {
+   "escenario": "Propio",
+   "libre_desde": 2027,
+   "ahorro": 632.0,
+   "ahorro_pct_extra": 24.0
+  }
+ ],
+ "sensibilidad_destino": {
+  "tramo": "2027–2029",
+  "zonas": [
+   "Parinas 500"
+  ],
+  "macrozonas": [
+   "Norte Grande"
+  ]
+ },
+ "costos_tipo": {
+  "columnas": [
+   "Inversión: generación y almacenamiento",
+   "O&M fijo: generación y almacenamiento",
+   "Transmisión: inversión y O&M fijo",
+   "Combustible",
+   "O&M variable",
+   "Impuesto al CO₂",
+   "Total"
+  ],
+  "filas": [
+   {
+    "escenario": "Sin data centers",
+    "modo": "",
+    "valores": [
+     5650.1,
+     647.2,
+     1841.5,
+     5657.2,
+     606.9,
+     112.8,
+     14515.7
+    ]
+   },
+   {
+    "escenario": "PELP E2",
+    "modo": "base",
+    "valores": [
+     5794.1,
+     647.2,
+     1839.0,
+     5822.9,
+     619.7,
+     125.0,
+     14847.9
+    ]
+   },
+   {
+    "escenario": "PELP E2",
+    "modo": "libre",
+    "valores": [
+     5804.3,
+     647.2,
+     1837.3,
+     5789.6,
+     617.5,
+     121.2,
+     14817.0
+    ]
+   },
+   {
+    "escenario": "CEN",
+    "modo": "base",
+    "valores": [
+     6186.7,
+     649.0,
+     1834.5,
+     6323.6,
+     654.8,
+     144.0,
+     15792.6
+    ]
+   },
+   {
+    "escenario": "CEN",
+    "modo": "libre",
+    "valores": [
+     6192.8,
+     648.0,
+     1831.7,
+     6267.5,
+     649.9,
+     137.1,
+     15727.0
+    ]
+   },
+   {
+    "escenario": "PELP N1",
+    "modo": "base",
+    "valores": [
+     6303.0,
+     651.1,
+     1840.9,
+     6044.4,
+     637.0,
+     140.6,
+     15617.0
+    ]
+   },
+   {
+    "escenario": "PELP N1",
+    "modo": "libre",
+    "valores": [
+     6285.6,
+     648.0,
+     1838.8,
+     5963.1,
+     631.5,
+     131.6,
+     15498.5
+    ]
+   },
+   {
+    "escenario": "Propio",
+    "modo": "base",
+    "valores": [
+     7431.7,
+     665.0,
+     1857.1,
+     6341.4,
+     664.2,
+     173.2,
+     17132.6
+    ]
+   },
+   {
+    "escenario": "Propio",
+    "modo": "libre",
+    "valores": [
+     7260.3,
+     649.7,
+     1845.9,
+     6182.6,
+     648.3,
+     150.8,
+     16737.7
+    ]
+   }
+  ]
+ },
+ "sens_capex_propio": {
+  "grupos": [
+   "Eólica",
+   "Solar FV",
+   "Bombeo",
+   "Transmisión"
+  ],
+  "cambio_ref": [
+   1609.0,
+   -1711.0,
+   -1076.0,
+   -1158.0
+  ],
+  "cambio_capex": [
+   1258.0,
+   -1460.0,
+   -945.0,
+   -946.0
+  ],
+  "regiones": [
+   "Antofagasta",
+   "Valparaíso",
+   "Metropolitana",
+   "Biobío",
+   "Araucanía",
+   "Los Ríos",
+   "Los Lagos"
+  ],
+  "ubic_ref": [
+   148.0,
+   100.0,
+   407.0,
+   8.0,
+   422.0,
+   203.0,
+   863.0
+  ],
+  "ubic_capex": [
+   214.0,
+   100.0,
+   407.0,
+   0.0,
+   371.0,
+   189.0,
+   870.0
+  ],
+  "componentes": [
+   "Inversión en generación y almacenamiento",
+   "Transmisión",
+   "Combustible",
+   "Impuesto al CO₂",
+   "O&M variable"
+  ],
+  "ahorro_ref": [
+   187.0,
+   11.0,
+   159.0,
+   22.0,
+   16.0
+  ],
+  "ahorro_capex": [
+   108.0,
+   8.0,
+   212.0,
+   24.0,
+   20.0
+  ],
+  "ahorro_total": [
+   395.0,
+   372.0
+  ],
+  "norte_grande": [
+   148.0,
+   214.0
+  ],
+  "sur": [
+   1496.0,
+   1429.0
+  ]
+ }
 }

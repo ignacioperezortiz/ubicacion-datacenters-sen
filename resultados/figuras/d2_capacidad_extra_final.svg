@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="604.8pt" height="345.6pt" viewBox="0 0 604.8 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 604.8 345.6 
+L 604.8 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 66.519063 283.605273 
+L 600.48 283.605273 
+L 600.48 79.92 
+L 66.519063 79.92 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 66.519063 283.605273 
+L 66.519063 79.92 
+" clip-path="url(#pe0215bb72a)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="66.519063" y="294.15752" transform="rotate(-0 66.519063 294.15752)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 157.025457 283.605273 
+L 157.025457 79.92 
+" clip-path="url(#pe0215bb72a)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="157.025457" y="294.15752" transform="rotate(-0 157.025457 294.15752)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 247.531851 283.605273 
+L 247.531851 79.92 
+" clip-path="url(#pe0215bb72a)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="247.531851" y="294.15752" transform="rotate(-0 247.531851 294.15752)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 338.038246 283.605273 
+L 338.038246 79.92 
+" clip-path="url(#pe0215bb72a)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="338.038246" y="294.15752" transform="rotate(-0 338.038246 294.15752)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 428.54464 283.605273 
+L 428.54464 79.92 
+" clip-path="url(#pe0215bb72a)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="428.54464" y="294.15752" transform="rotate(-0 428.54464 294.15752)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 519.051035 283.605273 
+L 519.051035 79.92 
+" clip-path="url(#pe0215bb72a)" style="fill: none; stroke: #e1e0d9; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="519.051035" y="294.15752" transform="rotate(-0 519.051035 294.15752)">10</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: middle; fill: #52514e" x="333.499531" y="306.81" transform="rotate(-0 333.499531 306.81)">Capacidad adicional en 2033 frente al caso sin data centers (GW)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="98.603481" transform="rotate(-0 62.519063 98.603481)">PELP E2 · base</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="118.260427" transform="rotate(-0 62.519063 118.260427)">PELP E2 · libre</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="149.71154" transform="rotate(-0 62.519063 149.71154)">CEN · base</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16"/>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="169.368486" transform="rotate(-0 62.519063 169.368486)">CEN · libre</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="200.8196" transform="rotate(-0 62.519063 200.8196)">PELP N1 · base</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="220.476546" transform="rotate(-0 62.519063 220.476546)">PELP N1 · libre</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+     <g id="text_14">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="251.927659" transform="rotate(-0 62.519063 251.927659)">PROPIO · base</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20"/>
+     <g id="text_15">
+      <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: end; fill: #52514e" x="62.519063" y="271.584605" transform="rotate(-0 62.519063 271.584605)">PROPIO · libre</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 66.519063 101.365728 
+L 78.137142 101.365728 
+L 78.137142 89.178422 
+L 66.519063 89.178422 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 78.137142 101.365728 
+L 91.0472 101.365728 
+L 91.0472 89.178422 
+L 78.137142 89.178422 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 91.0472 101.365728 
+L 91.0472 101.365728 
+L 91.0472 89.178422 
+L 91.0472 89.178422 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 66.519063 121.022674 
+L 82.375149 121.022674 
+L 82.375149 108.835367 
+L 66.519063 108.835367 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 82.375149 121.022674 
+L 94.923363 121.022674 
+L 94.923363 108.835367 
+L 82.375149 108.835367 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 94.923363 121.022674 
+L 94.923363 121.022674 
+L 94.923363 108.835367 
+L 94.923363 108.835367 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 66.519063 152.473787 
+L 104.626327 152.473787 
+L 104.626327 140.286481 
+L 66.519063 140.286481 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 104.626327 152.473787 
+L 151.047374 152.473787 
+L 151.047374 140.286481 
+L 104.626327 140.286481 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 151.047374 152.473787 
+L 156.942825 152.473787 
+L 156.942825 140.286481 
+L 151.047374 140.286481 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 66.519063 172.130733 
+L 115.558685 172.130733 
+L 115.558685 159.943427 
+L 66.519063 159.943427 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 115.558685 172.130733 
+L 156.063962 172.130733 
+L 156.063962 159.943427 
+L 115.558685 159.943427 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 156.063962 172.130733 
+L 158.541258 172.130733 
+L 158.541258 159.943427 
+L 156.063962 159.943427 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 66.519063 203.581847 
+L 118.721567 203.581847 
+L 118.721567 191.39454 
+L 66.519063 191.39454 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 118.721567 203.581847 
+L 183.573109 203.581847 
+L 183.573109 191.39454 
+L 118.721567 191.39454 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 183.573109 203.581847 
+L 196.143452 203.581847 
+L 196.143452 191.39454 
+L 183.573109 191.39454 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 66.519063 223.238793 
+L 145.315604 223.238793 
+L 145.315604 211.051486 
+L 66.519063 211.051486 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 145.315604 223.238793 
+L 190.320859 223.238793 
+L 190.320859 211.051486 
+L 145.315604 211.051486 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 190.320859 223.238793 
+L 192.783674 223.238793 
+L 192.783674 211.051486 
+L 190.320859 211.051486 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 66.519063 254.689906 
+L 179.426559 254.689906 
+L 179.426559 242.5026 
+L 66.519063 242.5026 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 179.426559 254.689906 
+L 365.606222 254.689906 
+L 365.606222 242.5026 
+L 179.426559 242.5026 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 365.606222 254.689906 
+L 422.493021 254.689906 
+L 422.493021 242.5026 
+L 365.606222 242.5026 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 66.519063 274.346852 
+L 252.244112 274.346852 
+L 252.244112 262.159545 
+L 66.519063 262.159545 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #1baf7a; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 252.244112 274.346852 
+L 360.978992 274.346852 
+L 360.978992 262.159545 
+L 252.244112 262.159545 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #eda100; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 360.978992 274.346852 
+L 369.152353 274.346852 
+L 369.152353 262.159545 
+L 360.978992 262.159545 
+z
+" clip-path="url(#pe0215bb72a)" style="fill: #e87ba4; stroke: #fcfcfb; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 66.519063 283.605273 
+L 600.48 283.605273 
+" style="fill: none; stroke: #c3c2b7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="96.477584" y="97.313325" transform="rotate(-0 96.477584 97.313325)">0,5 GW · 2,2 MW por MW de data center</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="100.353747" y="116.970271" transform="rotate(-0 100.353747 116.970271)">0,6 GW · 2,5 MW por MW de data center</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="162.373208" y="148.421384" transform="rotate(-0 162.373208 148.421384)">2,0 GW · 2,9 MW por MW de data center</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="163.971642" y="168.07833" transform="rotate(-0 163.971642 168.07833)">2,0 GW · 3,0 MW por MW de data center</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="201.573836" y="199.529443" transform="rotate(-0 201.573836 199.529443)">2,9 GW · 3,1 MW por MW de data center</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="198.214057" y="219.186389" transform="rotate(-0 198.214057 219.186389)">2,8 GW · 3,0 MW por MW de data center</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="427.923405" y="250.637503" transform="rotate(-0 427.923405 250.637503)">7,9 GW · 3,7 MW por MW de data center</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="374.582737" y="270.294449" transform="rotate(-0 374.582737 270.294449)">6,7 GW · 3,1 MW por MW de data center</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 600; font-size: 12px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="7.2576" y="19.138125" transform="rotate(-0 7.2576 19.138125)">Con ubicación óptima, cada MW de data center exige 2,5–3,1 MW de capacidad en vez de 2,2–3,7</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 9px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="7.2576" y="37.753594" transform="rotate(-0 7.2576 37.753594)">Capacidad instalada en 2033 por encima del caso sin data centers, por tecnología. Almacenamiento en MW de descarga.</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #898781" transform="translate(7.2576 328.447236)">Las demás tecnologías tienen la misma capacidad que en el caso sin data centers.</text>
+   <text style="font-size: 7.5px; font-family: 'Segoe UI', 'DejaVu Sans'; fill: #898781" transform="translate(7.2576 338.321162)">Fuente: elaboración propia con Switch 2.0.9, red de 31 zonas de la PELP 2023-2027, escenario Carbono Neutralidad.</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_28">
+    <path d="M 6.424 59.415 
+L 14.924 59.415 
+L 14.924 52.36 
+L 6.424 52.36 
+z
+" style="fill: #1baf7a"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start" x="21.724" y="58.82" transform="rotate(-0 21.724 58.82)">Eólica</text>
+   </g>
+   <g id="patch_29">
+    <path d="M 55.272437 59.415 
+L 63.772437 59.415 
+L 63.772437 52.36 
+L 55.272437 52.36 
+z
+" style="fill: #eda100"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start" x="70.572437" y="58.82" transform="rotate(-0 70.572437 58.82)">Solar</text>
+   </g>
+   <g id="patch_30">
+    <path d="M 101.306578 59.415 
+L 109.806578 59.415 
+L 109.806578 52.36 
+L 101.306578 52.36 
+z
+" style="fill: #e87ba4"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'Segoe UI', 'DejaVu Sans'; text-anchor: start" x="116.606578" y="58.82" transform="rotate(-0 116.606578 58.82)">Almacenamiento</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe0215bb72a">
+   <rect x="66.519063" y="79.92" width="533.960938" height="203.685273"/>
+  </clipPath>
+ </defs>
+</svg>

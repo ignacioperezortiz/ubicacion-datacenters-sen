@@ -1,13 +1,13 @@
 # Análisis de resultados
 
-¿Cuánto se ahorra en la planificación del SEN si el modelo elige dónde van los data centers, frente a ubicarlos donde dicen las proyecciones? Switch 2.0.9 sobre la red de 31 zonas de la PELP 2023–2027 (Carbono Neutralidad), 7 períodos (2025–2054) y 6 días típicos de 24 horas. Costos en valor presente (VP) a 2025 con tasa de 6 %, en millones de USD (MMUSD).
+¿Cuánto se ahorra en la planificación del SEN si el modelo elige dónde van los data centers, frente a ubicarlos donde dicen las proyecciones? Switch 2.0.9 sobre la red de 31 zonas de la PELP 2023–2027 (Carbono Neutralidad), 4 períodos (2025–2035) y 12 días típicos de 24 horas. El período 2025 no tiene inversión, y la flota real desde 2024 (10,3 GW de baterías y 5,1 GW de solar FV) entra como costo hundido ([DATOS_Y_SUPUESTOS.md, sección 4.4](DATOS_Y_SUPUESTOS.md#44-flota-real-desde-2024); [FORMULACION.md, sección 4.9](FORMULACION.md#49-primer-período-sin-inversión)). Costos en valor presente (VP) a 2025 con tasa de 6 %, en millones de USD (MMUSD).
 
 Cada cifra sale de una tabla de `resultados/tablas/`, indicada en cada sección. El modelo está en [FORMULACION.md](FORMULACION.md) y las entradas en [DATOS_Y_SUPUESTOS.md](DATOS_Y_SUPUESTOS.md).
 
 **Casos.** `SIN_DC` es Carbono Neutralidad sin data centers proyectados. Cada uno de los 4 escenarios de data centers se resuelve dos veces:
 
 - **Base:** los data centers en las zonas que indica la proyección.
-- **Libre:** los mismos MW en los mismos períodos; el modelo elige la zona de lo que se agrega desde 2030 entre las 26 barras candidatas. Lo de los períodos 2025 y 2027 queda en su zona proyectada y un data center no se traslada.
+- **Libre:** los mismos MW en los mismos períodos; el modelo elige la zona de lo que se agrega desde 2030 entre las 26 barras candidatas. Lo de los períodos 2025 y 2027 queda en su zona proyectada y un data center no se traslada. La sección 7 deja elegir desde 2027.
 
 **Definiciones.** *Costo extra* = costo del caso − costo de `SIN_DC`. *Ahorro* = costo base − costo libre. *Reubicable* = la demanda que se agrega después de 2027, el último período antes de 2030; es la única que el caso libre puede mover.
 
@@ -15,13 +15,15 @@ Cada cifra sale de una tabla de `resultados/tablas/`, indicada en cada sección.
 
 ## 1. Resumen de hallazgos
 
-1. **Ubicar bien ahorra 179,1, 499,7, 619,7 y 2.401,9 MMUSD** en PELP E2, CEN, PELP N1 y PROPIO. Es entre el 14,3 % y el 24,7 % del costo extra que agregan los data centers, y entre el 0,41 % y el 4,6 % del costo total del sistema.
-2. **El ahorro por MWh reubicado es de 11,9 a 14,0 USD/MWh en los 4 escenarios.** El ahorro relativo sigue a la parte reubicable de la energía de data centers en VP: CEN, PELP E2, PELP N1 y PROPIO, con el 47 %, el 58 %, el 60 % y el 77 %, ahorran el 14,3 %, el 17,2 %, el 17,7 % y el 24,7 % del costo extra.
-3. **Lo reubicable va todo al sur:** a Nueva Ancud en los 4 escenarios y, en PROPIO, también a Río Malleco, Pichirropulli y Nueva Puerto Montt. En 2040, sin data centers, abastecer 1 MW plano cuesta 23,0–25,3 USD/MWh en el sur y 37,5–38,1 USD/MWh en las zonas proyectadas. El sur exporta el 64 % de lo que genera; el corredor Ancoa – Nueva Charrúa llega a su tope de ampliación en los 9 casos, y Mulchén – Río Malleco, en todos salvo PROPIO libre.
-4. **Con la ubicación óptima se construye más eólica (0,8 a 4,9 GW), menos solar FV (0,7 a 7,6 GW), menos baterías y bombeo, y entre 1,7 y 8,1 GW menos de transmisión.** Cada MW de data center suma 4,1–4,2 MW a la capacidad instalada en 2050, en vez de 4,8–5,5. Entre el 77 % y el 86 % del ahorro es menor inversión en generación y almacenamiento y menos combustible.
-5. **La expansión eficiente es eólica, solar y almacenamiento.** Sin data centers, en 2050 hay 42,9 GW eólicos, 47,7 GW solares y 16,9 GW de almacenamiento; eólica y solar dan el 92,0 % de la generación y las renovables el 98,3 %. En los 9 casos el modelo decide invertir solo en eólica, solar FV, baterías y bombeo.
-6. **La ubicación óptima reduce las emisiones acumuladas 2025–2054 entre 1,3 y 7,0 Mt CO₂.** Vertimiento solar y eólico en 2050: 5,9–6,3 % en PELP E2, CEN y PELP N1, con o sin reubicación; en PROPIO baja de 7,2 % a 5,8 %.
-7. **Cada corrida tarda entre 10,0 y 17,6 minutos;** entre el 72 % y el 80 % es Gurobi (presolve, barrera y crossover).
+1. **Ubicar bien ahorra 30,9, 65,6, 118,6 y 394,9 MMUSD** en PELP E2, CEN, PELP N1 y PROPIO. Es entre el 5,1 % y el 15,1 % del costo extra que agregan los data centers, y entre el 0,21 % y el 2,31 % del costo total del sistema.
+2. **El ahorro por MWh reubicado es de 7,3 a 8,4 USD/MWh en los 4 escenarios.** El ahorro relativo sigue a la parte reubicable de la energía de data centers en VP: CEN, PELP E2, PELP N1 y PROPIO, con el 27 %, el 44,5 %, el 45,4 % y el 64 %, ahorran el 5,1 %, el 9,3 %, el 10,8 % y el 15,1 % del costo extra.
+3. **Lo reubicable va al sur:** todo en PELP E2, CEN y PELP N1, sobre todo a Nueva Ancud, y el 90 % en PROPIO, que pone el 9 % en Parinas (norte grande) y el 0,5 % en Mulchén. En 2033, sin data centers, abastecer 1 MW plano cuesta 20,9–22,3 USD/MWh en el sur y 31,4 en las zonas proyectadas.
+4. **El ahorro es sobre todo combustible:** del 69 % al 108 % en PELP E2, CEN y PELP N1, y el 40 % en PROPIO, donde el 47 % es menor inversión. Con la ubicación óptima se construye más eólica, menos solar FV y bombeo, y entre 0,15 y 1,16 GW menos de transmisión.
+5. **La expansión eficiente es eólica y solar sobre la flota real de baterías.** Sin data centers, en 2033 eólica y solar dan el 84,9 % de la generación y las renovables el 97,5 %. En los 9 casos el modelo invierte solo en eólica, solar FV y bombeo; no agrega baterías.
+6. **La ubicación óptima reduce las emisiones acumuladas 2025–2035 entre 0,6 y 3,1 Mt CO₂.** Vertimiento solar y eólico en 2033: 3,5–3,7 % en PELP E2, CEN y PELP N1, con o sin reubicación; en PROPIO baja de 4,4 % a 4,2 %.
+7. **Con la ubicación libre desde 2027, el ahorro sube a 89,4, 217,8, 202,8 y 632,0 MMUSD** (17,1–26,9 % del costo extra): lo de 2027 va a Parinas y lo de 2030 en adelante, sobre todo al sur.
+8. **Con la eólica candidata 10 % más cara, el ahorro baja a 29,6, 62,2, 112,5 y 371,8 MMUSD** (4,8–13,8 % del costo extra) y lo reubicable sigue yendo al sur.
+9. **Cada corrida tarda entre 5,3 y 6,0 minutos;** entre el 45 % y el 49 % es Gurobi (presolve, barrera y crossover).
 
 ---
 
@@ -36,31 +38,31 @@ Demanda de data centers que se agrega al modelo, en MW medios: carga plana, el m
 | PELP N1 | PELP 2028–2032, escenario N1 | Polpaico 500, Quillota 500, Kimal 220 |
 | PROPIO | Solicitudes de conexión vigentes ante el Coordinador | Polpaico 500, Alto Jahuel 500, Quillota 500 |
 
-| Escenario | 2025 | 2027 | 2030 | 2035 | 2050 | GWh/año en 2050 | Reubicable en 2050 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| PELP E2 | 0 | 99 | 225 | 273 | 331 | 2.904 | 232 MW (70 %) |
-| CEN | 138 | 382 | 634 | 750 | 1.224 | 10.725 | 843 MW (69 %) |
-| PELP N1 | 38 | 324 | 750 | 1.023 | 1.081 | 9.474 | 757 MW (70 %) |
-| PROPIO | 20 | 460 | 1.938 | 2.360 | 3.733 | 32.699 | 3.226 MW (86 %) |
+| Escenario | 2025 | 2027 | 2030 | 2033 | GWh/año en 2033 | Reubicable en 2033 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| PELP E2 | 0 | 99 | 211 | 252 | 2.204 | 153 MW (61 %) |
+| CEN | 138 | 382 | 612 | 678 | 5.938 | 296 MW (44 %) |
+| PELP N1 | 38 | 324 | 661 | 927 | 8.117 | 603 MW (65 %) |
+| PROPIO | 20 | 460 | 1.818 | 2.150 | 18.838 | 1.644 MW (76 %) |
 
 Tablas: `escenarios_dc.csv`, `escenarios_dc_resumen.csv`. Desde 2031, la capacidad de CEN crece 3 % anual. Desde 2033, la demanda total de data centers de PROPIO crece 3 % anual, y ese crecimiento es reubicable. PELP E2 y PELP N1 siguen la trayectoria de la PELP. PROPIO incluye carga fija (llenado de campus ya conectados en Polpaico y Alto Jahuel), que no se mueve en ningún caso: 12 MW medios en 2025, 69 en 2027 y 115 desde 2030.
 
 ![Trayectorias de demanda de data centers](../resultados/figuras/i_demanda_dc.png)
 
-Lo de los períodos 2025 y 2027 queda comprometido en las zonas proyectadas: 382 de los 1.224 MW de 2050 en CEN, 99 de 331 en PELP E2, 324 de 1.081 en PELP N1 y 507 de 3.733 en PROPIO (con la carga fija). CEN tiene la menor parte reubicable, el 69 %; PELP E2 y PELP N1, el 70 %, y PROPIO, el 86 %.
+Lo de los períodos 2025 y 2027 queda comprometido en las zonas proyectadas: 382 de los 678 MW de 2033 en CEN, 99 de 252 en PELP E2, 324 de 927 en PELP N1 y 507 de 2.150 en PROPIO (con la carga fija). CEN tiene la menor parte reubicable, el 44 %, y PROPIO la mayor, el 76 %.
 
 ---
 
 ## 3. Costo extra y ahorro
 
-El sistema sin data centers cuesta **42.618,8 MMUSD**.
+El sistema sin data centers cuesta **14.515,7 MMUSD**.
 
 | Escenario | Costo base | Costo libre | Extra base | Extra libre | Ahorro | Ahorro / extra | Ahorro / total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| PELP E2 | 43.658,7 | 43.479,5 | 1.039,9 | 860,8 | 179,1 | 17,2 % | 0,41 % |
-| CEN | 46.115,0 | 45.615,4 | 3.496,2 | 2.996,6 | 499,7 | 14,3 % | 1,08 % |
-| PELP N1 | 46.121,6 | 45.502,0 | 3.502,8 | 2.883,2 | 619,7 | 17,7 % | 1,34 % |
-| PROPIO | 52.343,2 | 49.941,3 | 9.724,4 | 7.322,5 | 2.401,9 | 24,7 % | 4,59 % |
+| PELP E2 | 14.847,9 | 14.817,0 | 332,2 | 301,4 | 30,9 | 9,3 % | 0,21 % |
+| CEN | 15.792,6 | 15.727,0 | 1.276,9 | 1.211,3 | 65,6 | 5,1 % | 0,42 % |
+| PELP N1 | 15.617,0 | 15.498,5 | 1.101,4 | 982,8 | 118,6 | 10,8 % | 0,76 % |
+| PROPIO | 17.132,6 | 16.737,7 | 2.616,9 | 2.222,0 | 394,9 | 15,1 % | 2,31 % |
 
 ![Costo extra y ahorro por escenario](../resultados/figuras/a_costo_extra_y_ahorro.png)
 
@@ -68,18 +70,19 @@ Por MWh, con la energía también en VP 2025:
 
 | Escenario | Energía DC (TWh VP) | Extra base (USD/MWh) | Extra libre (USD/MWh) | Energía reubicable (TWh VP) | Ahorro por MWh DC | Ahorro por MWh reubicado |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| PELP E2 | 24,8 | 41,9 | 34,7 | 14,5 | 7,2 | 12,4 |
-| CEN | 79,3 | 44,1 | 37,8 | 37,2 | 6,3 | 13,4 |
-| PELP N1 | 86,7 | 40,4 | 33,3 | 52,2 | 7,2 | 11,9 |
-| PROPIO | 223,3 | 43,5 | 32,8 | 171,0 | 10,8 | 14,0 |
+| PELP E2 | 9,5 | 35,1 | 31,9 | 4,2 | 3,3 | 7,3 |
+| CEN | 30,8 | 41,4 | 39,3 | 8,4 | 2,1 | 7,8 |
+| PELP N1 | 32,5 | 33,8 | 30,2 | 14,8 | 3,6 | 8,0 |
+| PROPIO | 73,3 | 35,7 | 30,3 | 47,1 | 5,4 | 8,4 |
 
-Tablas: `costos.csv`, `escenarios_dc_resumen.csv`.
+Tablas: `costos.csv`, `escenarios_dc_resumen.csv`, `costos_anuales.csv` (por período).
 
 ![Ahorro relativo y por MWh](../resultados/figuras/b_ahorro_relativo.png)
 
-- **Abastecer un data center cuesta al sistema 40,4–44,1 USD/MWh con la ubicación proyectada** y 32,8–37,8 USD/MWh con la óptima.
-- **El ahorro escala con lo que se puede mover.** Por MWh reubicado es de 11,9 a 14,0 USD/MWh en los 4 escenarios, aunque su demanda de 2050 va de 331 a 3.733 MW. Las diferencias en el ahorro relativo vienen de la parte comprometida en 2025 y 2027: con el 47–60 % de su energía en VP reubicable, CEN, PELP E2 y PELP N1 ahorran el 14,3–17,7 % del costo extra; PROPIO, con el 77 %, el 24,7 %.
-- **Es también un umbral.** Ubicar un data center en la zona elegida conviene al sistema mientras lo que cuesta llevarlo allá (conexión, terreno, fibra, latencia), que el modelo no incluye, sea menor que unos 12 a 14 USD por MWh reubicado.
+- **Abastecer un data center cuesta al sistema 33,8–41,4 USD/MWh con la ubicación proyectada** y 30,2–39,3 USD/MWh con la óptima.
+- **El ahorro escala con lo que se puede mover.** Por MWh reubicado es de 7,3 a 8,4 USD/MWh en los 4 escenarios, aunque su demanda de 2033 va de 252 a 2.150 MW.
+- **El ahorro se concentra en 2033** (77–86 %): en 2030 el sur y el centro tienen precios parecidos (sección 6).
+- **Es también un umbral.** Ubicar un data center en la zona elegida conviene mientras lo que cuesta llevarlo allá (conexión, terreno, fibra, latencia), que el modelo no incluye, sea menor que unos 7 a 8 USD por MWh reubicado.
 
 ---
 
@@ -89,20 +92,20 @@ Ahorro (base − libre) por componente del costo total, en MMUSD y en % del ahor
 
 | Componente | PELP E2 | CEN | PELP N1 | PROPIO |
 | --- | ---: | ---: | ---: | ---: |
-| Inversión y O&M fijo de generación y almacenamiento | 58,6 (32,7 %) | 294,9 (59,0 %) | 288,2 (46,5 %) | 1.726,0 (71,9 %) |
-| Combustible | 79,4 (44,3 %) | 99,9 (20,0 %) | 205,6 (33,2 %) | 340,0 (14,2 %) |
-| Transmisión (inversión y O&M fijo) | 21,8 (12,2 %) | 70,1 (14,0 %) | 65,5 (10,6 %) | 229,7 (9,6 %) |
-| Impuesto al CO₂ | 12,3 (6,9 %) | 24,7 (4,9 %) | 39,9 (6,4 %) | 71,3 (3,0 %) |
-| O&M variable | 7,0 (3,9 %) | 10,0 (2,0 %) | 20,5 (3,3 %) | 34,8 (1,4 %) |
-| **Total** | **179,1** | **499,7** | **619,7** | **2.401,9** |
+| Inversión y O&M fijo de generación y almacenamiento | −10,3 (−33,3 %) | −5,0 (−7,7 %) | 20,6 (17,4 %) | 186,6 (47,3 %) |
+| Combustible | 33,3 (107,9 %) | 56,0 (85,5 %) | 81,3 (68,6 %) | 158,8 (40,2 %) |
+| Transmisión (inversión y O&M fijo) | 1,8 (5,7 %) | 2,8 (4,2 %) | 2,1 (1,8 %) | 11,1 (2,8 %) |
+| Impuesto al CO₂ | 3,8 (12,4 %) | 6,9 (10,5 %) | 9,0 (7,6 %) | 22,4 (5,7 %) |
+| O&M variable | 2,2 (7,2 %) | 4,9 (7,5 %) | 5,5 (4,7 %) | 15,9 (4,0 %) |
+| **Total** | **30,9** | **65,6** | **118,6** | **394,9** |
 
 Tabla: `costos_por_componente.csv` (columnas `base - libre`). Energía no suministrada: 0 en los 9 casos.
 
 ![Ahorro por tipo de costo](../resultados/figuras/c_ahorro_por_tipo_de_costo.png)
 
-- **Inversión en generación y almacenamiento:** 71,9 % del ahorro en PROPIO y 32,7 % en PELP E2. Con la ubicación proyectada es entre el 68,4 % y el 81,9 % del costo extra.
-- **Combustible:** 14,2 % en PROPIO y 44,3 % en PELP E2.
-- **Transmisión:** entre 9,6 % y 14,0 % del ahorro; su costo extra con la ubicación proyectada es entre el 2,2 % y el 3,2 % del costo extra total.
+- **Combustible:** la eólica nueva del centro-sur y el sur reemplaza gas; en 2033, el caso libre genera entre 265 y 1.232 GWh menos con gas (`matriz_generacion.csv`).
+- **Inversión en generación y almacenamiento:** baja en PROPIO y PELP N1 (menos solar FV y bombeo); en PELP E2 y CEN sube, por la eólica, y se recupera en combustible. Con la ubicación proyectada, esta inversión es entre el 42 % y el 69 % del costo extra.
+- **Transmisión:** con la ubicación proyectada, su costo extra va de −7,0 a 15,6 MMUSD, menos del 1 % del costo extra.
 
 ---
 
@@ -110,249 +113,266 @@ Tabla: `costos_por_componente.csv` (columnas `base - libre`). Energía no sumini
 
 ### 5.1 Matriz de capacidad y generación
 
-Capacidad instalada sin data centers, en GW, y participación en la generación de 2050:
+Capacidad instalada sin data centers, en GW, y participación en la generación de 2033:
 
-| Familia (GW) | 2025 | 2027 | 2030 | 2035 | 2040 | 2045 | 2050 | Generación 2050 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Hidro | 7,9 | 7,9 | 7,9 | 7,9 | 7,9 | 7,9 | 7,9 | 5,5 % |
-| Gas | 4,6 | 4,9 | 4,9 | 4,9 | 4,9 | 4,9 | 4,9 | 1,3 % |
-| Eólica | 9,0 | 9,6 | 17,7 | 29,8 | 34,3 | 37,7 | 42,9 | 49,3 % |
-| Solar | 10,4 | 10,9 | 10,9 | 17,6 | 17,6 | 33,2 | 47,7 | 42,7 % |
-| Almacenamiento | 1,0 | 4,0 | 4,3 | 5,8 | 6,2 | 11,1 | 16,9 | – |
-| Biomasa y otras | 0,8 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 | 1,0 % |
-| Carbón | 3,7 | 1,6 | 1,6 | 0,7 | 0,7 | 0,7 | 0,7 | 0,2 % |
-| Diésel | 3,3 | 3,3 | 3,3 | 3,3 | 3,3 | 3,3 | 3,3 | 0,1 % |
-| **Total** | **40,7** | **43,2** | **51,6** | **71,0** | **76,0** | **99,8** | **125,3** | 100 % |
+| Familia (GW) | 2025 | 2027 | 2030 | 2033 | Generación 2033 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Hidro | 7,9 | 7,9 | 7,9 | 7,9 | 10,4 % |
+| Gas | 4,6 | 4,9 | 4,9 | 4,9 | 1,9 % |
+| Eólica | 4,2 | 9,1 | 14,4 | 19,8 | 50,7 % |
+| Solar | 10,7 | 16,6 | 16,6 | 19,3 | 34,2 % |
+| Almacenamiento | 1,7 | 11,0 | 11,2 | 11,2 | – |
+| Biomasa y otras | 0,8 | 1,0 | 1,0 | 1,0 | 2,3 % |
+| Carbón | 3,7 | 1,6 | 1,6 | 1,2 | < 0,1 % |
+| Diésel | 3,3 | 3,3 | 3,3 | 3,3 | 0,4 % |
+| **Total** | **36,9** | **55,4** | **60,9** | **68,7** | 100 % |
 
-Tabla: `matriz_generacion.csv` (por grupo de tecnología, en los 9 casos). Solar incluye la CSP; biomasa y otras incluye biogás, geotermia y cogeneración; el carbón que queda desde 2035 es co-combustión con amoníaco. La participación excluye la descarga del almacenamiento.
+Tabla: `matriz_generacion.csv` (por grupo de tecnología, en los 9 casos). Solar incluye la CSP; biomasa y otras incluye biogás, geotermia y cogeneración; el carbón de 2033 son Cochrane y Petropower (492 MW) y la co-combustión con amoníaco de Guacolda (701 MW). La participación excluye la descarga del almacenamiento.
 
-- La generación sin data centers pasa de 99.224 GWh en 2025 a 314.537 GWh en 2050.
-- La eólica es la primera fuente desde 2025 (30,9 % ese año) y la solar crece sobre todo en 2045 y 2050.
-- En 2050 el almacenamiento tiene 40,5 GWh en baterías y 75,5 GWh en bombeo.
+La generación sin data centers pasa de 97.781 GWh en 2025 a 137.414 GWh en 2033. La solar es la primera fuente en 2025 y 2027, y la eólica desde 2030. El almacenamiento son las baterías existentes y reales, 11,2 GW y 46,6 GWh desde 2030.
 
 ![Matriz de capacidad por caso](../resultados/figuras/d_matriz_capacidad.png)
 
-Capacidad adicional en 2050 frente a `SIN_DC`, en GW. Las demás tecnologías no cambian:
+Capacidad adicional en 2033 frente a `SIN_DC`, en GW. Las demás tecnologías no cambian:
 
 | Caso | Eólica | Solar | Almacenamiento | Total | MW por MW de DC |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| PELP E2 · base | −0,02 | 1,16 | 0,44 | 1,58 | 4,8 |
-| PELP E2 · libre | 0,75 | 0,49 | 0,10 | 1,35 | 4,1 |
-| CEN · base | 1,01 | 3,83 | 1,32 | 6,16 | 5,0 |
-| CEN · libre | 2,86 | 1,76 | 0,50 | 5,11 | 4,2 |
-| PELP N1 · base | 0,69 | 3,31 | 1,22 | 5,23 | 4,8 |
-| PELP N1 · libre | 2,49 | 1,55 | 0,44 | 4,48 | 4,1 |
-| PROPIO · base | 2,56 | 13,31 | 4,61 | 20,48 | 5,5 |
-| PROPIO · libre | 7,47 | 5,75 | 2,14 | 15,36 | 4,1 |
+| PELP E2 · base | 0,26 | 0,29 | 0,00 | 0,54 | 2,2 |
+| PELP E2 · libre | 0,35 | 0,28 | 0,00 | 0,63 | 2,5 |
+| CEN · base | 0,84 | 1,03 | 0,13 | 2,00 | 2,9 |
+| CEN · libre | 1,08 | 0,90 | 0,05 | 2,03 | 3,0 |
+| PELP N1 · base | 1,15 | 1,43 | 0,28 | 2,86 | 3,1 |
+| PELP N1 · libre | 1,74 | 0,99 | 0,05 | 2,79 | 3,0 |
+| PROPIO · base | 2,50 | 4,11 | 1,26 | 7,87 | 3,7 |
+| PROPIO · libre | 4,10 | 2,40 | 0,18 | 6,69 | 3,1 |
 
-![Capacidad que agregan los data centers en 2050](../resultados/figuras/d2_capacidad_extra_2050.png)
+![Capacidad que agregan los data centers en 2033](../resultados/figuras/d2_capacidad_extra_final.png)
 
-Con la ubicación proyectada, los data centers se abastecen sobre todo con solar y almacenamiento. Con la óptima, el almacenamiento baja en los 4 escenarios y la eólica nueva, sobre todo en el centro-sur y el sur (sección 5.4 y `expansion_por_zona.csv`), pasa a ser la mayor parte en PELP E2, CEN y PELP N1; en PROPIO sube de 2,6 a 7,5 GW y supera a la solar.
+Con la ubicación proyectada, los data centers se abastecen sobre todo con solar, y en CEN, PELP N1 y PROPIO también con bombeo. Con la óptima, la eólica del centro-sur y el sur (sección 5.4) pasa a ser la mayor parte en los 4 escenarios y el bombeo baja; por esa eólica, PELP E2 y CEN instalan algo más de capacidad por MW de data center.
 
 ### 5.2 Inversiones nuevas por tecnología
 
-MW construidos entre 2025 y 2050 sin data centers. Comprometidos son las obras fijas en las entradas; desde el inicio en 2025 no incluyen ninguna inversión decidida por AMEBA, y las BESS «ley» (2.000 MW, costo 0, desde 2027) son candidatas:
+MW construidos entre 2025 y 2033 sin data centers. Comprometidos son las obras fijas en las entradas: la flota real desde 2024 y las obras de AMEBA con fecha, sin ninguna inversión decidida por AMEBA:
 
 | Grupo | MW construidos | Comprometidos | Decididos por el modelo | MWh de almacenamiento |
 | --- | ---: | ---: | ---: | ---: |
-| Baterías | 10.708 | 1.019 | 9.689 | 44.866 |
+| Baterías | 10.290 | 10.290 | 0 | 43.322 |
 | Biomasa y biogás | 200 | 200 | 0 | – |
-| Bombeo | 7.232 | 0 | 7.232 | 75.467 |
-| Carbón con co-combustión de amoníaco | 2.379 | 2.379 | 0 | – |
-| Eólica | 39.009 | 0 | 39.009 | – |
+| Carbón con co-combustión de amoníaco | 977 | 977 | 0 | – |
+| Eólica | 15.870 | 310 | 15.560 | – |
 | Gas ciclo abierto y motores | 300 | 300 | 0 | – |
-| Solar FV | 42.461 | 0 | 42.461 | – |
+| Solar FV | 11.517 | 5.090 | 6.427 | – |
 
-Los MW construidos incluyen reposiciones dentro del horizonte (las baterías nuevas duran 15 años). Los topes anuales de AMEBA a la FV y la eólica nuevas, sumados en los años de cada período, no restringen ([DATOS_Y_SUPUESTOS.md](DATOS_Y_SUPUESTOS.md)): sin data centers, el período 2025 construye 2.609 MW de FV y 5.062 MW eólicos. En los 9 casos, el modelo decide invertir solo en eólica, solar FV, baterías y bombeo.
+Los topes de AMEBA a la FV y la eólica nuevas (150.000 MW por período desde 2027) no restringen: lo más que se decide en un período son 8.703 MW eólicos. En los 9 casos, el modelo decide invertir solo en eólica, solar FV y bombeo.
 
-Diferencia de MW construidos 2025–2050, libre − base:
-
-| Grupo | PELP E2 | CEN | PELP N1 | PROPIO |
-| --- | ---: | ---: | ---: | ---: |
-| Eólica | +769 | +1.851 | +1.802 | +4.908 |
-| Solar FV | −681 | −2.093 | −1.767 | −7.632 |
-| Baterías | −121 | −32 | −109 | −836 |
-| Bombeo | −219 | −789 | −678 | −1.633 |
+MW construidos 2025–2033, libre − base, en PELP E2, CEN, PELP N1 y PROPIO: eólica +94, +242, +588 y +1.609; solar FV −8, −131, −439 y −1.711; bombeo 0, −76, −223 y −1.076. Las baterías no cambian.
 
 Tablas: `inversiones_por_tecnologia.csv`, `inversiones_libre_menos_base.csv` (con la diferencia por período).
 
 ![Cambios en inversión, libre − base](../resultados/figuras/e_inversion_libre_menos_base.png)
 
-La ubicación de los períodos 2025 y 2027 es la misma en ambos modos, pero la inversión de esos períodos puede cambiar porque el caso libre anticipa dónde irá la carga desde 2030: en 2025–2027 construye entre 29 (PELP E2) y 760 MW (PROPIO) menos de solar FV.
+La ubicación de 2027 es la misma en ambos modos, pero su inversión cambia porque el caso libre anticipa dónde irá la carga desde 2030: en 2027, PROPIO libre construye 159 MW menos de solar FV; PELP N1 libre, 72 MW menos de FV y 37 MW más de eólica, y PELP E2 libre, 25 MW más de FV.
 
 ### 5.3 Transmisión
 
-MW agregados a los corredores entre 2025 y 2050 (incluye las obras comprometidas) e inversión overnight, sin descontar, en MMUSD:
+MW agregados a los corredores entre 2025 y 2033 (incluye las obras comprometidas) e inversión overnight, sin descontar, en MMUSD:
 
 | Escenario | Ampliado base (GW) | Ampliado libre (GW) | Libre − base (GW) | Inversión base | Inversión libre | Libre − base |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| PELP E2 | 81,3 | 79,3 | −2,0 | 5.910 | 5.794 | −116 |
-| CEN | 85,3 | 82,7 | −2,6 | 6.198 | 5.986 | −212 |
-| PELP N1 | 83,0 | 81,4 | −1,7 | 6.021 | 5.881 | −140 |
-| PROPIO | 94,8 | 86,8 | −8,1 | 6.901 | 6.248 | −653 |
+| PELP E2 | 14,3 | 14,1 | −0,17 | 1.804 | 1.790 | −14 |
+| CEN | 14,1 | 14,0 | −0,15 | 1.793 | 1.771 | −22 |
+| PELP N1 | 15,0 | 14,4 | −0,57 | 1.805 | 1.786 | −18 |
+| PROPIO | 16,4 | 15,3 | −1,16 | 1.835 | 1.839 | +4 |
 
-Sin data centers se amplían 77,9 GW. Las obras comprometidas son 2.660 MW: el HVDC Kimal–Lo Aguirre (2.000 MW, corredor Kimal 500 – Alto Jahuel 500) y Río Malleco–Pichirropulli (660 MW), ambas en 2030. Los 2.672 MW que AMEBA construyó hasta 2025 no entran como dato: los decide el modelo.
+Sin data centers se amplían 14,2 GW. Las obras comprometidas son 2.660 MW: el HVDC Kimal–Lo Aguirre (2.000 MW, corredor Kimal 500 – Alto Jahuel 500) y Río Malleco–Pichirropulli (660 MW), ambas en 2030. Lo que AMEBA construyó hasta 2025 lo decide el modelo. Dentro del horizonte, cada corredor de la red se amplía a lo más 500 MW (300 en dos).
 
-| Escenario | Mayores reducciones (MW) | Mayores aumentos (MW) |
-| --- | --- | --- |
-| PELP E2 | Nueva Pozo Almonte 220 – Lagunas 220 (−395), Lagunas 220 – Kimal 220 (−308), Kimal 500 – Los Changos 500 (−232) | Los Changos 500 – Parinas 500 (+115), Concepción 500 – Nueva Charrúa 500 (+30) |
-| CEN | Pichirropulli 500 – Nueva Puerto Montt 500 (−429), Río Malleco 500 – Pichirropulli 500 (−429), Parinas 500 – Cumbre 500 (−419) | Nueva Cardones 500 – Nueva Maitencillo 500 (+407), Los Changos 500 – Parinas 500 (+286), Nueva Pozo Almonte 220 – Lagunas 220 (+167) |
-| PELP N1 | Lagunas 220 – Kimal 220 (−577), Pichirropulli 500 – Nueva Puerto Montt 500 (−475), Nueva Zaldívar 220 – Parinas 500 (−453) | Nueva Pozo Almonte 220 – Lagunas 220 (+457), Nueva Cardones 500 – Nueva Maitencillo 500 (+375), Nueva Pan de Azúcar 500 – Polpaico 500 (+334) |
-| PROPIO | Río Malleco 500 – Pichirropulli 500 (−1.473), Los Changos 500 – Los Changos 220 (−1.462), Lagunas 220 – Kimal 220 (−1.360) | Nueva Pozo Almonte 220 – Lagunas 220 (+1.190), Polpaico 500 – Alto Jahuel 500 (+552), Los Changos 500 – Parinas 500 (+378) |
-
-Tablas: `transmision_ampliaciones.csv` (por corredor y período), `transmision_libre_menos_base.csv` (totales, tope y diferencia por período).
+Tablas: `transmision_ampliaciones.csv` (por corredor y período), `transmision_libre_menos_base.csv` (por corredor: totales, tope y diferencia por período).
 
 ![Transmisión ampliada por corredor](../resultados/figuras/f_transmision_por_corredor.png)
 
-- **Menos transmisión, en el norte y en el sur.** En el norte grande baja porque ya no hay que llevar tanta energía solar al centro; ahí están las mayores reducciones de PELP E2 y PELP N1. En el sur baja porque la energía se consume allí: Río Malleco–Pichirropulli y Pichirropulli–Nueva Puerto Montt bajan en los 4 escenarios (de unos 120 MW en PELP E2 a 1.473 MW en PROPIO) y encabezan la lista en CEN y PROPIO. Algunos corredores suben, como Nueva Pozo Almonte–Lagunas en PELP N1 y PROPIO.
-- **2 corredores llegan a su tope de ampliación en los 9 casos:** Ancoa 500 – Nueva Charrúa 500 y Los Changos 220 – Nueva Zaldívar 220. Mulchén 500 – Río Malleco 500 llega a su tope en los 8 casos que no son PROPIO libre. En PROPIO base llegan al tope además Lagunas 220 – Kimal 220, Los Changos 500 – Los Changos 220, Cumbre 500 – Nueva Cardones 500, Nueva Maitencillo 500 – Nueva Pan de Azúcar 500 y Nueva Charrúa 500 – Mulchén 500.
-- **En dinero:** la inversión overnight en transmisión baja entre 116 y 653 MMUSD; en VP, la transmisión explica entre 21,8 y 229,7 MMUSD del ahorro (sección 4).
+- **Menos transmisión hacia el centro y desde los polos del norte.** Alto Jahuel 500 – Ancoa 500, por donde la energía del centro-sur llega a Santiago, se amplía entre 76 y 150 MW menos en los 4 escenarios, y Nueva Puerto Montt 500 – Nueva Ancud 500 deja de ampliarse (−31 a −33 MW). Bajan los enlaces de los polos donde se construye menos solar: Polo Tocopilla A1 en PELP N1 (−381 MW) y Polo Antofagasta B1 en PROPIO (−973 MW). En PROPIO suben Pichirropulli 500 – Nueva Puerto Montt 500 (+273 MW) y Río Malleco 500 – Pichirropulli 500 (+116 MW), entre zonas del sur que reciben carga. Por eso la inversión overnight de PROPIO sube 4 MMUSD: lo que deja de ampliarse es sobre todo el enlace de un polo, de costo casi nulo.
+- **7 corredores llegan a su tope de ampliación en los 9 casos:** los tres de Parinas 500 (hacia Los Changos 500, Nueva Zaldívar 220 y Cumbre 500), Cumbre 500 – Nueva Cardones 500, Nueva Pan de Azúcar 500 – Polpaico 500, Ancoa 500 – Nueva Charrúa 500 y Nueva Charrúa 500 – Mulchén 500. Nueva Cardones 500 – Nueva Maitencillo 500 llega en los 7 casos que no son PROPIO.
 
 ### 5.4 Expansión por zona
 
-MW nuevos 2025–2050 (generación y almacenamiento) por macrozona sin data centers, en GW, y diferencia libre − base:
+MW nuevos 2025–2033 de generación y almacenamiento (con la flota real y las obras comprometidas) por macrozona sin data centers, en GW, y diferencia libre − base:
 
 | Macrozona | Sin DC (GW nuevos) | PELP E2 | CEN | PELP N1 | PROPIO |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Norte Grande | 55,6 | −1,27 | −2,37 | −3,74 | −8,85 |
-| Norte Chico | 17,1 | +0,26 | −0,12 | +1,16 | −0,14 |
-| Centro | 5,8 | −0,02 | −0,42 | +0,03 | −0,80 |
-| Centro-Sur | 11,4 | +0,60 | +1,42 | +1,41 | +2,26 |
-| Sur | 12,4 | +0,17 | +0,43 | +0,39 | +2,33 |
+| Norte Grande | 21,0 | −0,03 | −0,27 | −0,91 | −3,26 |
+| Norte Chico | 6,9 | 0,00 | −0,11 | −0,19 | +0,01 |
+| Centro | 2,7 | +0,02 | 0,00 | +0,06 | −0,10 |
+| Centro-Sur | 5,8 | −0,09 | +0,03 | +0,17 | +0,62 |
+| Sur | 2,8 | +0,18 | +0,39 | +0,79 | +1,55 |
 
 Tablas: `expansion_por_zona.csv` (por zona, período y tecnología), `expansion_zona_libre_menos_base.csv` (por zona), `expansion_por_macrozona.csv`.
 
-- **El norte grande concentra la expansión:** 55,6 de los 102,3 GW nuevos sin data centers.
-- **Con la ubicación óptima, la expansión se mueve del norte grande al centro-sur y al sur** en los 4 escenarios. Capacidad nueva del sur: 12,4 GW sin data centers y 16,1 GW en PROPIO libre.
-- **Zonas que más cambian, libre − base.** En PROPIO, suben Nueva Zaldívar (+2,0 GW), Nueva Cardones (+1,8 GW) y Nueva Ancud (+1,6 GW), y bajan Lagunas (−6,1 GW), Los Changos 220 (−3,3 GW) y Nueva Maitencillo (−2,1 GW).
+- **El norte grande concentra la expansión** (21,0 de los 39,2 GW nuevos sin data centers). Con la ubicación óptima, se mueve al sur en los 4 escenarios, y también al centro-sur en CEN, PELP N1 y PROPIO. Capacidad nueva del sur: 2,8 GW sin data centers y 4,5 GW en PROPIO libre.
+- **Zonas que más cambian, libre − base.** En PROPIO, suben Nueva Charrúa (+1,68 GW), Nueva Ancud (+0,61 GW) y Nueva Puerto Montt (+0,60 GW), y bajan Parinas (−1,64 GW, 1,08 de ellos de bombeo), Polo Antofagasta B1 (−1,31 GW) y Concepción (−1,06 GW).
 
-**Orden norte → sur.** Las entradas no traen coordenadas. Cada zona es una subestación del SEN, y `zonas.csv` le asigna la latitud aproximada de esa subestación (redondeada a 0,1°), su región y una macrozona: Norte Grande (Arica a Antofagasta), Norte Chico (Atacama y Coquimbo), Centro (Valparaíso, Metropolitana y O'Higgins), Centro-Sur (Maule a Biobío) y Sur (Araucanía a Los Lagos). Los 5 polos PDGE se ubican junto a la subestación a la que se conectan en `transmission_lines.csv`. Cada corredor se ordena por la posición media de sus dos zonas.
+**Orden norte → sur.** `zonas.csv` asigna a cada zona la latitud aproximada de su subestación (a 0,1°), su región y una macrozona: Norte Grande (Arica a Antofagasta), Norte Chico (Atacama y Coquimbo), Centro (Valparaíso a O'Higgins), Centro-Sur (Maule a Biobío) y Sur (Araucanía a Los Lagos). Los polos PDGE van junto a la subestación a la que se conectan.
 
 ---
 
 ## 6. Ubicación y precios
 
-Data centers por zona en 2050, en MW medios:
+Data centers por zona en 2033, en MW medios:
 
 | Zona | PELP E2 base | PELP E2 libre | CEN base | CEN libre | PELP N1 base | PELP N1 libre | PROPIO base | PROPIO libre |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Kimal 220 (22,3° S) |  |  |  |  | 750 | 225 |  |  |
-| Quillota 500 (32,9° S) | 50 | 15 | 134 | 39 | 50 | 15 | 759 | 100 |
-| Polpaico 500 (33,1° S) | 282 | 84 | 1.090 | 343 | 282 | 84 | 1.658 | 310 |
-| Alto Jahuel 500 (33,7° S) |  |  |  |  |  |  | 1.315 | 96 |
-| Río Malleco 500 (38,0° S) |  |  |  |  |  |  |  | 176 |
-| Pichirropulli 500 (40,0° S) |  |  |  |  |  |  |  | 359 |
-| Nueva Puerto Montt 500 (41,4° S) |  |  |  |  |  |  |  | 294 |
-| Nueva Ancud 500 (41,9° S) |  | 232 |  | 843 |  | 757 |  | 2.397 |
+| Kimal 220 (22,3° S) |  |  |  |  | 675 | 225 |  |  |
+| Parinas 500 (25,0° S) |  |  |  |  |  |  |  | 148 |
+| Quillota 500 (32,9° S) | 38 | 15 | 72 | 39 | 38 | 15 | 427 | 100 |
+| Polpaico 500 (33,1° S) | 214 | 84 | 605 | 343 | 214 | 84 | 974 | 310 |
+| Alto Jahuel 500 (33,7° S) |  |  |  |  |  |  | 749 | 96 |
+| Mulchén 500 (37,7° S) |  |  |  |  |  |  |  | 8 |
+| Río Malleco 500 (38,0° S) |  |  |  |  |  | 49 |  | 422 |
+| Pichirropulli 500 (40,0° S) |  |  |  |  |  | 49 |  | 203 |
+| Nueva Puerto Montt 500 (41,4° S) |  | 2 |  |  |  | 58 |  | 273 |
+| Nueva Ancud 500 (41,9° S) |  | 150 |  | 296 |  | 447 |  | 590 |
 
-Tabla: `ubicacion_dc.csv`. En el caso libre, lo que queda en Polpaico, Quillota, Alto Jahuel y Kimal es lo de los períodos 2025 y 2027 (más la carga fija de PROPIO). En PELP E2, CEN y PELP N1, el 100 % de lo reubicable va a Nueva Ancud. En PROPIO va todo al sur: Nueva Ancud, Río Malleco, Pichirropulli y Nueva Puerto Montt reciben carga en 2030, y desde 2035 todo el crecimiento va a Nueva Ancud, que en 2050 tiene el 74 % de lo reubicable.
+Tabla: `ubicacion_dc.csv`. En el caso libre, lo que queda en Polpaico, Quillota, Alto Jahuel y Kimal es lo de 2025 y 2027 (más la carga fija de PROPIO). De lo reubicable, Nueva Ancud recibe el 100 % en CEN, el 98 % en PELP E2 y el 74 % en PELP N1; el resto va a otras zonas del sur. PROPIO pone el 90 % en el sur (Nueva Ancud 36 %, Río Malleco 26 %, Nueva Puerto Montt 17 % y Pichirropulli 12 %), el 9 % en Parinas y el 0,5 % en Mulchén.
 
 ![Ubicación de los data centers por zona](../resultados/figuras/g_ubicacion_dc_por_zona.png)
 
-**Por qué el sur.** El precio de una carga plana es el promedio horario del costo marginal de la zona, el dual de su balance. Como el modelo es de expansión, incluye la inversión que exige abastecer 1 MW más. Sin data centers, en USD/MWh:
+**Por qué el sur.** El precio de una carga plana es el promedio horario del costo marginal de la zona, el dual de su balance. Como el modelo es de expansión, incluye la inversión que exige abastecer 1 MW más. Sin data centers, en las 26 barras candidatas, en USD/MWh:
 
-| Macrozona | 2025 | 2027 | 2030 | 2035 | 2040 | 2045 | 2050 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Norte Grande | 47,4–47,9 | 51,4–52,8 | 28,3–33,6 | 39,0–40,8 | 37,0–37,9 | 39,0–39,8 | 35,5–36,4 |
-| Norte Chico | 56,4–62,3 | 67,5–71,4 | 33,1 | 40,3–41,3 | 37,3–38,1 | 39,8–41,1 | 36,3–37,6 |
-| Centro | 67,4–68,1 | 76,4–78,6 | 33,1 | 41,3 | 37,5–38,1 | 41,8–42,2 | 38,3–38,6 |
-| Centro-Sur | 68,1–68,8 | 78,6 | 27,0–32,1 | 32,8–40,3 | 25,5–36,1 | 25,4–41,3 | 30,8–37,3 |
-| Sur | 68,1 | 78,6 | 27,0 | 30,4–32,6 | 23,0–25,3 | 22,6–25,2 | 27,6–29,5 |
+| Macrozona | 2025 | 2027 | 2030 | 2033 |
+| --- | ---: | ---: | ---: | ---: |
+| Norte Grande | 88,6 | 35,2–35,7 | 22,6–24,6 | 25,3–31,4 |
+| Norte Chico | 88,6 | 48,1–52,9 | 24,6 | 30,8–31,4 |
+| Centro | 88,6–91,0 | 57,2–58,4 | 24,6 | 31,4 |
+| Centro-Sur | 91,0 | 58,4–58,7 | 22,5–24,8 | 22,5–30,4 |
+| Sur | 91,0 | 58,4 | 21,9–22,5 | 20,9–22,3 |
 
 Tabla: `precios_zonales.csv` (por zona, período y caso).
 
-![Precio de una carga plana por zona en 2040](../resultados/figuras/h_precio_carga_plana_2040.png)
+![Precio de una carga plana por zona en 2033](../resultados/figuras/h_precio_carga_plana.png)
 
-Balance de energía por macrozona sin data centers, en 2040:
+Balance de energía por macrozona sin data centers, en 2033:
 
 | Macrozona | Generación neta (TWh) | Demanda (TWh) | Exportación neta (TWh) | Exporta (% de su generación) |
 | --- | ---: | ---: | ---: | ---: |
-| Norte Grande | 79,5 | 67,5 | 12,0 | 15 % |
-| Norte Chico | 17,5 | 19,3 | −1,8 | – |
-| Centro | 11,4 | 61,9 | −50,5 | – |
-| Centro-Sur | 45,8 | 23,2 | 22,5 | 49 % |
-| Sur | 27,7 | 9,9 | 17,7 | 64 % |
+| Norte Grande | 56,2 | 46,0 | 10,2 | 18 % |
+| Norte Chico | 20,5 | 16,1 | 4,4 | 22 % |
+| Centro | 11,9 | 48,7 | −36,8 | – |
+| Centro-Sur | 33,2 | 16,0 | 17,3 | 52 % |
+| Sur | 12,9 | 8,1 | 4,9 | 38 % |
 
 Tabla: `balance_por_macrozona.csv`. Generación neta = inyección − carga del almacenamiento.
 
-- **El sur tiene eólica de sobra y no puede exportar más.** Exporta el 64 % de lo que genera, y los corredores hacia el centro (Nueva Charrúa 500 – Mulchén 500 y Ancoa 500 – Nueva Charrúa 500) están en su tope de ampliación. El precio salta de 26,0 USD/MWh en Nueva Charrúa a 36,1 USD/MWh en Ancoa (2040), a ambos lados de ese tope.
-- **Un data center en el sur consume esa energía donde se produce:** no necesita la solar y el almacenamiento del norte ni la transmisión hacia el centro. En PROPIO, la exportación neta del sur en 2040 pasa de 24,2 TWh (base) a 9,1 TWh (libre).
-- **Nueva Ancud es la zona más barata** (23,0 USD/MWh en 2040). En PROPIO, los 3,2 GW que llegan al sur hasta 2050 suben su precio, pero el sur sigue siendo lo más barato: en 2050, 31,4–33,1 USD/MWh, frente a 36,2–37,1 en el norte grande y 39,2–40,1 en el centro.
+- **El sur es lo más barato desde 2030.** En 2025 el sistema opera lo existente, con 18 % de gas y 13 % de carbón en la generación. En 2027, sin el HVDC Kimal–Alto Jahuel, que entra en 2030, lo más barato es el norte grande. En 2030 el sur está apenas bajo el centro (21,9–22,5 frente a 24,6 USD/MWh); en 2033, unos 10 USD/MWh bajo él.
+- **La energía del sur no puede subir más al centro.** El centro-sur y el sur exportan el 52 % y el 38 % de lo que generan, y Nueva Charrúa 500 – Mulchén 500 y Ancoa 500 – Nueva Charrúa 500 están en su tope de ampliación. En 2033 el precio sube de 22,5 USD/MWh en Mulchén a 27,2 en Nueva Charrúa y a 30,4 en Ancoa.
+- **Un data center en el sur consume esa energía donde se produce,** sin la solar y el bombeo del norte ni la transmisión hacia el centro. En PROPIO, el sur pasa de exportar 5,3 TWh en 2033 (base) a importar 1,9 TWh (libre) y sigue siendo lo más barato: 26,3–26,8 USD/MWh, frente a 27,9–34,9 en el norte grande y 35,3 en el centro. Parinas es un bolsón barato del norte grande (25,3 USD/MWh en 2033 sin data centers), con sus tres corredores en su tope.
 
 Precio medio de una carga plana en las zonas donde están los data centers, ponderado por sus MW, en USD/MWh:
 
-| Escenario | Base 2030 | Libre 2030 | Base 2040 | Libre 2040 | Base 2050 | Libre 2050 |
+| Escenario | Base 2027 | Libre 2027 | Base 2030 | Libre 2030 | Base 2033 | Libre 2033 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| PELP E2 | 34,6 | 30,6 | 38,8 | 28,4 | 39,2 | 31,2 |
-| CEN | 36,3 | 32,6 | 40,6 | 30,2 | 40,3 | 32,0 |
-| PELP N1 | 36,7 | 31,7 | 38,9 | 28,2 | 38,2 | 31,2 |
-| PROPIO | 45,5 | 34,6 | 43,0 | 28,6 | 43,4 | 32,7 |
+| PELP E2 | 58,0 | 57,9 | 24,9 | 23,7 | 33,8 | 26,3 |
+| CEN | 61,4 | 61,4 | 26,2 | 24,8 | 34,8 | 29,2 |
+| PELP N1 | 43,4 | 43,7 | 26,4 | 24,8 | 35,1 | 27,8 |
+| PROPIO | 60,2 | 61,1 | 30,8 | 25,5 | 41,2 | 28,7 |
 
 Tabla: `precio_dc.csv` (incluye el precio de las mismas zonas sin data centers).
 
 ---
 
-## 7. Emisiones y vertimiento
+## 7. Sensibilidades
 
-| Caso | Emisiones 2025–2054 (Mt CO₂) | 2025 (Mt/año) | 2027 (Mt/año) | 2030 (Mt/año) | 2050 (Mt/año) | Renovable 2050 | Vertimiento solar y eólico 2050 | Vertimiento acumulado (TWh) |
+### 7.1 Ubicación libre desde 2027
+
+Con `--dc-libre-desde 2030`, la ubicación libre rige en 2 de los 4 períodos: en los 4 casos libres, la de 2025 y 2027 es igual a la base, zona por zona, y solo cambia en 2030 y 2033 (`ubicacion_dc.csv`). Esos dos períodos son el 47 % del peso en VP del horizonte (factores 1,997 y 1,677, de 7,887). Desde 2027, el 77 %.
+
+| Escenario | Ahorro desde 2030 | % del extra | Ahorro desde 2027 | % del extra | Reubicable (% de la energía DC en VP) | Ahorro por MWh reubicado |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| PELP E2 | 30,9 | 9,3 % | 89,4 | 26,9 % | 45 % → 100 % | 7,3 → 9,5 |
+| CEN | 65,6 | 5,1 % | 217,8 | 17,1 % | 27 % → 69 % | 7,8 → 10,2 |
+| PELP N1 | 118,6 | 10,8 % | 202,8 | 18,4 % | 45 % → 92 % | 8,0 → 6,8 |
+| PROPIO | 394,9 | 15,1 % | 632,0 | 24,1 % | 64 % → 92 % | 8,4 → 9,4 |
+
+Tablas: `sensibilidad_libre_desde.csv`; la ubicación, en `casos/<CASO>/outputs_libre_desde2027/dc_ubicacion.csv`.
+
+- **Más energía reubicable.** Se suma el crecimiento de 2027, el período de mayor peso en VP (factor 2,379), y el ahorro se multiplica por 1,6 (PROPIO) a 3,3 (CEN).
+- **En 2027 lo barato es el norte grande.** El crecimiento de 2027 va entero a Parinas (99, 243, 287 y 383 MW medios en PELP E2, CEN, PELP N1 y PROPIO) y se queda ahí: sin data centers, ese período Parinas cuesta 35,2 USD/MWh y Polpaico, 57,2. Desde 2030 el crecimiento sigue yendo sobre todo al sur (en PROPIO, el 87,7 % de lo reubicable de 2030–2033; el 8,5 % va a Mulchén, en el centro-sur, y el 3,7 % a Parinas); en 2033, Parinas tiene entre el 22 % (PROPIO) y el 45 % (CEN) de lo reubicable.
+- **El período 2027–2029 no tiene el HVDC Kimal–Alto Jahuel**, que en los datos entra en enero de 2029. Es el norte desacoplado por el que el caso principal fija la ubicación antes de 2030 ([FORMULACION.md, sección 5](FORMULACION.md#5-data-centers)).
+
+### 7.2 CAPEX eólico +10 %
+
+Juego de casos completo con el costo de inversión de los candidatos eólicos multiplicado por 1,10 en todos los períodos; la flota existente y la real no cambian. Tiene su propio caso sin data centers, que cuesta 14.933,9 MMUSD (+418,2, un 2,9 % más que la referencia). Por qué +10 %: [DATOS_Y_SUPUESTOS.md, sección 4.2](DATOS_Y_SUPUESTOS.md#42-solar-fv-y-eólica).
+
+| Escenario | Extra base, referencia | Extra base, +10 % | Ahorro, referencia | Ahorro, +10 % | % del extra, referencia | % del extra, +10 % | Ahorro por MWh reubicado, referencia → +10 % |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| PELP E2 | 332,2 | 340,3 | 30,9 | 29,6 | 9,3 % | 8,7 % | 7,3 → 7,0 |
+| CEN | 1.276,9 | 1.300,8 | 65,6 | 62,2 | 5,1 % | 4,8 % | 7,8 → 7,4 |
+| PELP N1 | 1.101,4 | 1.133,6 | 118,6 | 112,5 | 10,8 % | 9,9 % | 8,0 → 7,6 |
+| PROPIO | 2.616,9 | 2.693,2 | 394,9 | 371,8 | 15,1 % | 13,8 % | 8,4 → 7,9 |
+
+Tablas: `sensibilidad_libre_desde.csv` (filas `capex_eolica_10`) y `resultados/sensibilidad/capex_eolica_10/tablas/`, con las tablas de `resultados.py` y `analisis.py` para este juego de casos.
+
+- **El ahorro baja entre un 4 % y un 6 %** (de 1,3 a 23,1 MMUSD) y el costo extra sube entre un 2 % y un 3 %. La conclusión no cambia: ubicar bien evita entre el 4,8 % y el 13,8 % del costo extra.
+- **La eólica sigue siendo la expansión principal.** Sin data centers, la eólica instalada en 2033 baja de 19.809 a 19.400 MW y la solar sube de 19.326 a 19.523 MW.
+- **Lo reubicable sigue yendo al sur:** todo en PELP E2, CEN y PELP N1, y el 87 % en PROPIO (en la referencia, el 90 % en las cuatro zonas del sur y el 0,5 % en Mulchén, en el centro-sur). En PROPIO, Parinas (norte grande) pasa de 148 a 214 MW medios en 2033.
+- **En PROPIO, el ahorro pasa de inversión a combustible.** Con la ubicación óptima se construyen 1.258 MW más de eólica (1.609 en la referencia), 1.460 MW menos de solar FV (1.711), 945 MW menos de bombeo (1.076) y 946 MW menos de transmisión (1.158). El ahorro en inversión de generación y almacenamiento baja de 187 a 108 MMUSD y el de combustible sube de 159 a 212.
+
+---
+
+## 8. Emisiones y vertimiento
+
+| Caso | Emisiones 2025–2035 (Mt CO₂) | 2025 (Mt/año) | 2027 (Mt/año) | 2030 (Mt/año) | 2033 (Mt/año) | Renovable 2033 | Vertimiento solar y eólico 2033 | Vertimiento acumulado (TWh) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sin data centers | 128,2 | 12,22 | 12,50 | 2,31 | 2,35 | 98,3 % | 5,9 % | 227,4 |
-| PELP E2 · base | 131,8 | 12,10 | 12,82 | 2,60 | 2,35 | 98,3 % | 5,9 % | 237,7 |
-| PELP E2 · libre | 130,5 | 12,11 | 12,85 | 2,45 | 2,35 | 98,3 % | 6,0 % | 236,8 |
-| CEN · base | 140,3 | 12,54 | 14,03 | 2,89 | 2,30 | 98,4 % | 6,1 % | 253,3 |
-| CEN · libre | 138,0 | 12,56 | 14,12 | 2,78 | 2,30 | 98,4 % | 6,3 % | 255,7 |
-| PELP N1 · base | 138,3 | 12,17 | 13,33 | 3,04 | 2,31 | 98,4 % | 6,0 % | 255,7 |
-| PELP N1 · libre | 134,1 | 12,17 | 13,42 | 2,67 | 2,30 | 98,4 % | 6,2 % | 258,1 |
-| PROPIO · base | 147,5 | 11,85 | 13,51 | 4,07 | 2,33 | 98,5 % | 7,2 % | 334,4 |
-| PROPIO · libre | 140,5 | 11,94 | 13,97 | 3,29 | 2,34 | 98,6 % | 5,8 % | 281,8 |
+| Sin data centers | 78,0 | 25,08 | 6,11 | 1,28 | 1,91 | 97,5 % | 3,6 % | 27,8 |
+| PELP E2 · base | 80,6 | 25,08 | 6,55 | 1,33 | 2,27 | 97,1 % | 3,5 % | 28,6 |
+| PELP E2 · libre | 80,0 | 25,08 | 6,52 | 1,35 | 2,08 | 97,3 % | 3,5 % | 28,1 |
+| CEN · base | 86,8 | 26,08 | 7,31 | 1,57 | 2,67 | 96,8 % | 3,6 % | 30,3 |
+| CEN · libre | 85,8 | 26,08 | 7,31 | 1,52 | 2,38 | 97,1 % | 3,7 % | 30,2 |
+| PELP N1 · base | 83,7 | 25,35 | 6,69 | 1,57 | 2,74 | 96,7 % | 3,6 % | 30,8 |
+| PELP N1 · libre | 82,4 | 25,35 | 6,68 | 1,58 | 2,32 | 97,2 % | 3,7 % | 30,1 |
+| PROPIO · base | 89,1 | 25,22 | 7,04 | 2,47 | 3,36 | 96,3 % | 4,4 % | 37,9 |
+| PROPIO · libre | 86,0 | 25,22 | 7,18 | 2,01 | 2,66 | 97,1 % | 4,2 % | 35,8 |
 
 Tablas: `emisiones_vertimiento.csv` (por período), `resumen_casos.csv`. Emisiones acumuladas = emisiones anuales × años de cada período. Vertimiento = energía disponible (capacidad × disponibilidad × factor de planta horario, el mismo límite de despacho de Switch) − energía despachada.
 
-- **Emisiones.** Los períodos 2025 y 2027 emiten 11,9–14,1 Mt/año y aportan entre el 44 % y el 49 % de las acumuladas; desde 2030 quedan entre 2,3 y 4,1 Mt/año. La ubicación óptima cambia las acumuladas en −1,3 (PELP E2), −2,3 (CEN), −4,2 (PELP N1) y −7,0 Mt (PROPIO). En 2025 y 2027, el caso libre emite algo más que el base, hasta 0,46 Mt/año en PROPIO 2027, porque en esos períodos construye menos solar FV (sección 5.2).
-- **CEN frente a PELP N1:** 140,3 frente a 138,3 Mt con ubicación proyectada; en 2025–2029, 13,4 frente a 12,9 Mt/año, por la mayor demanda comprometida de CEN (382 frente a 324 MW en 2027).
-- **Vertimiento.** El de solar y eólica es de 5,9–7,2 % en 2050; efecto de la ubicación: cambia a lo más 0,2 puntos en PELP E2, CEN y PELP N1, y en PROPIO baja de 7,2 % a 5,8 % (de 334 a 282 TWh acumulados). El vertimiento hídrico no supera 114 GWh/año.
+- **Emisiones.** Los períodos 2025, con 3,7 GW de carbón, y 2027 aportan entre el 80 % y el 88 % de las acumuladas; desde 2030 quedan entre 1,3 y 3,4 Mt/año. La ubicación óptima cambia las acumuladas en −0,6 (PELP E2), −1,0 (CEN), −1,3 (PELP N1) y −3,1 Mt (PROPIO), sobre todo en 2033. En 2027, PROPIO libre emite 0,13 Mt/año más que el base, porque construye menos solar FV (sección 5.2).
+- **Vertimiento.** El de solar y eólica es de 3,5–4,4 % en 2033; la ubicación lo cambia a lo más 0,07 puntos en PELP E2, CEN y PELP N1, y en PROPIO lo baja de 4,4 % a 4,2 % (de 37,9 a 35,8 TWh acumulados). El vertimiento hídrico no supera 53 GWh/año.
 
 ---
 
-## 8. Tiempos de cómputo
+## 9. Tiempos de cómputo
 
 | Caso | Hilos | Lectura y construcción (s) | Iteraciones de barrera | Barrera (s) | Crossover (s) | Solver según Switch (s) | Posproceso (s) | Reloj (min) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sin data centers | 8 | 20,6 | 164 | 791,8 | 54,6 | 955,6 | 76,9 | 17,6 |
-| PELP E2 · base | 14 | 23,4 | 171 | 583,4 | 24,8 | 706,1 | 54,0 | 13,3 |
-| PELP E2 · libre | 14 | 20,0 | 156 | 431,7 | 15,1 | 521,6 | 42,5 | 10,0 |
-| CEN · base | 14 | 23,0 | 160 | 598,1 | 31,1 | 733,1 | 50,9 | 13,8 |
-| CEN · libre | 14 | 25,9 | 153 | 569,4 | 16,5 | 682,7 | 47,5 | 12,8 |
-| PELP N1 · base | 14 | 24,2 | 131 | 502,9 | 17,4 | 624,0 | 52,5 | 12,0 |
-| PELP N1 · libre | 14 | 19,9 | 156 | 440,7 | 14,9 | 533,4 | 42,8 | 10,2 |
-| PROPIO · base | 14 | 21,8 | 139 | 466,4 | 30,9 | 584,3 | 54,3 | 11,3 |
-| PROPIO · libre | 14 | 23,0 | 170 | 657,7 | 25,1 | 788,5 | 52,8 | 14,7 |
+| Sin data centers | 5 | 22,4 | 76 | 145,8 | 8,8 | 238,3 | 46,4 | 5,3 |
+| PELP E2 · base | 5 | 26,4 | 84 | 154,5 | 7,5 | 258,1 | 46,2 | 5,8 |
+| PELP E2 · libre | 5 | 26,9 | 74 | 141,8 | 7,4 | 245,7 | 45,2 | 5,5 |
+| CEN · base | 5 | 26,6 | 82 | 151,7 | 7,9 | 253,5 | 47,4 | 5,8 |
+| CEN · libre | 5 | 27,3 | 84 | 159,9 | 10,3 | 268,4 | 46,8 | 6,0 |
+| PELP N1 · base | 5 | 26,1 | 73 | 141,7 | 8,5 | 246,8 | 46,0 | 5,5 |
+| PELP N1 · libre | 5 | 26,5 | 81 | 167,6 | 8,9 | 273,0 | 46,2 | 6,0 |
+| PROPIO · base | 5 | 28,5 | 87 | 157,6 | 8,0 | 264,4 | 47,6 | 6,0 |
+| PROPIO · libre | 5 | 26,6 | 66 | 146,3 | 12,3 | 254,4 | 45,5 | 5,7 |
 
-Tablas: `tiempos_computo.csv`, `entorno_computo.csv`.
+Tablas: `tiempos_computo.csv`, `entorno_computo.csv`; la sensibilidad, en `casos/corrida_2035.txt`.
 
 ![Tiempos de cómputo por etapa](../resultados/figuras/j_tiempos_computo.png)
 
-- **Tamaño.** Cada caso es un programa lineal de 1.542.353 restricciones (1.542.230 en modo libre), 1.346.239 variables y 8,07 millones de coeficientes; tras el presolve quedan unas 890 mil filas y 996 mil columnas.
-- **Equipo y solver.** Intel Core Ultra 9 185H (16 núcleos físicos, 22 lógicos), Gurobi 13.0.3 con barrera (`Method=2`).
-- **Dónde se va el tiempo.** Gurobi (presolve, barrera y crossover) es entre el 72 % y el 80 % del tiempo de reloj. Pasar el modelo de Pyomo a Gurobi y leer la solución toma otros 74 a 108 s.
-- **Las 9 corridas suman 116 minutos.** `SIN_DC` corrió a la vez que otra corrida, con 8 hilos; las otras 8, de a una y con 14 hilos. El tiempo de reloj no es comparable entre ambos grupos.
-- **Memoria.** Con 7 períodos, el ordenamiento de la barrera de Gurobi llega a unos 20–60 GB por corrida. En un equipo de 63 GB conviene correr un caso a la vez.
+- **Tamaño.** Cada caso es un programa lineal de 1.702.127 restricciones (1.702.079 en modo libre), 1.487.733 variables y 6,96 millones de coeficientes; tras el presolve quedan unas 801 mil filas y 1,08 millones de columnas. Intel Core Ultra 9 185H y Gurobi 13.0.3 con barrera (`Method=2`): Gurobi es entre el 45 % y el 49 % del reloj, de 150 a 177 s, y pasar el modelo de Pyomo a Gurobi y leer la solución toma otros 83 a 98 s.
+- **Las 13 corridas** se lanzaron cada unos 3 minutos, con 5 hilos y hasta 3 a la vez (en la práctica, casi siempre 2), y se resolvieron en 49 minutos de reloj; las de sensibilidad tardan entre 7,0 y 7,7 minutos. El ordenamiento de la barrera tiene un pico de unos 45 GB en el primer minuto, así que las corridas simultáneas se inician desfasadas.
 
 ---
 
-## 9. Limitaciones
+## 10. Limitaciones
 
 Las del modelo y los datos están en [DATOS_Y_SUPUESTOS.md, sección 9](DATOS_Y_SUPUESTOS.md#9-limitaciones). Las que más pesan en estos resultados:
 
-- **Sin costos de ubicación de los data centers.** El caso libre no paga conexión, terreno, fibra ni latencia, ni tiene tope por zona. El ahorro es el del sistema eléctrico; los 12 a 14 USD por MWh reubicado son el máximo que esos costos podrían sumar para que reubicar siga conviniendo.
-- **El sur barato depende de los topes de transmisión** (Ancoa 500 – Nueva Charrúa 500, en su tope en los 9 casos, y Mulchén 500 – Río Malleco 500, en 8), que vienen de los candidatos de la PELP. Si esos corredores pudieran ampliarse más, la diferencia de precio entre el sur y el centro, y con ella el ahorro, sería menor.
+- **Sin costos de ubicación de los data centers.** El caso libre no paga conexión, terreno, fibra ni latencia, ni tiene tope por zona. El ahorro es el del sistema eléctrico; los 7 a 8 USD por MWh reubicado son el máximo que esos costos podrían sumar para que reubicar siga conviniendo.
+- **Ahorro de 2025 a 2035.** No cuenta la operación de los data centers reubicados después de 2035.
+- **El sur barato depende de los topes de transmisión** (Ancoa 500 – Nueva Charrúa 500 y Nueva Charrúa 500 – Mulchén 500, en su tope en los 9 casos), que vienen de los candidatos de la PELP. Si esos corredores pudieran ampliarse más, la diferencia de precio entre el sur y el centro, y con ella el ahorro, sería menor.
 - **Modelo de transporte.** Sin leyes de Kirchhoff ni pérdidas, abastecer el centro desde el norte sale más barato de lo que es: por este lado, el ahorro está subestimado.
-- **Una sola zona de destino en PELP E2, CEN y PELP N1.** Nueva Ancud gana a Nueva Puerto Montt por 0,5–1,6 % del costo acumulado ([VALIDACION.md](VALIDACION.md#6-resultados)): el resultado se lee como una región, no como una subestación. En PROPIO, la carga se reparte entre cuatro zonas del sur.
-- **Previsión perfecta y carga plana.** El caso libre elige la zona con los precios futuros que el propio modelo produce, y los data centers no tienen flexibilidad horaria.
-- **6 días típicos por período** y operación sin compromiso de unidades.
+- **El destino es una región, no una subestación.** En los casos libres, abastecer Nueva Ancud o Nueva Puerto Montt desde 2030 cuesta lo mismo, y en PELP N1 y PROPIO empatan también otras zonas del sur ([VALIDACION.md, sección 9](VALIDACION.md#9-horizonte-2035-entradas-y-flota-real)).
+- **Previsión perfecta, carga plana, 12 días típicos por período y sin compromiso de unidades.** El caso libre elige la zona con los precios futuros que el propio modelo produce, y los data centers no tienen flexibilidad horaria.
 - **Salidas de AMEBA como entrada.** La energía hidro por día típico, el perfil del consumo de H₂/NH₃ y el factor 1,031 de la demanda siguen saliendo de la solución de AMEBA.
-- **Latitudes aproximadas.** El orden norte → sur de `zonas.csv` es una aproximación propia; cambiar un decimal no altera el orden por macrozona.
-- **PROPIO con carga fija** no tiene la verificación independiente de costos que tuvieron los otros escenarios ([VALIDACION.md, sección 8](VALIDACION.md#8-lo-que-no-está-validado)).
+- **PROPIO con carga fija** no tiene la verificación independiente de costos que tuvieron los otros escenarios ([VALIDACION.md, sección 10](VALIDACION.md#10-lo-que-no-está-validado)).
 
 ---
 
@@ -364,7 +384,10 @@ Desde la raíz del repositorio, con las salidas ya incluidas (no hace falta volv
 python scripts/resultados.py
 python scripts/tiempos_computo.py
 python scripts/analisis.py
+python scripts/resultados.py --casos casos_sensibilidad/capex_eolica_10 --salida resultados/sensibilidad/capex_eolica_10/tablas
+python scripts/analisis.py --casos casos_sensibilidad/capex_eolica_10 --salida resultados/sensibilidad/capex_eolica_10/tablas
+python scripts/sensibilidad.py
 python scripts/graficos.py
 ```
 
-`graficos.py` lee las tablas de los tres primeros, incluida `tiempos_computo.csv`. Las figuras quedan en `resultados/figuras/` en PNG (150 dpi) y SVG.
+`graficos.py` lee las tablas de los tres primeros. Las figuras quedan en `resultados/figuras/` en PNG (150 dpi) y SVG.

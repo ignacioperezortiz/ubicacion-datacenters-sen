@@ -1,0 +1,28 @@
+escenario,familia,grupo,sin_dc_MW,base_MW,libre_MW,dif_MW,dif_2025,dif_2027,dif_2030,dif_2033
+CEN,Gas,Gas ciclo abierto y motores,300.0,300.0,300.0,0.0,0.0,0.0,0.0,0.0
+CEN,Eólica,Eólica,15461.139,16278.184,16649.824,371.64,0.0,-15.74,-32.653,420.033
+CEN,Solar,Solar FV,11714.504,12958.192,12556.594,-401.598,0.0,119.209,0.0,-520.806
+CEN,Almacenamiento,Baterías,10289.7,10289.7,10289.7,0.0,0.0,0.0,0.0,0.0
+CEN,Almacenamiento,Bombeo,0.0,277.778,92.943,-184.835,0.0,0.0,0.0,-184.835
+CEN,Biomasa y otras,Biomasa y biogás,200.0,200.0,200.0,0.0,0.0,0.0,0.0,0.0
+CEN,Carbón,Carbón con co-combustión de amoníaco,976.67,976.67,976.67,0.0,0.0,0.0,0.0,0.0
+PELP_E2,Gas,Gas ciclo abierto y motores,300.0,300.0,300.0,0.0,0.0,0.0,0.0,0.0
+PELP_E2,Eólica,Eólica,15461.139,15898.026,15996.918,98.892,0.0,0.0,32.246,66.646
+PELP_E2,Solar,Solar FV,11714.504,11982.479,11851.104,-131.375,0.0,-24.957,0.0,-106.418
+PELP_E2,Almacenamiento,Baterías,10289.7,10289.7,10289.7,0.0,0.0,0.0,0.0,0.0
+PELP_E2,Biomasa y otras,Biomasa y biogás,200.0,200.0,200.0,0.0,0.0,0.0,0.0,0.0
+PELP_E2,Carbón,Carbón con co-combustión de amoníaco,976.67,976.67,976.67,0.0,0.0,0.0,0.0,0.0
+PELP_N1,Gas,Gas ciclo abierto y motores,300.0,300.0,300.0,0.0,0.0,0.0,0.0,0.0
+PELP_N1,Eólica,Eólica,15461.139,16708.742,17197.206,488.465,0.0,-54.566,-49.542,592.573
+PELP_N1,Solar,Solar FV,11714.504,13074.043,12732.688,-341.355,0.0,172.611,0.0,-513.966
+PELP_N1,Almacenamiento,Baterías,10289.7,10289.7,10289.7,0.0,0.0,0.0,0.0,0.0
+PELP_N1,Almacenamiento,Bombeo,0.0,277.778,124.091,-153.687,0.0,0.0,0.0,-153.687
+PELP_N1,Biomasa y otras,Biomasa y biogás,200.0,200.0,200.0,0.0,0.0,0.0,0.0,0.0
+PELP_N1,Carbón,Carbón con co-combustión de amoníaco,976.67,976.67,976.67,0.0,0.0,0.0,0.0,0.0
+PROPIO,Gas,Gas ciclo abierto y motores,300.0,300.0,300.0,0.0,0.0,0.0,0.0,0.0
+PROPIO,Eólica,Eólica,15461.139,18202.576,19460.866,1258.29,0.0,0.0,410.263,848.026
+PROPIO,Solar,Solar FV,11714.504,15654.432,14194.519,-1459.912,0.0,-112.711,0.0,-1347.201
+PROPIO,Almacenamiento,Baterías,10289.7,10289.7,10289.7,0.0,0.0,0.0,0.0,0.0
+PROPIO,Almacenamiento,Bombeo,0.0,1223.12,277.778,-945.343,0.0,0.0,0.0,-945.343
+PROPIO,Biomasa y otras,Biomasa y biogás,200.0,200.0,200.0,0.0,0.0,0.0,0.0,0.0
+PROPIO,Carbón,Carbón con co-combustión de amoníaco,976.67,976.67,976.67,0.0,0.0,0.0,0.0,0.0

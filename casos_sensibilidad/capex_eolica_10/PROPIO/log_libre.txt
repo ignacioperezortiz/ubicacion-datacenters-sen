@@ -1,0 +1,212 @@
+
+================================================================================
+Switch 2.0.9, https://switch-model.org
+================================================================================
+Arguments:
+    retire_time='late', dc_modo='libre', dc_libre_desde=2030, logs_dir='logs',
+    log_level='info', inputs_dir='inputs', suffixes=['dual'],
+    solver='gurobi_direct', solver_manager='serial',
+    solver_options_string='Method=2 Threads=5', tee=True,
+    outputs_dir='outputs_libre', verbose=True
+
+Modules:
+    switch_model, switch_model.timescales, switch_model.financials,
+    switch_model.balancing.load_zones, switch_model.energy_sources.properties,
+    switch_model.generators.core.build, switch_model.generators.core.dispatch,
+    switch_model.reporting, switch_model.generators.core.no_commit,
+    switch_model.energy_sources.fuel_costs.simple,
+    switch_model.generators.extensions.storage,
+    switch_model.generators.extensions.hydro_simple,
+    switch_model.transmission.transport.build,
+    switch_model.transmission.transport.dispatch,
+    switch_model.balancing.unserved_load, switch_model.policies.carbon_policies,
+    modulos.limites_transmision, modulos.reserva_simple, modulos.data_centers,
+    modulos.precios, switch_model.solve
+================================================================================
+
+Model defined in 0.04 s.
+
+Loading inputs...
+Data read in 1.63 s.
+
+Constructing model instance from data and rules...
+Constructed 1 of 271 components (0%)
+Constructed 28 of 271 components (10%)
+Constructed 55 of 271 components (20%)
+Constructed 82 of 271 components (30%)
+Constructed 109 of 271 components (40%)
+Constructed 136 of 271 components (50%)
+170 generation projects have data in variable_capacity_factors.csv for timepoints when they are not operable, either before construction is possible or after retirement. Use --log-level debug for more details.
+
+Constructed 163 of 271 components (60%)
+Constructed 190 of 271 components (70%)
+Constructed 217 of 271 components (80%)
+Constructed 244 of 271 components (90%)
+Constructed 271 of 271 components (100%)
+Model instance constructed in 25.19 s.
+
+Executing pre-solve functions...
+Completed pre-solve processing in 0.00 s.
+
+Solving model...
+--------------------------------- solver output --------------------------------
+Set parameter OutputFlag to value 1
+Set parameter Method to value 2
+Set parameter Threads to value 5
+Set parameter QCPDual to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 185H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 22 logical processors, using up to 5 threads
+
+Non-default parameters:
+Method  2
+QCPDual  1
+Threads  5
+
+Optimize a model with 1702079 rows, 1487733 columns and 6959338 nonzeros (Min)
+Model fingerprint: 0x7b36903b
+Model has 576561 linear objective coefficients and an objective constant of 1.3845419349268494e+09
+Coefficient statistics:
+  Matrix range     [1e-06, 1e+01]
+  Objective range  [1e-01, 2e+06]
+  Bounds range     [1e-01, 5e+04]
+  RHS range        [7e-02, 1e+05]
+
+Presolve removed 900867 rows and 410393 columns
+Presolve time: 1.89s
+Presolved: 801212 rows, 1077340 columns, 3568402 nonzeros
+
+Ordering time: 2.92s
+Elapsed ordering time = 8s
+Elapsed ordering time = 10s
+Elapsed ordering time = 21s
+Elapsed ordering time = 25s
+Elapsed ordering time = 30s
+Elapsed ordering time = 37s
+Elapsed ordering time = 40s
+Ordering time: 47.35s
+Elapsed ordering time = 48s
+Elapsed ordering time = 50s
+Ordering time: 50.40s
+
+Barrier statistics:
+ Dense cols : 971
+ AA' NZ     : 5.433e+06
+ Factor NZ  : 4.593e+07 (roughly 1.1 GB of memory)
+ Factor Ops : 1.008e+11 (roughly 1 second per iteration)
+ Threads    : 5
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   5.28311729e+15 -2.18950142e+14  8.84e+07 5.52e+04  1.55e+12    67s
+   1   4.86675280e+15 -2.22114951e+14  7.93e+07 6.70e+05  1.36e+12    68s
+   2   4.36958391e+15 -3.53619494e+14  6.85e+07 3.58e+05  9.89e+11    69s
+   3   3.85442760e+15 -6.14822848e+14  5.77e+07 9.69e+04  6.94e+11    70s
+   4   2.78072797e+15 -9.11953109e+14  4.06e+07 1.62e+04  5.41e+11    71s
+   5   1.65468345e+14 -9.13449499e+14  2.35e+06 3.39e+03  3.20e+10    72s
+   6   1.85733002e+13 -7.18756539e+14  2.44e+05 5.66e+01  3.77e+09    73s
+   7   3.78863796e+12 -4.03012407e+14  3.85e+04 4.58e+01  6.80e+08    74s
+   8   1.63696634e+12 -2.50982750e+14  8.47e+03 2.11e+01  2.12e+08    75s
+   9   1.12507157e+12 -7.54743304e+13  1.48e+03 3.18e+00  4.74e+07    76s
+  10   9.06498214e+11 -3.71293542e+13  2.94e+02 1.80e+00  1.96e+07    77s
+  11   7.70716973e+11 -1.97031404e+13  1.29e+02 9.37e-01  1.02e+07    78s
+  12   6.84965165e+11 -1.18526676e+13  7.51e+01 5.33e-01  6.13e+06    78s
+  13   5.85617217e+11 -5.80636139e+12  4.64e+01 2.37e-01  3.10e+06    79s
+  14   4.70653408e+11 -2.98528158e+12  2.64e+01 1.10e-01  1.66e+06    80s
+  15   3.65906998e+11 -1.56197680e+12  1.32e+01 6.74e-02  9.18e+05    81s
+  16   2.55387413e+11 -7.60626879e+11  2.84e+00 1.31e-01  4.79e+05    82s
+  17   1.60901401e+11 -3.37741250e+11  5.92e-01 9.79e-02  2.34e+05    83s
+  18   9.03367695e+10 -1.36629238e+11  8.82e-02 6.58e-02  1.07e+05    84s
+  19   5.36182367e+10 -6.57522501e+10  2.34e-02 9.54e-02  5.61e+04    85s
+  20   3.86969915e+10 -3.49433894e+10  1.06e-02 5.71e-02  3.46e+04    86s
+  21   3.47568203e+10 -1.96779441e+10  8.05e-03 3.98e-02  2.56e+04    87s
+  22   2.87094633e+10 -6.90378772e+09  4.67e-03 2.67e-02  1.67e+04    88s
+  23   2.59611745e+10  4.95208282e+08  3.34e-03 1.88e-02  1.20e+04    89s
+  24   2.39209086e+10  7.52204996e+09  2.47e-03 1.11e-02  7.70e+03    90s
+  25   2.25759968e+10  1.00194221e+10  1.93e-03 8.38e-03  5.90e+03    91s
+  26   2.19415118e+10  1.13455409e+10  1.69e-03 6.82e-03  4.98e+03    92s
+  27   2.06424210e+10  1.21406081e+10  1.19e-03 5.91e-03  3.99e+03    94s
+  28   2.04742575e+10  1.32968964e+10  1.13e-03 4.58e-03  3.37e+03    95s
+  29   1.97457278e+10  1.40670281e+10  8.62e-04 3.69e-03  2.67e+03    96s
+  30   1.93838345e+10  1.44468764e+10  7.32e-04 3.25e-03  2.32e+03    98s
+  31   1.90256297e+10  1.47828455e+10  6.03e-04 2.86e-03  1.99e+03    99s
+  32   1.88586631e+10  1.49674267e+10  5.44e-04 2.66e-03  1.83e+03   101s
+  33   1.86612078e+10  1.51207635e+10  4.73e-04 2.48e-03  1.66e+03   102s
+  34   1.84055077e+10  1.54377163e+10  3.83e-04 2.11e-03  1.39e+03   103s
+  35   1.81708987e+10  1.56907519e+10  3.01e-04 1.82e-03  1.17e+03   105s
+  36   1.80378705e+10  1.58185883e+10  2.56e-04 1.67e-03  1.04e+03   107s
+  37   1.79025602e+10  1.61090102e+10  2.08e-04 1.34e-03  8.43e+02   108s
+  38   1.77569200e+10  1.62586641e+10  1.59e-04 1.17e-03  7.04e+02   109s
+  39   1.76780132e+10  1.65619747e+10  1.32e-04 8.10e-04  5.24e+02   111s
+  40   1.75341667e+10  1.66608830e+10  8.53e-05 6.96e-04  4.10e+02   112s
+  41   1.75063492e+10  1.66734451e+10  7.65e-05 6.82e-04  3.91e+02   114s
+  42   1.74741569e+10  1.68544316e+10  6.60e-05 4.75e-04  2.91e+02   115s
+  43   1.74154972e+10  1.69295300e+10  4.79e-05 3.86e-04  2.28e+02   117s
+  44   1.73789805e+10  1.70300398e+10  3.64e-05 2.70e-04  1.64e+02   118s
+  45   1.73388108e+10  1.70848987e+10  2.44e-05 1.97e-04  1.19e+02   120s
+  46   1.73347114e+10  1.70950277e+10  2.32e-05 1.85e-04  1.13e+02   121s
+  47   1.73220265e+10  1.71269299e+10  1.93e-05 1.48e-04  9.17e+01   123s
+  48   1.73117395e+10  1.71667252e+10  1.62e-05 1.01e-04  6.81e+01   124s
+  49   1.72974794e+10  1.71861485e+10  1.19e-05 7.93e-05  5.23e+01   125s
+  50   1.72860288e+10  1.71933753e+10  8.57e-06 7.07e-05  4.35e+01   127s
+  51   1.72768876e+10  1.72223693e+10  6.01e-06 3.83e-05  2.56e+01   128s
+  52   1.72665158e+10  1.72340743e+10  3.12e-06 2.48e-05  1.52e+01   129s
+  53   1.72614004e+10  1.72385269e+10  1.65e-06 2.03e-05  1.07e+01   131s
+  54   1.72585034e+10  1.72477149e+10  8.02e-07 9.06e-06  5.07e+00   132s
+  55   1.72580067e+10  1.72505281e+10  6.82e-07 5.58e-06  3.51e+00   133s
+  56   1.72574913e+10  1.72506790e+10  5.57e-07 5.40e-06  3.20e+00   135s
+  57   1.72564303e+10  1.72520908e+10  2.85e-07 3.62e-06  2.04e+00   136s
+  58   1.72561023e+10  1.72531212e+10  2.05e-07 2.42e-06  1.40e+00   137s
+  59   1.72558316e+10  1.72536674e+10  1.45e-07 1.77e-06  1.02e+00   138s
+  60   1.72556612e+10  1.72542786e+10  1.07e-07 1.06e-06  6.50e-01   140s
+  61   1.72555057e+10  1.72544042e+10  6.95e-08 9.24e-07  5.17e-01   142s
+  62   1.72554243e+10  1.72547107e+10  5.12e-08 6.22e-07  3.35e-01   144s
+  63   1.72553250e+10  1.72549165e+10  2.98e-08 3.35e-07  1.92e-01   146s
+  64   1.72552296e+10  1.72550144e+10  9.24e-09 1.84e-07  1.01e-01   149s
+  65   1.72552254e+10  1.72550292e+10  8.44e-09 1.72e-07  9.22e-02   151s
+  66   1.72552152e+10  1.72550680e+10  6.64e-09 1.09e-07  6.92e-02   152s
+  67   1.72552083e+10  1.72550844e+10  5.31e-09 9.50e-08  5.82e-02   154s
+  68   1.72551933e+10  1.72551248e+10  6.11e-05 1.03e-05  3.22e-02   155s
+  69   1.72551793e+10  1.72551656e+10  1.16e-06 3.23e-06  6.44e-03   156s
+  70   1.72551781e+10  1.72551726e+10  4.81e-07 1.31e-04  2.56e-03   157s
+  71   1.72551778e+10  1.72551771e+10  1.92e-06 7.93e-04  3.25e-04   158s
+  72   1.72551775e+10  1.72551775e+10  2.13e-05 3.91e-05  8.40e-06   159s
+  73   1.72551775e+10  1.72551775e+10  3.09e-05 5.51e-03  4.19e-07   159s
+  74   1.72551775e+10  1.72551775e+10  7.15e-06 5.63e-04  3.83e-08   160s
+  75   1.72551775e+10  1.72551776e+10  7.16e-06 1.19e-02  1.85e-08   161s
+  76   1.72551775e+10  1.72551775e+10  7.16e-06 1.92e-02  1.85e-08   162s
+
+Barrier solved model in 76 iterations and 162.09 seconds (198.30 work units)
+Optimal objective 1.72551775e+10
+
+Crossover log...
+
+  622287 DPushes remaining with DInf 0.0000000e+00               162s
+       0 DPushes remaining with DInf 0.0000000e+00               163s
+
+  147570 PPushes remaining with PInf 0.0000000e+00               163s
+  107858 PPushes remaining with PInf 0.0000000e+00               165s
+   55963 PPushes remaining with PInf 0.0000000e+00               170s
+       0 PPushes remaining with PInf 0.0000000e+00               172s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 8.4492091e-09    172s
+
+Crossover time: 10.19 seconds (18.23 work units)
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+  437670    1.7255178e+10   0.000000e+00   0.000000e+00    173s
+
+Solved in 437670 iterations and 172.89 seconds (217.18 work units)
+Optimal objective  1.725517753e+10
+---------------------------- end of solver output ----------------------------
+
+Solver finished. Total time spent in solver: 270.15 s.
+
+Optimization termination condition was optimal.
+
+Executing post-solve functions...
+Completed post-solve processing in 46.78 s.
+
+Switch completed successfully in 345.41 s.
+================================================================================
+

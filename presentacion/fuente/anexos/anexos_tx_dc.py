@@ -5,7 +5,10 @@ Calcula todas las cifras desde las entradas del modelo, el catastro (solo lectur
   fuente/anexos/30_data_centers.js
   fuente/anexos/verificacion_transmision_dc.md
 
-Correr con:  python -P anexos_tx_dc.py
+Correr con:  python -P anexos_tx_dc.py [<carpeta de casos con <CASO>/inputs>]
+
+Escrito para los casos con horizonte 2035 (30-nov-2026): períodos 2025, 2027, 2030 y 2033, sin inversiones del
+modelo en el primero. Con otros casos falla a propósito en las comprobaciones.
 """
 import csv
 import datetime as dt
@@ -41,7 +44,10 @@ INV_AMEBA_2025 = os.path.join(DATOS, "inversion_ameba_hasta_2025.csv")
 CASOS_DC = ["PELP_E2", "PELP_N1", "CEN", "PROPIO"]
 PERIODOS = [int(r["INVESTMENT_PERIOD"]) for r in csv.DictReader(open(os.path.join(CASOS, "SIN_DC", "inputs", "periods.csv"), encoding="utf-8"))]
 FIN_PERIODO = {int(r["INVESTMENT_PERIOD"]): int(r["period_end"]) for r in csv.DictReader(open(os.path.join(CASOS, "SIN_DC", "inputs", "periods.csv"), encoding="utf-8"))}
-assert PERIODOS == [2025, 2027, 2030, 2035, 2040, 2045, 2050], PERIODOS
+assert PERIODOS == [2025, 2027, 2030, 2033], PERIODOS
+P0, P_INV, ULT = PERIODOS[0], PERIODOS[1], PERIODOS[-1]   # primer período (fijo), primero con inversión y último
+FIN = FIN_PERIODO[ULT]                                      # último año del horizonte
+RANGO = {p: f"{p}–{FIN_PERIODO[p]}" for p in PERIODOS}
 
 FUENTE_TX = "Fuente: Ministerio de Energía (2025), datos del modelo AMEBA; elaboración propia."
 FUENTE_DC = "Fuente: Ministerio de Energía (2026a), CEN (2026a), CEN (s. f.); elaboración propia."
@@ -208,7 +214,10 @@ check(set(lim) <= set(lineas), "trans_build_limits solo nombra corredores de tra
 sin_lim = sorted(set(lineas) - set(lim))
 check(sin_lim == ["Kimal220_LosChangos220"], "el único corredor sin filas de ampliación es Kimal220_LosChangos220")
 check(lineas["Kimal220_LosChangos220"]["trans_new_build_allowed"] == "0", "Kimal220_LosChangos220 tiene trans_new_build_allowed = 0")
-check(len(tbl) == 33 * 7 and all(len(lim[k]) == 7 for k in lim), "231 filas: 33 corredores ampliables × 7 períodos")
+check(len(tbl) == 33 * len(PERIODOS) and all(len(lim[k]) == len(PERIODOS) for k in lim),
+      f"{33 * len(PERIODOS)} filas: 33 corredores ampliables × {len(PERIODOS)} períodos")
+check(all(lim[k][P0] == (0.0, 0.0) for k in lim),
+      f"en {P0} no se amplía ningún corredor: tope = mínimo comprometido = 0 (el modelo invierte desde {P_INV})")
 
 # Máximo acumulado no decreciente y mínimo (obras comprometidas)
 for k, d in lim.items():
@@ -226,8 +235,8 @@ cero_red = [k for k in red if existente[k] == 0]
 check(cero_red == ["Kimal500_AltoJahuel500"], "de los 29 corredores de red, solo Kimal500_AltoJahuel500 parte con 0 MW")
 check(lim["Kimal500_AltoJahuel500"][2025] == (0.0, 0.0) and lim["Kimal500_AltoJahuel500"][2027] == (0.0, 0.0),
       "Kimal500_AltoJahuel500 no puede construirse en 2025 ni en 2027 (tope 0)")
-check(all(existente[k] == 0 for k in pdge) and all(lim[k][p] == (0.0, 99999.0) for k in pdge for p in PERIODOS),
-      "los 5 enlaces PDGE parten en 0 MW con tope 99.999 MW en todos los períodos")
+check(all(existente[k] == 0 for k in pdge) and all(lim[k][p] == (0.0, 99999.0) for k in pdge for p in PERIODOS[1:]),
+      f"los 5 enlaces PDGE parten en 0 MW con tope 99.999 MW desde {P_INV}")
 check(all(float(lineas[k]["trans_terrain_multiplier"]) == 1.0 for k in pdge), "costo de los enlaces PDGE: 1 USD/MW")
 check(all(lineas[k]["trans_efficiency"] == "1.0" for k in lineas), "eficiencia 1 (sin pérdidas) en los 34 corredores")
 check(all(lineas[k]["trans_length_km"] == "1.0" for k in lineas) and tp["trans_capital_cost_per_mw_km"] == "1.0",
@@ -265,26 +274,28 @@ if os.path.exists(LINEAS_AMEBA) and os.path.exists(CASOS_ANTES_TL):
     check(all(abs(existente[k] - ex_ameba.get(k, 0.0)) < 1e-6 for k in red) and abs(tot_exist - 38519) < 1,
           f"existente = líneas AMEBA de entrada en servicio el 1-ene-2025, corredor a corredor: {fmt(tot_exist)} MW "
           "(nada construido por AMEBA entra como dato)")
-    # Los topes ya no se rebajan: tope 2050 = candidatos AMEBA + comprometida
+    # Los topes no se rebajan; con horizonte 2035 solo entran los candidatos AMEBA disponibles hasta el último período
     for k in red:
         if k in lim:
             orig = cand_ameba.get(k, 0.0) + sum(mn for kk, p, mn in comprometidas if kk == k)
-            assert abs(orig - lim[k][2050][1]) < 1e-6, (k, orig, lim[k][2050][1])
-    check(True, "tope 2050 = candidatos AMEBA + comprometida, en los 28 corredores ampliables (sin rebaja por lo que AMEBA construyó)")
+            assert lim[k][ULT][1] <= orig + 1e-6, (k, orig, lim[k][ULT][1])
+    check(True, f"tope {ULT} ≤ candidatos AMEBA + comprometida, en los 28 corredores ampliables (sin rebaja por lo que AMEBA construyó)")
     ex_antes = {r["TRANSMISSION_LINE"]: float(r["existing_trans_cap"]) for r in leer(CASOS_ANTES_TL)}
     dif_antes = {k: ex_antes[k] - existente[k] for k in red if abs(ex_antes[k] - existente[k]) > 1e-6}
     check(abs(sum(dif_antes.values()) - tot_2025) < 1e-3 and set(dif_antes) == set(inv25) and abs(tot_2025 - 2672.1) < 0.1,
           f"lo que AMEBA construyó hasta 2025 ({fmt(tot_2025, 1)} MW en {len(inv25)} corredores) = existente anterior − existente nuevo; "
           "vuelve al potencial candidato")
     for k, x in inv25.items():
-        assert lim[k][2025][1] >= x - 1e-6, k
-    check(True, "lo que AMEBA construyó hasta 2025 cabe en el tope de 2025 de cada corredor")
+        assert lim[k][P_INV][1] >= x - 1e-6, k
+    check(True, f"lo que AMEBA construyó hasta 2025 cabe en el tope de {P_INV} de cada corredor")
     v("Transmisión", f"{fmt(tot_exist)} MW existentes; antes {fmt(sum(ex_antes[k] for k in red))} MW",
       "`existing_trans_cap` (inputs nuevos) igual, corredor a corredor, a las líneas AMEBA clase `existente` de "
       "`lineas_ameba_a_corredores.csv`; los casos anteriores sumaban lo que AMEBA construyó hasta 2025 "
       f"({fmt(tot_2025, 1)} MW, autocomprobación `inversion_ameba_hasta_2025.csv`: {', '.join(sorted(inv25))})")
 else:
     print("     (verificación contra las líneas AMEBA omitida: los datos de la PELP no están en el repositorio)")
+    check(all(lim[k][P_INV][1] >= x - 1e-6 for k, x in inv25.items()),
+          f"lo que AMEBA construyó hasta 2025 ({fmt(tot_2025)} MW en {len(inv25)} corredores) cabe en el tope de {P_INV} de cada corredor")
     v("Transmisión", f"{fmt(tot_exist)} MW existentes en los 29 corredores de red",
       f"`existing_trans_cap` de las entradas; lo que AMEBA construyó hasta 2025 ({fmt(tot_2025, 1)} MW en {len(inv25)} corredores) no es dato")
 
@@ -296,8 +307,15 @@ for k in red:
 tipico, tip_corr = max(patrones.items(), key=lambda kv: len(kv[1]))
 n_ampliables = sum(1 for k in red if k in lim)
 check(n_ampliables == 28, "28 corredores de red ampliables")
-check(tipico == (500.0, 500.0, 500.0, 2000.0, 3500.0, 3500.0, 4500.0), f"patrón de tope más frecuente: {tipico} en {len(tip_corr)} corredores")
-v("Transmisión", f"tope típico 500/500/500/2.000/3.500/3.500/4.500 MW en {len(tip_corr)} de 28 corredores",
+check(tipico == (0.0, 500.0, 500.0, 500.0), f"patrón de tope más frecuente: {tipico} en {len(tip_corr)} corredores")
+# En el horizonte no entran candidatos nuevos después del primer período con inversión: el tope solo sube por obras comprometidas
+for k in red:
+    if k in lim:
+        sube = lim[k][ULT][1] - lim[k][P_INV][1]
+        obra = sum(mn for kk, p, mn in comprometidas if kk == k)
+        assert abs(sube - obra) < 1e-6, (k, sube, obra)
+check(True, f"entre {P_INV} y {ULT} el tope de cada corredor solo sube por las obras comprometidas (no entran candidatos nuevos)")
+v("Transmisión", f"tope típico {'/'.join(fmt(x) for x in tipico)} MW en {len(tip_corr)} de 28 corredores",
   "patrón más frecuente de `max_build_mw` por período en `trans_build_limits.csv`: " + ", ".join(sorted(tip_corr)))
 
 # Costos y anualidad
@@ -319,28 +337,28 @@ def fila_corredor(k):
     r = lineas[k]
     comp = [(p, mn) for kk, p, mn in comprometidas if kk == k]
     obra = "—" if not comp else "; ".join(f"{fmt(mn)} MW ({p})" for p, mn in comp)
-    ampl = lim[k][2050][1] if k in lim else 0.0
+    ampl = lim[k][ULT][1] if k in lim else 0.0
     return [nombre_corredor(r), fmt(existente[k]), obra, fmt(ampl)]
 
 
 for k in red:
     f = fila_corredor(k)
-    v("Transmisión (tabla)", f"{f[0]}: existente {f[1]}; obra {f[2]}; ampliación máx. 2050 {f[3]}",
-      f"`{k}`: `existing_trans_cap`; filas con `min_build_mw` > 0; `max_build_mw` de 2050 (0 si no tiene filas). Redondeo a MW")
+    v("Transmisión (tabla)", f"{f[0]}: existente {f[1]}; obra {f[2]}; ampliación máx. {ULT} {f[3]}",
+      f"`{k}`: `existing_trans_cap`; filas con `min_build_mw` > 0; `max_build_mw` de {ULT} (0 si no tiene filas). Redondeo a MW")
 
 # Suma de las cifras redondeadas frente al total
 suma_red = sum(round(existente[k]) for k in red)
 print(f"     suma de existentes redondeados: {suma_red} frente a {tot_exist:.2f}")
 
-# Corredores sin ampliación antes de 2035
-sin_antes_2035 = sorted(k for k in red if k in lim and lim[k][2030][1] == 0 and k != "Kimal500_AltoJahuel500")
-check(sin_antes_2035 == [], "todos los corredores ampliables (salvo el HVDC) pueden ampliarse desde 2025")
-pdte_2025 = sorted(k for k in red if k in lim and k != "Kimal500_AltoJahuel500" and lim[k][2025][1] == 0)
-check(pdte_2025 == [], "ningún corredor ampliable de red (salvo el HVDC) tiene tope 0 en 2025")
+# Corredores que no pueden ampliarse en el primer período con inversión
+sin_p_inv = sorted(k for k in red if k in lim and k != "Kimal500_AltoJahuel500" and lim[k][P_INV][1] == 0)
+check(sin_p_inv == [], f"todos los corredores ampliables (salvo el HVDC) pueden ampliarse desde {P_INV}")
 hvdc = lim["Kimal500_AltoJahuel500"]
+P_HVDC = [p for kk, p, mn in comprometidas if kk == "Kimal500_AltoJahuel500"][0]
+P_RMP, rmp_obra = [(p, mn) for kk, p, mn in comprometidas if kk == "RioMalleco500_Pichirropulli500"][0]
 
 TABLA_TX = dict(anchos=[3.6, 1.35, 1.65, 1.7], letra=11, derecha=[1, 2, 3])
-HEADER_TX = ["Corredor", "Existente (MW)", "Obra comprometida", "Ampliación máx. 2050"]
+HEADER_TX = ["Corredor", "Existente (MW)", "Obra comprometida", f"Ampliación máx. {ULT}"]
 
 pdge_txt = ", ".join(sorted({(lineas[k]["trans_lz1"] if lineas[k]["trans_lz1"].startswith("PDGE") else lineas[k]["trans_lz2"]).replace("PDGE-", "") for k in pdge}))
 pdge_dest = sorted({ZONA[lineas[k]["trans_lz2"]] for k in pdge})
@@ -360,7 +378,7 @@ tx1 = {
         {"ancho": 3.38, "bloques": [{
             "tipo": "bullets", "letra": 12, "items": [
                 "Existente: líneas en servicio el 1 de enero de 2025 según los datos de entrada de la PELP",
-                "Ampliación máxima: tope acumulado de los candidatos de la PELP hasta 2050",
+                f"Ampliación máxima: tope acumulado de los candidatos de la PELP en el período {ULT} ({RANGO[ULT]})",
                 "Kimal 220 – Los Changos 220 no tiene candidatos y no se amplía",
                 f"Enlaces PDGE: 5 enlaces unen los polos de generación con {y_lista(pdge_dest)}; "
                 "parten en 0 MW, sin tope efectivo y con costo de 1 USD/MW",
@@ -375,7 +393,8 @@ tx1 = {
         f"Las 161 líneas de AMEBA quedan en 34 corredores: 29 de red y 5 de enlace a polos PDGE. Las líneas paralelas "
         f"se suman en un corredor. La capacidad existente de los 29 corredores suma {fmt(tot_exist)} MW: las líneas "
         "de los datos de entrada en servicio el 1 de enero de 2025. Lo que AMEBA decidió construir no es un dato: "
-        f"sus {fmt(tot_2025)} MW de 2025, en {len(inv25)} corredores, siguen siendo candidatos y los decide el modelo.\n"
+        f"sus {fmt(tot_2025)} MW de 2025, en {len(inv25)} corredores, siguen siendo candidatos, que el modelo puede "
+        f"construir desde {P_INV}. En {RANGO[P0]} no se amplía ningún corredor.\n"
         "Los números se redondean a MW; el nombre de cada corredor sigue el orden de las barras en la PELP."),
 }
 
@@ -386,10 +405,10 @@ tx2 = {
         {"ancho": 8.3, "bloques": [dict(tipo="tabla", header=HEADER_TX, filas=[fila_corredor(k) for k in CENTRO_SUR], **TABLA_TX)]},
         {"ancho": 3.38, "bloques": [{
             "tipo": "bullets", "letra": 12, "items": [
-                f"HVDC Kimal–Lo Aguirre: en la red de la PELP llega a Alto Jahuel 500; {fmt(hvdc[2030][0])} MW "
-                "forzados en 2030 y tope acumulado de "
-                f"{fmt(hvdc[2050][1])} MW al 2050",
-                "Río Malleco – Pichirropulli: 660 MW forzados en 2030",
+                f"HVDC Kimal–Lo Aguirre: en la red de la PELP llega a Alto Jahuel 500; {fmt(hvdc[P_HVDC][0])} MW "
+                f"forzados en {P_HVDC}" + (f", sin ampliación adicional hasta {FIN}" if hvdc[ULT][1] == hvdc[P_HVDC][0]
+                                           else f" y tope acumulado de {fmt(hvdc[ULT][1])} MW al {FIN}"),
+                f"Río Malleco – Pichirropulli: {fmt(rmp_obra)} MW forzados en {P_RMP}",
                 f"Capacidad existente de los 29 corredores: {fmt(tot_exist)} MW",
             ]}]},
     ],
@@ -401,10 +420,12 @@ tx2 = {
         "de 2030 el corredor Kimal 500 – Alto Jahuel 500 tiene capacidad 0 y no puede ampliarse. Río Malleco – "
         "Pichirropulli tiene fecha 1 de febrero de 2030 y opera 11 de los 12 meses de ese año, así que también entra "
         "en el período 2030.\n"
-        f"La ampliación máxima incluye la obra comprometida: en Kimal 500 – Alto Jahuel 500, {fmt(hvdc[2050][1])} MW = "
-        f"{fmt(hvdc[2030][0])} MW comprometidos + {fmt(hvdc[2050][1] - hvdc[2030][0])} MW de candidatos; en Río Malleco – "
-        f"Pichirropulli, {fmt(lim['RioMalleco500_Pichirropulli500'][2050][1])} MW = 660 + "
-        f"{fmt(lim['RioMalleco500_Pichirropulli500'][2050][1] - 660)}.\n"
+        f"La ampliación máxima del período {ULT} incluye la obra comprometida: en Kimal 500 – Alto Jahuel 500, "
+        + (f"{fmt(hvdc[ULT][1])} MW, solo la obra comprometida; "
+           if hvdc[ULT][1] == hvdc[P_HVDC][0] else
+           f"{fmt(hvdc[ULT][1])} MW = {fmt(hvdc[P_HVDC][0])} MW comprometidos + {fmt(hvdc[ULT][1] - hvdc[P_HVDC][0])} MW de candidatos; ")
+        + f"en Río Malleco – Pichirropulli, {fmt(lim['RioMalleco500_Pichirropulli500'][ULT][1])} MW = {fmt(rmp_obra)} + "
+        f"{fmt(lim['RioMalleco500_Pichirropulli500'][ULT][1] - rmp_obra)}.\n"
         f"Existente total de los 29 corredores: {fmt(tot_exist)} MW, en servicio el 1 de enero de 2025; lo que AMEBA "
         "construye desde 2025 no entra como dato."),
 }
@@ -417,17 +438,19 @@ for p in PERIODOS:
     filas_ej.append([str(p), h, fmt(tipico[PERIODOS.index(p)])])
 tx3 = {
     "titulo": "Anexo: ampliación de la transmisión",
-    "subtitulo": "Cómo decide el modelo la capacidad de cada corredor entre 2025 y 2050",
+    "subtitulo": f"Cómo decide el modelo la capacidad de cada corredor entre {P_INV} y {FIN}",
     "columnas": [
         {"ancho": 7.2, "bloques": [{
             "tipo": "bullets", "letra": 14, "items": [
                 "Solo se amplían los 34 corredores del modelo (29 de red y 5 enlaces PDGE); no se crean corredores entre otras zonas. "
-                "El único de red sin capacidad inicial, Kimal 500 – Alto Jahuel 500, nace con el HVDC en 2030",
+                f"El único de red sin capacidad inicial, Kimal 500 – Alto Jahuel 500, nace con el HVDC en {P_HVDC}",
                 "Ampliación continua, en MW por corredor y período, sin proyectos discretos",
                 f"Costo lineal: costo de inversión de la PELP por corredor ({fmt(cmin)} a {fmt(cmax)} USD/MW), "
                 f"anualizado a {vida} años y {fmt(r_ * 100)} % (factor {fmt(crf, 4)}), sin O&M",
-                "Obras comprometidas forzadas: HVDC Kimal–Lo Aguirre (2.000 MW) y Río Malleco – Pichirropulli (660 MW), en 2030",
-                "Tope acumulado por período: suma de los candidatos de la PELP disponibles hasta ese período (entran en 2025, 2035, 2040 y 2050)",
+                f"Obras comprometidas forzadas: HVDC Kimal–Lo Aguirre ({fmt(hvdc[P_HVDC][0])} MW) y Río Malleco – Pichirropulli "
+                f"({fmt(rmp_obra)} MW), en {P_HVDC if P_HVDC == P_RMP else str(P_HVDC) + ' y ' + str(P_RMP)}",
+                f"Sin ampliación en {RANGO[P0]}; desde {P_INV}, tope acumulado igual a los candidatos de la PELP disponibles, "
+                "que no cambia en el horizonte salvo por las obras comprometidas",
                 "Modelo de transporte sin pérdidas: el flujo en cada sentido no supera la capacidad; sin leyes de Kirchhoff",
             ]}]},
         {"ancho": 4.48, "bloques": [
@@ -450,7 +473,7 @@ tx3 = {
         "que un flujo DC; abastecer la Región Metropolitana sale más barato de lo que es."),
 }
 v("Transmisión", "20–40 % más flujo norte–centro con transporte (solo notas)", "DATOS_Y_SUPUESTOS §9, Limitaciones")
-v("Transmisión", "Kimal 500 – Alto Jahuel 500 nace con el HVDC en 2030",
+v("Transmisión", f"Kimal 500 – Alto Jahuel 500 nace con el HVDC en {P_HVDC}",
   "`existing_trans_cap` = 0 y `max_build_mw` = 0 en 2025 y 2027; `min_build_mw` = `max_build_mw` = 2.000 en 2030")
 v("Transmisión", "«Típico» de la tabla de ejemplo", "patrón más frecuente de `max_build_mw` (ver arriba)")
 v("Transmisión", "HVDC: tope acumulado " + " / ".join(fmt(hvdc[p][1]) for p in PERIODOS) + " MW; mínimo 2.000 en 2030",
@@ -493,7 +516,7 @@ for c in CASOS_DC:
         if c in esc:
             assert abs(round(tot[p], 1) - esc[c][p]) < 0.051, (c, p, tot[p], esc[c][p])
     tray[c] = tot
-    check(True, f"{c}: suma de dc_base = dc_libre en los 7 períodos"
+    check(True, f"{c}: suma de dc_base = dc_libre en los {len(PERIODOS)} períodos"
           + (" y dc_libre + dc_fijo = resumen de escenarios" if c in esc else ""))
     v("Data centers", f"{c}: " + " / ".join(fmt(tot[p], 1) for p in PERIODOS) + " MW medios",
       "por período: `dc_libre_mw` + suma de `dc_fijo_mw` de las zonas (inputs nuevos); igual a la suma de `dc_base_mw` + fija"
@@ -520,8 +543,11 @@ def pelp_rmv(a):  # RM + Valparaíso, MW medios: 99 (2025 y 2026), 297 (2030), 3
     raise ValueError(a)
 
 
+N1_PASO, N1_MAX = 75.0, 750.0   # N1: Kimal 220 suma 75 MW medios por año desde 2026, hasta 750
+
+
 def n1_kimal(a):
-    return min(750.0, 75.0 * (a - 2025))
+    return min(N1_MAX, N1_PASO * (a - 2025))
 
 
 CEN_CAP = {2025: 398, 2026: 552, 2027: 642, 2028: 963, 2029: 1281, 2030: 1381}
@@ -551,9 +577,11 @@ e2b = DC["PELP_E2"][0]
 check(tray["PELP_E2"][2025] == 0 and all(abs(e2b["Polpaico500"][p] / tray["PELP_E2"][p] - 0.85) < 1e-6 for p in PERIODOS[1:]),
       "E2: 0 en 2025 (sin crecimiento sobre los 99 existentes); 85 % Polpaico500 y 15 % Quillota500 desde 2027")
 n1b = DC["PELP_N1"][0]
-check([n1b["Kimal220"][p] for p in PERIODOS] == [37.5, 225.0, 525.0, 750.0, 750.0, 750.0, 750.0]
+n1_kimal_p = [prom(n1_kimal, p) for p in PERIODOS]
+check(all(abs(n1b["Kimal220"][p] - x) < 1e-9 for p, x in zip(PERIODOS, n1_kimal_p))
       and all(abs(n1b["Polpaico500"][p] - e2b["Polpaico500"][p]) < 1e-9 for p in PERIODOS),
-      "N1 = E2 + Kimal220 (37,5 / 225 / 525 / 750 MW medios)")
+      f"N1 = E2 + Kimal220 ({' / '.join(fmt(x, 1) for x in n1_kimal_p)} MW medios)")
+ANIO_N1_MAX = 2025 + int(N1_MAX / N1_PASO)
 cenb = DC["CEN"][0]
 for p in PERIODOS:
     assert abs(cenb["Polpaico500"][p] - (prom(lambda a: 0.5 * cen_cap(a) * 1225 / 1381, p) - 84.15)) < 1e-3, p
@@ -780,7 +808,7 @@ def propio_anual(a, z=None):  # desde 2033 la demanda total de data centers crec
     return solicitado(ULTIMO, z) + total_2032 * ((1 + CRECE_PROPIO) ** (a - ULTIMO) - 1) * cuota
 
 
-anual = {a: propio_anual(a) for a in range(2025, 2055)}
+anual = {a: propio_anual(a) for a in range(2025, FIN + 1)}
 check([anual[a] for a in range(2025, 2033)] == [0, 16, 22, 454, 698, 1448, 1755.5, 1905.5],
       "MW medios acumulados 2025–2032: 0, 16, 22, 454, 698, 1.448, 1.755,5, 1.905,5 (tabla de la sección 8.5)")
 check(abs(total_2032 - 2119.7) < 1e-9, "base del crecimiento: 99 + 115,2 + 1.905,5 = 2.119,7 MW medios en 2032")
@@ -819,7 +847,7 @@ v("Propio", f"llenado {fmt(fill, 1)} = 428,4 × 50 % − 99; {fmt(fp, 1)} Polpai
 
 # ------------------------------------------------------------------ láminas de data centers
 ZL = {"Polpaico500": "Polpaico 500", "AltoJahuel500": "Alto Jahuel 500", "Quillota500": "Quillota 500", "Kimal220": "Kimal 220"}
-pct_e2 = round(100 * e2b["Polpaico500"][2050] / tray["PELP_E2"][2050])
+pct_e2 = round(100 * e2b["Polpaico500"][ULT] / tray["PELP_E2"][ULT])
 dc1 = {
     "titulo": "Anexo: escenarios de data centers",
     "subtitulo": "Origen, ubicación base y carga media que cada escenario agrega al modelo",
@@ -831,31 +859,33 @@ dc1 = {
               f"El Salto 220 kV → Polpaico 500 ({pct_e2} %); Torquemada 110 kV → Quillota 500 ({100 - pct_e2} %)"],
              ["CEN", "Proyección de demanda 2026–2046 del CEN", "50 % de la capacidad",
               "RM → Polpaico 500 (1.225 MW); Valparaíso → Quillota 500 (155 MW), al 2030"],
-             ["PELP N1", "PELP 2028–2032, escenario N1", "Carga de la PELP", f"Como E2, más Kimal 220 kV → Kimal 220 ({fmt(n1b['Kimal220'][2035])} MW medios desde 2035)"],
+             ["PELP N1", "PELP 2028–2032, escenario N1", "Carga de la PELP", f"Como E2, más Kimal 220 kV → Kimal 220 (+{fmt(N1_PASO)} MW medios por año)"],
              ["Propio", "Solicitudes de conexión vigentes al CEN", "50 % de lo solicitado",
               "Subestaciones de conexión → Polpaico 500, Alto Jahuel 500 y Quillota 500"],
          ]},
-        {"tipo": "tabla", "letra": 12, "anchos": [2.33] + [1.4] * 7, "derecha": [1, 2, 3, 4, 5, 6, 7],
-         "header": ["MW medios agregados"] + [str(p) for p in PERIODOS],
+        {"tipo": "tabla", "letra": 12, "anchos": [2.33] + [round((12.13 - 2.33) / len(PERIODOS), 4)] * len(PERIODOS),
+         "derecha": list(range(1, len(PERIODOS) + 1)),
+         "header": ["MW medios agregados"] + [RANGO[p] for p in PERIODOS],
          "filas": [[lab] + [fmt(vals[p], 1) for p in PERIODOS] for lab, vals in [
              ("PELP E2", tray["PELP_E2"]), ("CEN", tray["CEN"]), ("PELP N1", tray["PELP_N1"]),
              ("Propio", tray["PROPIO"]), ("Propio, de ella fija", fija_propio)]]},
         {"tipo": "texto", "letra": 12, "gris": True, "texto":
             "Carga por encima de los ~99 MW medios de data centers que ya están en la demanda. Cada período usa el promedio "
-            "de la trayectoria anual en sus años (2025 = 2025–2026; 2050 = 2050–2054). Después de su horizonte, CEN crece "
-            "3 % anual desde 2031 y Propio 3 % anual desde 2033; E2 y N1 traen su propio crecimiento."},
+            f"de la trayectoria anual en sus años. Después de su horizonte, CEN crece {fmt(CRECE_CEN * 100)} % anual desde 2031 "
+            f"y Propio {fmt(CRECE_PROPIO * 100)} % anual desde {ULTIMO + 1}; E2 y N1 traen su propio crecimiento."},
     ]}],
     "fuente": FUENTE_DC,
     "notas": (
         "Siglas: PELP, Planificación Energética de Largo Plazo; CEN, Coordinador Eléctrico Nacional; RM, Región "
         "Metropolitana; S/E, subestación; MW medios, potencia media anual (carga plana).\n"
         "PELP E2 y N1: la PELP 2028–2032 trae los data centers como cargas planas en nodos de su red de 234 nodos. "
-        "RM + Valparaíso: 99 MW medios en 2025 y 2026, 297 en 2030, 364 en 2035 y 450 en 2057, siempre 85 % / 15 %. "
-        "N1 agrega Antofagasta (S/E Kimal 220 kV): 75 MW medios más por año desde 2026 hasta 750 en 2035. "
+        "RM + Valparaíso: 99 MW medios en 2025 y 2026, 297 en 2030 y 364 en 2035, siempre 85 % / 15 %. "
+        f"N1 agrega Antofagasta (S/E Kimal 220 kV): {fmt(N1_PASO)} MW medios más por año desde 2026 hasta {fmt(N1_MAX)} "
+        f"en {ANIO_N1_MAX}. "
         "El Salto queda casi en empate entre Polpaico 500 y Alto Jahuel 500; se asigna a Polpaico 500 por su línea de 220 kV y la distancia.\n"
         "CEN: capacidad identificada de 398 MW en 2025, 552 en 2026, 642 en 2027, 963 en 2028, 1.281 en 2029 y 1.381 en 2030, "
         "con 50 % de utilización; reparto RM 1.225 MW y Valparaíso 155 MW. La proyección llega a 2030; desde 2031 la "
-        f"capacidad crece 3 % anual, hasta {fmt(cen_cap(2054))} MW en 2054.\n"
+        f"capacidad crece {fmt(CRECE_CEN * 100)} % anual, hasta {fmt(cen_cap(FIN))} MW en {FIN}.\n"
         f"Propio: 3.811 MW solicitados = 1.905,5 MW medios en 2032, más 115,2 MW medios fijos por el llenado de "
         f"campus ya conectados ({fmt(fija_propio[2025], 1)} en promedio en 2025–2026 y {fmt(fija_propio[2027], 1)} en "
         f"2027–2029). Desde 2033 la demanda total de data centers (99 + 115,2 + 1.905,5 = {fmt(total_2032, 1)} MW medios "
@@ -882,7 +912,7 @@ dc2 = {
     "columnas": [{"ancho": 12.13, "bloques": [
         {"tipo": "tabla", "letra": 12, "anchos": ANCH_C, "derecha": [3], "total": True, "header": HDR_C, "filas": f_pol},
         {"tipo": "bullets", "letra": 12, "items": [
-            f"Fuera: {len(exist)} solicitudes con conexión hasta 2025 ({fmt(mw_exist, 1)} MW, ya en la demanda), 2 que repiten "
+            f"Fuera: {len(exist)} solicitudes con conexión hasta 2025 ({fmt(mw_exist, 1)} MW ya conectados: su consumo está en la demanda o en el llenado), 2 que repiten "
             f"otra del mismo campus ({fmt(mw_rep)} MW) y 2 que no informan MW",
             "Cirion SAN2 se conecta en distribución y no figura en el CEN; los anuncios sin año de conexión no se consideran",
         ]},
@@ -909,7 +939,7 @@ dc3 = {
             f"MW medios = 50 % de los MW solicitados, como carga plana desde el año estimado de conexión: {fmt(mw_sol)} MW "
             f"solicitados dan {fmt(0.5 * mw_sol, 1)} MW medios en 2032 ({fmt(0.5 * por_zona['Polpaico500'])} en Polpaico 500, "
             f"{fmt(0.5 * por_zona['AltoJahuel500'], 1)} en Alto Jahuel 500 y {fmt(0.5 * por_zona['Quillota500'])} en Quillota 500); "
-            "desde 2033 el total de data centers crece 3 % anual",
+            f"desde {ULTIMO + 1} el total de data centers crece {fmt(CRECE_PROPIO * 100)} % anual",
             f"Llenado de los campus ya conectados: {fmt(mw_exist, 1)} MW × 50 % − 99 = {fmt(fill, 1)} MW medios fijos "
             f"({fmt(fp, 1)} en Polpaico 500 y {fmt(fa, 1)} en Alto Jahuel 500), con rampa de 20 % por año hasta 2030",
         ]},
@@ -921,11 +951,12 @@ dc3 = {
         "Noviciado I y Pacífico 33-S (Ignis) son dos campus: otro nombre, otra comuna y otra región. Lo Aguirre y Lo Aguirre A "
         "(Lader Energy) son 500 + 25 MW en S/E distintas; DC Valparaíso 1 y 2 (FR Data) son 200 + 100 MW en paños distintos.\n"
         "Una fecha dentro de un año cuenta el año completo; cada período del modelo usa el promedio de sus años "
-        f"({fmt(libre_p[2025], 1)} MW medios en 2025–2026, {fmt(libre_p[2027], 1)} en 2027–2029 y {fmt(libre_p[2030], 1)} "
-        "en 2030–2034, este último ya con el crecimiento de 2033–2034).\n"
-        f"Crecimiento: desde 2033, la demanda total de data centers, {fmt(total_2032, 1)} MW medios en 2032 (99 ya en la "
+        f"({fmt(libre_p[P0], 1)} MW medios en {RANGO[P0]}, "
+        + ", ".join(f"{fmt(libre_p[p], 1)} en {RANGO[p]}" for p in PERIODOS[1:-1])
+        + f" y {fmt(libre_p[ULT], 1)} en {RANGO[ULT]}, este último con el crecimiento desde {ULTIMO + 1}).\n"
+        f"Crecimiento: desde {ULTIMO + 1}, la demanda total de data centers, {fmt(total_2032, 1)} MW medios en 2032 (99 ya en la "
         "demanda, 115,2 de llenado y 1.905,5 solicitados), crece 3 % anual. El aumento se agrega como carga ubicable y "
-        f"su ubicación base sigue el reparto de lo solicitado; en 2050–2054 el escenario agrega {fmt(tray['PROPIO'][2050], 1)} "
+        f"su ubicación base sigue el reparto de lo solicitado; en {RANGO[ULT]} el escenario agrega {fmt(tray['PROPIO'][ULT], 1)} "
         "MW medios.\n"
         "Llenado: las conexiones existentes suman 428,4 MW; al 50 % consumirían 214,2 MW medios, frente a los ~99 que "
         "consumen hoy. La diferencia entra fija, en proporción a los MW conectados por zona.\n"
@@ -951,10 +982,10 @@ open(os.path.join(OUT, "30_data_centers.js"), "w", encoding="utf-8").write(
 # ------------------------------------------------------------------ verificación
 rel = lambda x: os.path.relpath(x, REPO).replace(os.sep, "/")
 md = ["# Verificación de los anexos de transmisión y data centers", "",
-      f"Generado el {dt.date.today():%d-%m-%Y} por `anexos_tx_dc.py` (`python -P`, inputs del modelo con inicio en 2025), que calcula todas las cifras "
+      f"Generado el {dt.date.today():%d-%m-%Y} por `anexos_tx_dc.py` (`python -P`, inputs del modelo con horizonte {FIN}: períodos {', '.join(RANGO[p] for p in PERIODOS)}), que calcula todas las cifras "
       "y escribe `20_transmision.js` y `30_data_centers.js`. Cada cifra de las láminas sale de las filas de abajo.", "",
       "## Datos de entrada", "",
-      f"- Inputs del modelo (inicio 2025): `{rel(CASOS)}`",
+      f"- Inputs del modelo (horizonte {FIN}): `{rel(CASOS)}`",
       "  - `SIN_DC/inputs/transmission_lines.csv`, `trans_build_limits.csv`, `trans_params.csv`, `financials.csv`, `periods.csv` "
       "(los de transmisión son idénticos en los 5 casos, comprobado por hash);",
       "  - `<CASO>/inputs/dc_base.csv`, `dc_fijo.csv`, `dc_libre.csv` para PELP_E2, PELP_N1, CEN y PROPIO;",
@@ -982,8 +1013,9 @@ md += ["", "## Hecho sobre los corredores", "",
        "El modelo solo amplía los 34 corredores de `transmission_lines.csv` (Switch indexa `BuildTx` por esos corredores y "
        "`trans_build_limits.csv` no nombra otros); no crea corredores entre otros pares de zonas. Matiz: de los 29 corredores de "
        "red, 28 tienen capacidad existente; Kimal 500 – Alto Jahuel 500 parte en 0 MW, no puede construirse en 2025 ni en 2027 y nace con la "
-       "obra comprometida (HVDC, 2.000 MW en 2030), después de la cual puede ampliarse hasta 6.000 MW acumulados. Los 5 enlaces "
-       "PDGE también parten en 0 MW, con tope 99.999 MW. En AMEBA, toda línea candidata o comprometida cae en uno de los 34 corredores, "
+       f"obra comprometida (HVDC, {fmt(hvdc[P_HVDC][0])} MW en {P_HVDC}); su tope acumulado al período {ULT} es {fmt(hvdc[ULT][1])} MW. "
+       f"Ningún corredor se amplía en {RANGO[P0]}. Los 5 enlaces "
+       f"PDGE también parten en 0 MW, con tope 99.999 MW desde {P_INV}. En AMEBA, toda línea candidata o comprometida cae en uno de los 34 corredores, "
        "y el único corredor de red sin línea existente es el del HVDC. Kimal 220 – Los Changos 220 no se puede ampliar.", "",
        "## Observaciones", "",
        f"- Las capacidades de las tablas de corredores se redondean a MW: los 29 existentes redondeados suman {fmt(suma_red)} MW, "

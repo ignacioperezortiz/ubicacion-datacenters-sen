@@ -1,4 +1,4 @@
-// Contenido de motivación, búsqueda bibliográfica y referencias de la presentación de avance.
+// Contenido de motivación, búsqueda bibliográfica y referencias de la presentación (final, 4-dic-2026).
 // Cada cifra viene de un documento público de la lista «referencias» (los PDF no van en el repositorio) y fue verificada por al menos dos agentes
 // (fuente\motivacion.md, fuente\graficos_motivacion_A|B\, fuente\literatura_*\, fuente\verificacion\).
 module.exports = {
@@ -46,7 +46,7 @@ module.exports = {
       bullets: [
         "El corredor norte–centro se congestiona: el tramo Polpaico–Nueva Pan de Azúcar 500 kV estuvo desacoplado 1.305 h en 2025 (CEN, 2026b)",
         "Por congestión y exceso de oferta se recortaron 6.084 GWh eólicos y solares en 2025: energía que se pudo generar y no se usó (CEN, 2026b)",
-        "La inversión llega en oleadas, primero solar y ahora almacenamiento, y el CEN proyecta costos marginales diurnos cercanos a cero en el norte (CNE, 2026; Ministerio de Energía, 2026b; CEN, 2026b)",
+        "La inversión llega en oleadas, primero solar y ahora almacenamiento, y el CEN proyecta costos marginales diurnos cercanos a cero en el norte (CNE, 2026a; Ministerio de Energía, 2026b; CEN, 2026b)",
         "Se esperaría que la nueva demanda vaya donde sobra energía, pero el 89 % de los data centers proyectados al 2030 está en la RM (CEN, 2026a)",
       ],
       grafico: {
@@ -63,7 +63,7 @@ module.exports = {
         "Con la congestión y el vertimiento, estas oleadas de inversión pueden leerse como sobreinversión respecto de la transmisión disponible.\n" +
         "Desacople: horas en que la línea opera en su límite y el sistema queda partido en zonas con costos marginales distintos (CEN, 2026b, tabla 4). El HVDC Kimal–Lo Aguirre (3.000 MW según el CEN; el modelo usa los 2.000 MW de la PELP 2023–2027), que alivia el corredor, entraría en 2029.\n" +
         "Vertimiento: se usa una sola serie, la del Coordinador. El 19 % es sobre lo generado; sobre lo disponible es 16 %.\n" +
-        "Oleadas: la solar FV en operación llegó a 12,7 GW en agosto de 2026 (CNE, 2026); el almacenamiento en ejecución suma 10,2 GW frente a una meta de 6 GW al 2030 (Ministerio de Energía, 2026b); el 78 % de la potencia aprobada para conexión en 2025 incluye almacenamiento (CEN, 2026b).",
+        "Oleadas: la solar FV en operación llegó a 12,7 GW en agosto de 2026 (CNE, 2026a); el almacenamiento en ejecución suma 10,2 GW frente a una meta de 6 GW al 2030 (Ministerio de Energía, 2026b); el 78 % de la potencia aprobada para conexión en 2025 incluye almacenamiento (CEN, 2026b).",
     },
   ],
   literatura: [
@@ -89,7 +89,7 @@ module.exports = {
             "Frente a ubicarlos sin coordinarse con la red, la inversión del sistema eléctrico baja 11,7 % y la operación 8,3 % (un año)",
           ],
         },
-        { cita: "Tercer estudio", pendiente: "Falta decidir cuál." },
+        { vacio: true },   // tercer estudio: lo agrega Vicente Martínez (versión presentada el 26-nov)
       ],
       cierre: "Para Chile no encontramos estudios que comparen el costo de la ubicación proyectada de los data centers con la que conviene al sistema",
       notas:
@@ -98,7 +98,8 @@ module.exports = {
     },
   ],
   referencias: [
-    "Comisión Nacional de Energía. (2026). Reporte mensual ERNC: septiembre 2026 (Vol. 121).",
+    "Comisión Nacional de Energía. (2026a). Reporte mensual ERNC: septiembre 2026 (Vol. 121).",
+    "Comisión Nacional de Energía. (2026b). Resolución Exenta N° 603/2026: declara y actualiza instalaciones de generación, transmisión y almacenamiento en construcción (30 de octubre de 2026), y sus tablas.",
     "Coordinador Eléctrico Nacional. (s. f.). Plataforma de Acceso Abierto: solicitudes de conexión [Base de datos]. Consultada el 13 de noviembre de 2026.",
     "Coordinador Eléctrico Nacional. (2026a). Proyección de demanda de largo plazo SEN 2026–2046.",
     "Coordinador Eléctrico Nacional. (2026b). Reporte anual de desempeño del Sistema Eléctrico Nacional, año 2025.",
@@ -107,6 +108,7 @@ module.exports = {
     "Ministerio de Energía. (2025). Planificación Energética de Largo Plazo 2023–2027: Informe definitivo.",
     "Ministerio de Energía. (2026a). Planificación Energética de Largo Plazo 2028–2032: Informe preliminar.",
     "Ministerio de Energía. (2026b). Reporte de proyectos: junio 2026.",
+    "Ministerio de Energía. (2026c). Reporte de proyectos en construcción e inversión en el sector energía: enero de 2024 a octubre de 2026 (34 reportes mensuales).",
     "Newbery, D. (2026). Locating data centres efficiently in Britain – reformed transmission charging, energy subsidies or zonal pricing? (EPRG Working Paper 2623). University of Cambridge.",
     "Onodera, H., Shiraki, H., & Matsuhashi, K. (2026). Strategic data center siting can mitigate trade-offs between decarbonization and digitalization in Japan. Cell Reports Sustainability, 3(9), 100823.",
     "Shao, Z., Yu, N., & Wong, D. (2025). Stochastic long-term joint decarbonization planning for power systems and data centers: A case study in PJM. International Journal of Electrical Power & Energy Systems, 173, 111377.",

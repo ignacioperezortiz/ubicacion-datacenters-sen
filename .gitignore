@@ -12,16 +12,28 @@ casos/*/outputs_*/ChargeStorage.csv
 casos/*/outputs_*/DispatchTx.csv
 casos/*/outputs_*/dispatch_wide.csv
 casos/*/outputs_*/*.pickle
+# Lo mismo en los juegos de casos de sensibilidad
+casos_sensibilidad/*/*/outputs_*/dispatch.csv
+casos_sensibilidad/*/*/outputs_*/DispatchGen.csv
+casos_sensibilidad/*/*/outputs_*/storage_dispatch.csv
+casos_sensibilidad/*/*/outputs_*/GenFuelUseRate.csv
+casos_sensibilidad/*/*/outputs_*/StateOfCharge.csv
+casos_sensibilidad/*/*/outputs_*/ChargeStorage.csv
+casos_sensibilidad/*/*/outputs_*/DispatchTx.csv
+casos_sensibilidad/*/*/outputs_*/dispatch_wide.csv
+casos_sensibilidad/*/*/outputs_*/*.pickle
 # Licencias y archivos locales
 gurobi.lic
 *.log
 
-# Presentación de avance (presentacion/)
+# Presentación (presentacion/)
 presentacion/fuente/node_modules/
-# Límites GADM: su licencia no permite redistribuirlos; mapa_dc_2050_fig.py los descarga
+# Límites GADM: su licencia no permite redistribuirlos; mapa_dc_fig.py los descarga
 presentacion/fuente/graficos/geo/
 # Catastro privado del equipo (solo se publican las filas usadas, en datos/campus_escenario_propio.csv)
 presentacion/fuente/datos/*.xlsx
 # Archivos temporales de Office y de construcción
 presentacion/**/~$*
 presentacion/**/*.eqs.json
+# PPTX intermedio si se corre build.js directamente (construir.ps1 escribe en presentacion/)
+presentacion/fuente/deck.pptx

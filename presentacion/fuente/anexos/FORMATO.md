@@ -40,6 +40,8 @@ module.exports = [
   - Las fuentes se citan como institución o documento:
     - Ministerio de Energía (2025) = PELP 2023–2027, Informe definitivo, datos del modelo AMEBA, escenario Carbono Neutralidad;
     - Ministerio de Energía (2026a) = PELP 2028–2032, Informe preliminar;
+    - Ministerio de Energía (2026c) = Reporte de proyectos en construcción e inversión en el sector energía, enero de 2024 a octubre de 2026;
+    - CNE (2026b) = Resolución Exenta N° 603/2026, instalaciones declaradas en construcción, octubre de 2026;
     - CEN (2026a) = Proyección de demanda 2026–2046;
     - CEN (s. f.) = Plataforma de Acceso Abierto, solicitudes de conexión;
     - «elaboración propia».

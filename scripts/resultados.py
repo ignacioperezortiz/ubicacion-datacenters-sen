@@ -1,27 +1,33 @@
-"""Resultados de los 6 casos: 3 escenarios de data centers x (base, libre).
+"""Resultados de los casos: SIN_DC y 4 escenarios de data centers x (base, libre).
 
 Para cada escenario compara el caso base (data centers donde dicen las proyecciones) con el libre
 (el modelo elige su ubicación) y escribe tablas en resultados/:
   - costos.csv           costo total en VP y diferencia base - libre (el ahorro de ubicar bien)
   - costos_por_componente.csv   VP de cada componente del objetivo y su diferencia base - libre
   - costos_anuales.csv          costo anual (USD reales del año) por componente y período
-  - costos_por_tecnologia.csv   VP por tecnología: inversión, O&M fijo y costo variable
+  - costos_por_tecnologia.csv   VP por tecnología: inversión, O&M fijo y costo variable (también el caso sin data centers)
 El valor presente (VP) se calcula al año base de financials.csv (2025 desde el 17-nov-2026).
   - ubicacion_dc.csv     MW medios de data centers agregados por zona y período, en cada caso
   - capacidad.csv        capacidad instalada por tecnología y período (MW), base y libre
   - transmision.csv      capacidad por corredor y período (MW), base y libre, y su diferencia
   - precios.csv          precio que paga una carga plana (USD/MWh) por zona y período, caso base
   - operacion.csv        energía no suministrada y emisiones por período (el vertimiento está en analisis.py)
-Uso: python scripts/resultados.py
+Uso: python -I scripts/resultados.py [--casos casos_sensibilidad/<nombre> --salida resultados/sensibilidad/<nombre>/tablas]
 """
-import sys
+import argparse
 from pathlib import Path
 
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[1]
-CASOS = RAIZ / 'casos'
-SALIDA = RAIZ / 'resultados' / 'tablas'
+# Por defecto, los casos de referencia; con --casos y --salida, un juego de sensibilidad, p. ej.
+#   --casos casos_sensibilidad/capex_eolica_10 --salida resultados/sensibilidad/capex_eolica_10/tablas
+parser = argparse.ArgumentParser()
+parser.add_argument('--casos', default='casos', help='carpeta de casos, relativa a la raíz del repositorio')
+parser.add_argument('--salida', default='resultados/tablas', help='carpeta de salida, relativa a la raíz')
+args = parser.parse_args()
+CASOS = RAIZ / args.casos
+SALIDA = RAIZ / args.salida
 SALIDA.mkdir(parents=True, exist_ok=True)
 ESCENARIOS = [e for e in ['PELP_E2', 'CEN', 'PELP_N1', 'PROPIO'] if (CASOS / e).exists()]
 REFERENCIA = 'SIN_DC'   # Carbono Neutralidad sin data centers proyectados (solo modo base)
@@ -134,7 +140,7 @@ tasa, anio_base = financiero['discount_rate'], financiero['base_financial_year']
 factor_vp = {r.INVESTMENT_PERIOD: (1 - (1 + tasa) ** -(r.period_end - r.period_start + 1)) / tasa
              * (1 + tasa) ** -(r.period_start - anio_base) for r in periodos.itertuples()}
 por_tec = []
-for e in ESCENARIOS:
+for e in ESCENARIOS + [REFERENCIA]:   # el caso sin data centers solo tiene modo base (leer da None en libre)
     entradas = CASOS / e / 'inputs'
     info = pd.read_csv(entradas / 'gen_info.csv', na_values='.').set_index('GENERATION_PROJECT')
     precio_comb = pd.read_csv(entradas / 'fuel_cost.csv').set_index(['load_zone', 'fuel', 'period'])['fuel_cost']
@@ -233,7 +239,7 @@ if precios:
     precios.to_csv(SALIDA / 'precios.csv', index=False)
     p = precios[(precios.escenario == 'PELP_E2') & (precios.modo == 'base')].pivot(
         index='LOAD_ZONE', columns='PERIOD', values='precio_carga_plana_usd_mwh')
-    print('\n== Precio de una carga plana, PELP_E2 base (USD/MWh)\n', p.round(1).sort_values(2040).to_string())
+    print('\n== Precio de una carga plana, PELP_E2 base (USD/MWh)\n', p.round(1).sort_values(p.columns[-1]).to_string())   # ordenado por el último período
 
 # ---- Operación: ENS, emisiones ----
 oper = []

@@ -1,0 +1,222 @@
+escenario,modo,corredor,nombre,zona_norte,zona_sur,orden,periodo,MW_ampliados,MW_comprometidos,inversion_overnight_MMUSD
+CEN,base,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,402.29,0.0,0.0
+CEN,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1778.022,0.0,0.002
+CEN,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,118.892,0.0,0.0
+CEN,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,500.0,0.0,30.86
+CEN,base,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,148.893,0.0,7.658
+CEN,base,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+CEN,base,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+CEN,base,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+CEN,base,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+CEN,base,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1458.836,0.0,0.001
+CEN,base,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+CEN,base,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+CEN,base,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,500.0,0.0,34.695
+CEN,base,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+CEN,base,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,450.796,0.0,60.434
+CEN,base,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+CEN,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+CEN,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,303.72,0.0,12.1
+CEN,base,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+CEN,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2030,119.032,0.0,2.792
+CEN,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,209.85,0.0,4.923
+CEN,base,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+CEN,base,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,69.942,0.0,6.629
+CEN,base,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,NuevaPuertoMontt500,NuevaAncud500,30.5,2030,33.312,0.0,1.716
+CEN,libre,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,65.575,0.0,0.0
+CEN,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1326.3,0.0,0.001
+CEN,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,570.615,0.0,0.001
+CEN,libre,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,500.0,0.0,30.86
+CEN,libre,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,147.993,0.0,7.611
+CEN,libre,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+CEN,libre,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+CEN,libre,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+CEN,libre,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+CEN,libre,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1471.123,0.0,0.001
+CEN,libre,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+CEN,libre,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+CEN,libre,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,500.0,0.0,34.695
+CEN,libre,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+CEN,libre,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,26.44,0.0,1.62
+CEN,libre,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,339.989,0.0,45.579
+CEN,libre,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+CEN,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+CEN,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,306.771,0.0,12.222
+CEN,libre,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+CEN,libre,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2030,58.386,0.0,1.37
+CEN,libre,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,192.219,0.0,4.509
+CEN,libre,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PELP_E2,base,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,52.741,0.0,0.0
+PELP_E2,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1267.122,0.0,0.001
+PELP_E2,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,629.793,0.0,0.001
+PELP_E2,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,500.0,0.0,30.86
+PELP_E2,base,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,140.172,0.0,7.209
+PELP_E2,base,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+PELP_E2,base,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+PELP_E2,base,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+PELP_E2,base,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+PELP_E2,base,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1430.37,0.0,0.001
+PELP_E2,base,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+PELP_E2,base,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+PELP_E2,base,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,460.087,0.0,31.925
+PELP_E2,base,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+PELP_E2,base,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,253.263,0.0,15.52
+PELP_E2,base,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,435.95,0.0,58.443
+PELP_E2,base,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+PELP_E2,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+PELP_E2,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,319.9,0.0,12.745
+PELP_E2,base,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+PELP_E2,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2030,72.049,0.0,1.69
+PELP_E2,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,254.98,0.0,5.982
+PELP_E2,base,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PELP_E2,base,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,63.246,0.0,5.994
+PELP_E2,base,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,NuevaPuertoMontt500,NuevaAncud500,30.5,2030,33.312,0.0,1.716
+PELP_E2,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1296.714,0.0,0.001
+PELP_E2,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,600.201,0.0,0.001
+PELP_E2,libre,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,500.0,0.0,30.86
+PELP_E2,libre,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,137.611,0.0,7.077
+PELP_E2,libre,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+PELP_E2,libre,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+PELP_E2,libre,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+PELP_E2,libre,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+PELP_E2,libre,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1410.854,0.0,0.001
+PELP_E2,libre,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+PELP_E2,libre,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+PELP_E2,libre,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,460.087,0.0,31.925
+PELP_E2,libre,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+PELP_E2,libre,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,253.263,0.0,15.52
+PELP_E2,libre,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,372.697,0.0,49.964
+PELP_E2,libre,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+PELP_E2,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+PELP_E2,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,324.162,0.0,12.915
+PELP_E2,libre,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+PELP_E2,libre,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,250.605,0.0,5.879
+PELP_E2,libre,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PELP_E2,libre,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,17.464,0.0,1.655
+PELP_N1,base,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,612.454,0.0,0.001
+PELP_N1,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,2012.956,0.0,0.002
+PELP_N1,base,PDGE-ANF-B1_LosChangos500,Los Changos 500 – Polo Antofagasta B1,LosChangos500,PDGE-ANF-B1,9.0,2033,152.674,0.0,0.0
+PELP_N1,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2027,142.618,0.0,8.802
+PELP_N1,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,357.382,0.0,22.058
+PELP_N1,base,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,161.05,0.0,8.283
+PELP_N1,base,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+PELP_N1,base,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+PELP_N1,base,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+PELP_N1,base,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+PELP_N1,base,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1313.815,0.0,0.001
+PELP_N1,base,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+PELP_N1,base,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+PELP_N1,base,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,460.087,0.0,31.925
+PELP_N1,base,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+PELP_N1,base,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,253.263,0.0,15.52
+PELP_N1,base,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,428.593,0.0,57.457
+PELP_N1,base,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+PELP_N1,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+PELP_N1,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,306.771,0.0,12.222
+PELP_N1,base,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+PELP_N1,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2030,121.16,0.0,2.842
+PELP_N1,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,196.068,0.0,4.6
+PELP_N1,base,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PELP_N1,base,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,69.942,0.0,6.629
+PELP_N1,base,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,NuevaPuertoMontt500,NuevaAncud500,30.5,2030,32.415,0.0,1.669
+PELP_N1,libre,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,612.454,0.0,0.001
+PELP_N1,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,2012.956,0.0,0.002
+PELP_N1,libre,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2027,93.039,0.0,5.742
+PELP_N1,libre,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,406.961,0.0,25.118
+PELP_N1,libre,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,145.839,0.0,7.5
+PELP_N1,libre,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+PELP_N1,libre,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+PELP_N1,libre,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+PELP_N1,libre,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+PELP_N1,libre,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1294.271,0.0,0.001
+PELP_N1,libre,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+PELP_N1,libre,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+PELP_N1,libre,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,460.087,0.0,31.925
+PELP_N1,libre,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+PELP_N1,libre,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,253.263,0.0,15.52
+PELP_N1,libre,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,339.989,0.0,45.579
+PELP_N1,libre,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+PELP_N1,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+PELP_N1,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,303.72,0.0,12.1
+PELP_N1,libre,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+PELP_N1,libre,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,250.605,0.0,5.879
+PELP_N1,libre,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PELP_N1,libre,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,22.176,0.0,2.102
+PROPIO,base,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,612.454,0.0,0.001
+PROPIO,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1530.538,0.0,0.002
+PROPIO,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,366.377,0.0,0.0
+PROPIO,base,PDGE-ANF-B1_LosChangos500,Los Changos 500 – Polo Antofagasta B1,LosChangos500,PDGE-ANF-B1,9.0,2033,940.082,0.0,0.001
+PROPIO,base,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2030,40.895,0.0,2.103
+PROPIO,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,500.0,0.0,30.86
+PROPIO,base,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,312.969,0.0,16.096
+PROPIO,base,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+PROPIO,base,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+PROPIO,base,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+PROPIO,base,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+PROPIO,base,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1471.123,0.0,0.001
+PROPIO,base,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+PROPIO,base,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,483.814,0.0,21.559
+PROPIO,base,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,500.0,0.0,34.695
+PROPIO,base,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+PROPIO,base,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,366.597,0.0,22.465
+PROPIO,base,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2030,135.037,0.0,18.103
+PROPIO,base,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,355.118,0.0,47.607
+PROPIO,base,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2030,500.0,0.0,61.915
+PROPIO,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,167.393,0.0,6.669
+PROPIO,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,211.587,0.0,8.43
+PROPIO,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2033,121.02,0.0,4.821
+PROPIO,base,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+PROPIO,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2030,142.671,0.0,3.347
+PROPIO,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,107.934,0.0,2.532
+PROPIO,base,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PROPIO,base,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,80.373,0.0,7.618
+PROPIO,base,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,NuevaPuertoMontt500,NuevaAncud500,30.5,2030,31.197,0.0,1.607
+PROPIO,libre,PDGE-TOC-A1_Kimal500,Kimal 500 – Polo Tocopilla A1,Kimal500,PDGE-TOC-A1,5.5,2033,612.454,0.0,0.001
+PROPIO,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1375.708,0.0,0.001
+PROPIO,libre,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,521.207,0.0,0.001
+PROPIO,libre,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,500.0,0.0,30.86
+PROPIO,libre,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,248.467,0.0,12.779
+PROPIO,libre,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+PROPIO,libre,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+PROPIO,libre,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+PROPIO,libre,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+PROPIO,libre,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1506.771,0.0,0.002
+PROPIO,libre,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+PROPIO,libre,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,492.541,0.0,21.948
+PROPIO,libre,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,500.0,0.0,34.695
+PROPIO,libre,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+PROPIO,libre,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,293.165,0.0,17.965
+PROPIO,libre,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,339.989,0.0,45.579
+PROPIO,libre,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2030,174.122,0.0,21.562
+PROPIO,libre,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,325.878,0.0,40.353
+PROPIO,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,157.931,0.0,6.292
+PROPIO,libre,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,297.491,0.0,11.852
+PROPIO,libre,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+PROPIO,libre,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,217.338,0.0,5.099
+PROPIO,libre,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+PROPIO,libre,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2033,104.094,0.0,16.961
+PROPIO,libre,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,364.062,0.0,34.506
+SIN_DC,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2027,1197.095,0.0,0.001
+SIN_DC,base,PDGE-TOC-A2_Kimal500,Kimal 500 – Polo Tocopilla A2,Kimal500,PDGE-TOC-A2,6.0,2033,699.82,0.0,0.001
+SIN_DC,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2027,8.171,0.0,0.504
+SIN_DC,base,LosChangos500_Parinas500,Los Changos 500 – Parinas 500,LosChangos500,Parinas500,10.0,2030,491.829,0.0,30.356
+SIN_DC,base,LosChangos220_NuevaZaldivar220,Los Changos 220 – Nueva Zaldívar 220,LosChangos220,NuevaZaldivar220,10.0,2033,137.611,0.0,7.077
+SIN_DC,base,Parinas500_NuevaZaldivar220,Nueva Zaldívar 220 – Parinas 500,NuevaZaldivar220,Parinas500,11.5,2030,500.0,0.0,43.0
+SIN_DC,base,PDGE-ANF-B2_Parinas500,Parinas 500 – Polo Antofagasta B2,Parinas500,PDGE-ANF-B2,12.5,2027,2238.118,0.0,0.002
+SIN_DC,base,Parinas500_Cumbre500,Parinas 500 – Cumbre 500,Parinas500,Cumbre500,13.0,2027,500.0,0.0,27.835
+SIN_DC,base,Kimal500_AltoJahuel500,Kimal 500 – Alto Jahuel 500,Kimal500,AltoJahuel500,13.0,2030,2000.0,2000.0,1251.2
+SIN_DC,base,PDGE-ANF-B3_Cumbre500,Cumbre 500 – Polo Antofagasta B3,Cumbre500,PDGE-ANF-B3,14.5,2027,1313.815,0.0,0.001
+SIN_DC,base,Cumbre500_NuevaCardones500,Cumbre 500 – Nueva Cardones 500,Cumbre500,NuevaCardones500,15.0,2027,500.0,0.0,28.5
+SIN_DC,base,NuevaCardones500_NuevaMaitencillo500,Nueva Cardones 500 – Nueva Maitencillo 500,NuevaCardones500,NuevaMaitencillo500,16.5,2027,500.0,0.0,22.28
+SIN_DC,base,NuevaMaitencillo500_NuevaPandeAzucar500,Nueva Maitencillo 500 – Nueva Pan de Azúcar 500,NuevaMaitencillo500,NuevaPandeAzucar500,17.5,2027,460.087,0.0,31.925
+SIN_DC,base,NuevaPandeAzucar500_Polpaico500,Nueva Pan de Azúcar 500 – Polpaico 500,NuevaPandeAzucar500,Polpaico500,19.0,2027,500.0,0.0,66.805
+SIN_DC,base,Polpaico500_AltoJahuel500,Polpaico 500 – Alto Jahuel 500,Polpaico500,AltoJahuel500,20.5,2027,341.033,0.0,20.899
+SIN_DC,base,AltoJahuel500_Ancoa500,Alto Jahuel 500 – Ancoa 500,AltoJahuel500,Ancoa500,22.5,2033,389.559,0.0,52.224
+SIN_DC,base,Ancoa500_NuevaCharrua500,Ancoa 500 – Nueva Charrúa 500,Ancoa500,NuevaCharrua500,25.0,2033,500.0,0.0,61.915
+SIN_DC,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2027,151.701,0.0,6.044
+SIN_DC,base,Concepcion500_NuevaCharrua500,Concepción 500 – Nueva Charrúa 500,Concepcion500,NuevaCharrua500,25.5,2030,345.148,0.0,13.751
+SIN_DC,base,NuevaCharrua500_Mulchen500,Nueva Charrúa 500 – Mulchén 500,NuevaCharrua500,Mulchen500,26.5,2030,500.0,0.0,18.46
+SIN_DC,base,RioMalleco500_Mulchen500,Mulchén 500 – Río Malleco 500,Mulchen500,RioMalleco500,27.5,2033,250.605,0.0,5.879
+SIN_DC,base,RioMalleco500_Pichirropulli500,Río Malleco 500 – Pichirropulli 500,RioMalleco500,Pichirropulli500,28.5,2030,660.0,660.0,107.54
+SIN_DC,base,Pichirropulli500_NuevaPuertoMontt500,Pichirropulli 500 – Nueva Puerto Montt 500,Pichirropulli500,NuevaPuertoMontt500,29.5,2033,57.523,0.0,5.452
+SIN_DC,base,NuevaPuertoMontt500_NuevaAncud500,Nueva Puerto Montt 500 – Nueva Ancud 500,NuevaPuertoMontt500,NuevaAncud500,30.5,2030,33.312,0.0,1.716

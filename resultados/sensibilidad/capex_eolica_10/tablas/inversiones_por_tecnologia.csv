@@ -1,0 +1,133 @@
+escenario,modo,periodo,familia,grupo,MW_construidos,MW_comprometidos,MW_decididos,MWh_almacenamiento
+CEN,base,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+CEN,base,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+CEN,base,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+CEN,base,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+CEN,base,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+CEN,base,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+CEN,base,2027,Eólica,Eólica,4697.48,0.0,4697.48,0.0
+CEN,base,2027,Solar,Solar FV,7001.552,2220.4,4781.152,0.0
+CEN,base,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+CEN,base,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+CEN,base,2030,Eólica,Eólica,6047.651,0.0,6047.651,0.0
+CEN,base,2033,Almacenamiento,Bombeo,277.778,0.0,277.778,3000.0
+CEN,base,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+CEN,base,2033,Eólica,Eólica,5222.954,0.0,5222.954,0.0
+CEN,base,2033,Solar,Solar FV,3086.639,0.0,3086.639,0.0
+CEN,libre,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+CEN,libre,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+CEN,libre,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+CEN,libre,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+CEN,libre,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+CEN,libre,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+CEN,libre,2027,Eólica,Eólica,4681.74,0.0,4681.74,0.0
+CEN,libre,2027,Solar,Solar FV,7120.761,2220.4,4900.361,0.0
+CEN,libre,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+CEN,libre,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+CEN,libre,2030,Eólica,Eólica,6014.998,0.0,6014.998,0.0
+CEN,libre,2033,Almacenamiento,Bombeo,92.943,0.0,92.943,1003.786
+CEN,libre,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+CEN,libre,2033,Eólica,Eólica,5642.986,0.0,5642.986,0.0
+CEN,libre,2033,Solar,Solar FV,2565.833,0.0,2565.833,0.0
+PELP_E2,base,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+PELP_E2,base,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+PELP_E2,base,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+PELP_E2,base,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+PELP_E2,base,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+PELP_E2,base,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+PELP_E2,base,2027,Eólica,Eólica,4681.74,0.0,4681.74,0.0
+PELP_E2,base,2027,Solar,Solar FV,6491.41,2220.4,4271.01,0.0
+PELP_E2,base,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+PELP_E2,base,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+PELP_E2,base,2030,Eólica,Eólica,5438.901,0.0,5438.901,0.0
+PELP_E2,base,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+PELP_E2,base,2033,Eólica,Eólica,5467.285,0.0,5467.285,0.0
+PELP_E2,base,2033,Solar,Solar FV,2621.069,0.0,2621.069,0.0
+PELP_E2,libre,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+PELP_E2,libre,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+PELP_E2,libre,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+PELP_E2,libre,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+PELP_E2,libre,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+PELP_E2,libre,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+PELP_E2,libre,2027,Eólica,Eólica,4681.74,0.0,4681.74,0.0
+PELP_E2,libre,2027,Solar,Solar FV,6466.453,2220.4,4246.053,0.0
+PELP_E2,libre,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+PELP_E2,libre,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+PELP_E2,libre,2030,Eólica,Eólica,5471.147,0.0,5471.147,0.0
+PELP_E2,libre,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+PELP_E2,libre,2033,Eólica,Eólica,5533.931,0.0,5533.931,0.0
+PELP_E2,libre,2033,Solar,Solar FV,2514.651,0.0,2514.651,0.0
+PELP_N1,base,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+PELP_N1,base,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+PELP_N1,base,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+PELP_N1,base,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+PELP_N1,base,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+PELP_N1,base,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+PELP_N1,base,2027,Eólica,Eólica,4859.939,0.0,4859.939,0.0
+PELP_N1,base,2027,Solar,Solar FV,6916.834,2220.4,4696.434,0.0
+PELP_N1,base,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+PELP_N1,base,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+PELP_N1,base,2030,Eólica,Eólica,5994.756,0.0,5994.756,0.0
+PELP_N1,base,2033,Almacenamiento,Bombeo,277.778,0.0,277.778,3000.0
+PELP_N1,base,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+PELP_N1,base,2033,Eólica,Eólica,5543.947,0.0,5543.947,0.0
+PELP_N1,base,2033,Solar,Solar FV,3287.21,0.0,3287.21,0.0
+PELP_N1,libre,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+PELP_N1,libre,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+PELP_N1,libre,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+PELP_N1,libre,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+PELP_N1,libre,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+PELP_N1,libre,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+PELP_N1,libre,2027,Eólica,Eólica,4805.372,0.0,4805.372,0.0
+PELP_N1,libre,2027,Solar,Solar FV,7089.444,2220.4,4869.044,0.0
+PELP_N1,libre,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+PELP_N1,libre,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+PELP_N1,libre,2030,Eólica,Eólica,5945.213,0.0,5945.213,0.0
+PELP_N1,libre,2033,Almacenamiento,Bombeo,124.091,0.0,124.091,1340.182
+PELP_N1,libre,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+PELP_N1,libre,2033,Eólica,Eólica,6136.521,0.0,6136.521,0.0
+PELP_N1,libre,2033,Solar,Solar FV,2773.244,0.0,2773.244,0.0
+PROPIO,base,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+PROPIO,base,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+PROPIO,base,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+PROPIO,base,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+PROPIO,base,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+PROPIO,base,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+PROPIO,base,2027,Eólica,Eólica,4681.74,0.0,4681.74,0.0
+PROPIO,base,2027,Solar,Solar FV,7834.382,2220.4,5613.982,0.0
+PROPIO,base,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+PROPIO,base,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+PROPIO,base,2030,Eólica,Eólica,8064.173,0.0,8064.173,0.0
+PROPIO,base,2033,Almacenamiento,Bombeo,1223.12,0.0,1223.12,10657.276
+PROPIO,base,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+PROPIO,base,2033,Eólica,Eólica,5146.563,0.0,5146.563,0.0
+PROPIO,base,2033,Solar,Solar FV,4950.049,0.0,4950.049,0.0
+PROPIO,libre,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+PROPIO,libre,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+PROPIO,libre,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+PROPIO,libre,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+PROPIO,libre,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+PROPIO,libre,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+PROPIO,libre,2027,Eólica,Eólica,4681.74,0.0,4681.74,0.0
+PROPIO,libre,2027,Solar,Solar FV,7721.671,2220.4,5501.271,0.0
+PROPIO,libre,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+PROPIO,libre,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+PROPIO,libre,2030,Eólica,Eólica,8474.437,0.0,8474.437,0.0
+PROPIO,libre,2033,Almacenamiento,Bombeo,277.778,0.0,277.778,3000.0
+PROPIO,libre,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+PROPIO,libre,2033,Eólica,Eólica,5994.589,0.0,5994.589,0.0
+PROPIO,libre,2033,Solar,Solar FV,3602.848,0.0,3602.848,0.0
+SIN_DC,base,2025,Almacenamiento,Baterías,737.3,737.3,0.0,2895.154
+SIN_DC,base,2025,Biomasa y otras,Biomasa y biogás,200.0,200.0,0.0,0.0
+SIN_DC,base,2025,Eólica,Eólica,310.1,310.1,0.0,0.0
+SIN_DC,base,2025,Gas,Gas ciclo abierto y motores,300.0,300.0,0.0,0.0
+SIN_DC,base,2025,Solar,Solar FV,2870.0,2870.0,0.0,0.0
+SIN_DC,base,2027,Almacenamiento,Baterías,9278.4,9278.4,0.0,39246.41
+SIN_DC,base,2027,Eólica,Eólica,4708.179,0.0,4708.179,0.0
+SIN_DC,base,2027,Solar,Solar FV,6208.091,2220.4,3987.691,0.0
+SIN_DC,base,2030,Almacenamiento,Baterías,274.0,274.0,0.0,1180.162
+SIN_DC,base,2030,Carbón,Carbón con co-combustión de amoníaco,275.37,275.37,0.0,0.0
+SIN_DC,base,2030,Eólica,Eólica,5226.372,0.0,5226.372,0.0
+SIN_DC,base,2033,Carbón,Carbón con co-combustión de amoníaco,701.3,701.3,0.0,0.0
+SIN_DC,base,2033,Eólica,Eólica,5216.488,0.0,5216.488,0.0
+SIN_DC,base,2033,Solar,Solar FV,2636.413,0.0,2636.413,0.0

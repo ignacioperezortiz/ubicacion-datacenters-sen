@@ -1,7 +1,7 @@
 ﻿# Arma la presentación: texto y layout (build.js) -> ecuaciones nativas (eq\ecuaciones.py) -> PDF (PowerPoint).
 # No recalcula cifras, gráficos ni anexos: para eso está ..\regenerar.ps1.
 param(
-  [string]$Salida = (Join-Path (Split-Path $PSScriptRoot -Parent) "Presentacion de avance - Ubicacion de data centers en el SEN.pptx"),
+  [string]$Salida = (Join-Path (Split-Path $PSScriptRoot -Parent) "Presentacion final - Ubicacion de data centers en el SEN.pptx"),
   [string]$Python = "python",
   [switch]$SinPdf
 )

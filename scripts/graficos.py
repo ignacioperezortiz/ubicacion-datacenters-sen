@@ -7,11 +7,11 @@ una nota con la fuente. Las cifras de los títulos se calculan de las tablas, no
   b_ahorro_relativo               ahorro como % del costo extra, USD/MWh de data centers y por MWh reubicado
   c_ahorro_por_tipo_de_costo      de qué componentes del costo sale el ahorro
   d_matriz_capacidad              capacidad instalada por tecnología y período, en los 9 casos
-  d2_capacidad_extra_2050         capacidad que agregan los data centers en 2050 frente al caso sin ellos
+  d2_capacidad_extra_final        capacidad que agregan los data centers en el último período frente al caso sin ellos
   e_inversion_libre_menos_base    MW construidos en el horizonte por tecnología, libre - base
   f_transmision_por_corredor      MW ampliados por corredor en el horizonte, base frente a libre
-  g_ubicacion_dc_por_zona         MW de data centers por zona en 2050, base frente a libre
-  h_precio_carga_plana_2040       precio de una carga plana por zona en 2040, sin data centers
+  g_ubicacion_dc_por_zona         MW de data centers por zona en el último período, base frente a libre
+  h_precio_carga_plana            precio de una carga plana por zona en el último período, sin data centers
   i_demanda_dc                    trayectorias de demanda de data centers
   j_tiempos_computo               tiempo de cómputo de cada corrida, por etapa
 Uso: python -I scripts/graficos.py
@@ -38,13 +38,14 @@ PERIODOS_MODELO = pd.read_csv(ENTRADAS / 'periods.csv').sort_values('INVESTMENT_
 ANIO_BASE = int(pd.read_csv(ENTRADAS / 'financials.csv').iloc[0]['base_financial_year'])
 VP = f'VP {ANIO_BASE}'
 PRIMER_PERIODO, ULTIMO_PERIODO = int(PERIODOS_MODELO['INVESTMENT_PERIOD'].min()), int(PERIODOS_MODELO['INVESTMENT_PERIOD'].max())
-HORIZONTE = f'{PRIMER_PERIODO}-{ULTIMO_PERIODO}'                         # p. ej. 2025-2050
-HORIZONTE_ANIOS = f"{PRIMER_PERIODO}-{int(PERIODOS_MODELO['period_end'].max())}"   # p. ej. 2025-2054
+HORIZONTE = f'{PRIMER_PERIODO}-{ULTIMO_PERIODO}'                         # p. ej. 2025-2033
+HORIZONTE_ANIOS = f"{PRIMER_PERIODO}-{int(PERIODOS_MODELO['period_end'].max())}"   # p. ej. 2025-2035
+ULTIMO_TXT = f"{ULTIMO_PERIODO}-{int(PERIODOS_MODELO['period_end'].max())}"          # último período, p. ej. 2033-2035
 DC_LIBRE_DESDE = 2030   # igual a --dc-libre-desde de correr_casos.py
 PERIODOS_FIJOS = [int(p) for p in PERIODOS_MODELO['INVESTMENT_PERIOD'] if p < DC_LIBRE_DESDE]
 ULTIMO_FIJO = PERIODOS_FIJOS[-1]   # último período con la ubicación proyectada (2027)
 _rangos = [f'{r.period_start}-{r.period_end}' for r in PERIODOS_MODELO.itertuples()]
-RANGOS_PERIODOS = ', '.join(_rangos[:2] + ['…', _rangos[-1]])   # p. ej. 2025-2026, 2027-2029, …, 2050-2054
+RANGOS_PERIODOS = ', '.join(_rangos if len(_rangos) <= 4 else _rangos[:2] + ['…', _rangos[-1]])   # p. ej. 2025-2026, …, 2033-2035
 TEXTO_FIJOS = ' y '.join([', '.join(map(str, PERIODOS_FIJOS[:-1])), str(ULTIMO_FIJO)]) if len(PERIODOS_FIJOS) > 1 else str(ULTIMO_FIJO)
 
 ESCENARIOS = ['PELP_E2', 'CEN', 'PELP_N1', 'PROPIO']   # de menor a mayor demanda de data centers
@@ -197,7 +198,7 @@ for yi, (e, fila) in zip(y, costos.iterrows()):
     ax.text(fila['extra_base_MMUSD'] + maximo * 0.012, yi,
             f"base {num(fila['extra_base_MMUSD'])}  ·  ahorro {num(fila['ahorro_MMUSD'])} ({num(fila['ahorro_pct_del_extra'])} %)",
             ha='left', va='center', color=TINTA, fontsize=8.5)
-ax.set_yticks(y, [f"{NOMBRE[e]}\n{num(resumen_dc.loc[e, 'dc_2050_MW'])} MW en 2050" for e in ESCENARIOS])
+ax.set_yticks(y, [f"{NOMBRE[e]}\n{num(resumen_dc.loc[e, 'dc_ultimo_MW'])} MW en {ULTIMO_TXT}" for e in ESCENARIOS])
 ax.set_xlim(0, maximo * 1.45)
 ax.xaxis.set_major_formatter(FORMATO_MILES)
 ax.set_xlabel(f'Costo extra frente al sistema sin data centers (millones de USD, {VP})')
@@ -249,7 +250,7 @@ titular(fig, f"Ubicar bien recorta entre {num(costos['ahorro_pct_del_extra'].min
         f'El costo por MWh reparte el costo extra en la energía de data centers {HORIZONTE_ANIOS}, ambos en valor presente {ANIO_BASE}.')
 anotar(fig, f'MWh reubicable: demanda de data centers agregada después de {ULTIMO_FIJO}, la única que el modelo puede ubicar.',
        f'Parte reubicable de la demanda de {ULTIMO_PERIODO}: '
-       + enumerar([f"{num(resumen_dc.loc[e, 'reubicable_2050_pct'])} % en {NOMBRE[e]}" for e in ESCENARIOS]) + '.')
+       + enumerar([f"{num(resumen_dc.loc[e, 'reubicable_ultimo_pct'])} % en {NOMBRE[e]}" for e in ESCENARIOS]) + '.')
 guardar(fig, 'b_ahorro_relativo')
 
 
@@ -284,16 +285,19 @@ for yi, e in zip(y, ESCENARIOS):
             izquierda_pos += valor
         else:
             izquierda_neg += valor
-    ax.text(101.5, yi, f"{num(ahorro[e].sum())} MM USD", ha='left', va='center', color=TINTA, fontsize=8.5)
+    ax.text(max(101.5, izquierda_pos + 1.5), yi, f"{num(ahorro[e].sum())} MM USD", ha='left', va='center', color=TINTA, fontsize=8.5)
 ax.set_yticks(y, [NOMBRE[e] for e in ESCENARIOS])
-ax.set_xlim(min(0, participacion[participacion < 0].sum().min() if (participacion < 0).any().any() else 0), 116)
+ax.set_xlim(min(0, participacion[participacion < 0].sum().min() if (participacion < 0).any().any() else 0),
+            max(116, participacion[participacion > 0].sum().max() + 16))
 ax.set_xticks(range(0, 101, 20))
 ax.set_xlabel(f'% del ahorro total (base − libre, {VP})')
 grilla(ax, 'x')
 leyenda_arriba(fig, [(c, CATEGORICA[i]) for i, c in enumerate(COMPONENTES.values())], ncols=3)
-inversion_y_combustible = participacion.iloc[:2].sum()
-titular(fig, f'Entre {num(inversion_y_combustible.min())} % y {num(inversion_y_combustible.max())} % del ahorro es '
-             'menor inversión en generación y menos combustible',
+combustible = participacion.loc['Combustible']
+inversion = participacion.loc['Inversión y O&M fijo de generación y almacenamiento']
+mucha_inversion = [NOMBRE[e] for e in ESCENARIOS if inversion[e] >= 30]
+titular(fig, f'El ahorro es sobre todo menos combustible ({num(combustible.min())} a {num(combustible.max())} %)'
+             + (f'; en {enumerar(mucha_inversion)}, también menor inversión en generación' if mucha_inversion else ''),
         'Composición del ahorro (base − libre) según los componentes del costo total del sistema.')
 anotar(fig, 'A la derecha, el ahorro total en millones de USD. Las etiquetas menores a 7 % se omiten; '
             'los valores están en costos_por_componente.csv.')
@@ -354,14 +358,14 @@ guardar(fig, 'd_matriz_capacidad')
 
 
 # =====================================================================================================
-# (d2) Capacidad que agregan los data centers en 2050, frente al caso sin data centers
+# (d2) Capacidad que agregan los data centers en el último período, frente al caso sin data centers
 # =====================================================================================================
 ultimo = periodos[-1]
 cap_ultimo = capacidad.xs(ultimo, level='periodo').unstack('familia').fillna(0)
 extra = cap_ultimo.sub(cap_ultimo.loc[('SIN_DC', 'base')], axis=1).drop(index=('SIN_DC', 'base'))
 cambian = [f for f in FAMILIAS if (extra[f].abs() > 0.01).any()]
 # Las familias que aumentan se apilan a la derecha de 0 y las que disminuyen, a la izquierda.
-dc_2050 = resumen_dc['dc_2050_MW'] / 1000
+dc_ult = resumen_dc['dc_ultimo_MW'] / 1000
 fig, ax = figura(8.4, 4.8, titulo_in=1.05)
 filas = [(e, m) for e in ESCENARIOS for m in ('base', 'libre')]
 yy = []
@@ -378,7 +382,7 @@ for i, (e, m) in enumerate(filas):
             ax.barh(yi, valor, left=izquierda_neg, height=0.62, color=COLOR_FAMILIA[familia], edgecolor=SUPERFICIE, linewidth=1.2)
             izquierda_neg += valor
     izquierda = derecha
-    razon = extra.loc[(e, m)].sum() / dc_2050[e]
+    razon = extra.loc[(e, m)].sum() / dc_ult[e]
     ax.text(izquierda + 0.12, yi, f"{num(extra.loc[(e, m)].sum(), 1)} GW · {num(razon, 1)} MW por MW de data center",
             ha='left', va='center', fontsize=8, color=TINTA)
 ax.set_yticks(yy, [f"{NOMBRE[e]} · {m}" for e, m in filas])
@@ -386,14 +390,14 @@ ax.set_xlim(0, extra.sum(axis=1).max() * 1.5)
 ax.set_xlabel(f'Capacidad adicional en {ultimo} frente al caso sin data centers (GW)')
 grilla(ax, 'x')
 leyenda_arriba(fig, [(f, COLOR_FAMILIA[f]) for f in cambian])
-razon_base = extra.xs('base', level=1).sum(axis=1) / dc_2050
-razon_libre = extra.xs('libre', level=1).sum(axis=1) / dc_2050
+razon_base = extra.xs('base', level=1).sum(axis=1) / dc_ult
+razon_libre = extra.xs('libre', level=1).sum(axis=1) / dc_ult
 titular(fig, f'Con ubicación óptima, cada MW de data center exige {rango(razon_libre.min(), razon_libre.max(), 1)} MW '
              f'de capacidad en vez de {rango(razon_base.min(), razon_base.max(), 1)}',
         f'Capacidad instalada en {ultimo} por encima del caso sin data centers, por tecnología. '
         'Almacenamiento en MW de descarga.')
 anotar(fig, 'Las demás tecnologías tienen la misma capacidad que en el caso sin data centers.')
-guardar(fig, 'd2_capacidad_extra_2050')
+guardar(fig, 'd2_capacidad_extra_final')
 
 
 # =====================================================================================================
@@ -426,7 +430,7 @@ solar = dif_inv[dif_inv.grupo == 'Solar FV'].set_index('escenario')['dif_MW'] / 
 titular(fig, 'Con ubicación óptima se construye más eólica y menos solar y bombeo',
         f"Capacidad construida {HORIZONTE}, libre − base (GW). Eólica: {con_signo(eolica.min(), 1)} a {con_signo(eolica.max(), 1)} GW; "
         f"solar FV: {con_signo(solar.max(), 1)} a {con_signo(solar.min(), 1)} GW.")
-anotar(fig, 'Incluye reposiciones dentro del horizonte (las baterías duran 15 años). '
+anotar(fig, 'Incluye reposiciones dentro del horizonte. '
             + (f"No cambian: {', '.join(g.lower() for g in sin_cambio)}. " if sin_cambio else '')
             + 'Sin etiqueta: menos de 50 MW.')
 guardar(fig, 'e_inversion_libre_menos_base')
@@ -470,7 +474,7 @@ guardar(fig, 'f_transmision_por_corredor')
 
 
 # =====================================================================================================
-# (g) Ubicación de los data centers por zona en 2050 (base frente a libre), de norte a sur
+# (g) Ubicación de los data centers por zona en el último período (base frente a libre), de norte a sur
 # =====================================================================================================
 ubic_todo = tabla('ubicacion_dc.csv')
 ubic = ubic_todo[ubic_todo['PERIOD'] == ultimo]
@@ -503,7 +507,8 @@ def descripcion_destino(e):
     partes = []
     for macro, pct in por_macro.loc[e].sort_values(ascending=False).items():
         verbo = '' if partes else 'va '
-        partes.append(f"el {num(pct)} % {verbo}{a_la(macro)} ({enumerar(d.loc[d.macrozona == macro, 'nombre'])})")
+        cuanto = f'el {num(pct)} %' if pct >= 0.5 else 'menos del 1 %'
+        partes.append(f"{cuanto} {verbo}{a_la(macro)} ({enumerar(d.loc[d.macrozona == macro, 'nombre'])})")
     return enumerar(partes)
 
 
@@ -514,7 +519,7 @@ lineas_destino = [f'En {enumerar(es)}, {texto}.' for texto, es in grupos_destino
 titulo_g = 'Libre de elegir, el modelo lleva el crecimiento de los data centers ' + enumerar([a_la(m) for m in sorted(macro_comun)])
 for e in ESCENARIOS:
     for macro, pct in por_macro.loc[e].items():
-        if macro not in macro_comun:
+        if macro not in macro_comun and pct >= 1:   # lo menor al 1 % queda solo en la nota
             titulo_g += f'; en {NOMBRE[e]}, el {num(pct)} % va {a_la(macro)}'
 
 fig, ejes = figura(10.8, 4.6, 1, 4, sharey=True, titulo_in=1.05, nota_in=0.62 + 0.15 * (len(lineas_destino) - 1))
@@ -540,9 +545,9 @@ guardar(fig, 'g_ubicacion_dc_por_zona')
 
 
 # =====================================================================================================
-# (h) Precio de una carga plana por zona en 2040 (sin data centers): zonas elegidas frente a proyectadas
+# (h) Precio de una carga plana por zona en el último período (sin data centers): zonas elegidas frente a proyectadas
 # =====================================================================================================
-ANIO_PRECIO = 2040
+ANIO_PRECIO = ULTIMO_PERIODO   # año de datos del último período; con horizonte 2050 era 2040
 precios = tabla('precios_zonales.csv')
 p = precios[(precios.escenario == 'SIN_DC') & (precios.periodo == ANIO_PRECIO)].sort_values('orden')
 # Zonas elegidas: donde el modo libre agrega data centers después de ULTIMO_FIJO (destino, figura g).
@@ -578,7 +583,7 @@ for macro, d in destino[~destino.macrozona.isin(macro_comun)].groupby('macrozona
                     f"{rango(v.min(), v.max(), 1)} USD/MWh en {ANIO_PRECIO} sin data centers.")
 anotar(fig, 'Zonas de norte (arriba) a sur, con latitud aproximada de su subestación. Los polos PDGE se ubican junto a la '
             'subestación a la que se conectan.', *lineas_h)
-guardar(fig, 'h_precio_carga_plana_2040')
+guardar(fig, 'h_precio_carga_plana')
 
 
 # =====================================================================================================

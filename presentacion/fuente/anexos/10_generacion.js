@@ -2,7 +2,7 @@
 module.exports = [
   {
     "titulo": "Anexo: tecnologías candidatas",
-    "subtitulo": "Tecnologías en que el modelo puede invertir entre 2025 y 2050: alcance, potencial y costo de inversión",
+    "subtitulo": "Tecnologías en que el modelo puede invertir entre 2027 y 2035: alcance, potencial y costo de inversión",
     "columnas": [
       {
         "ancho": 12.13,
@@ -15,24 +15,24 @@ module.exports = [
               "Potencial máx. (MW)",
               "Desde",
               "Costo 2030 (USD/kW)",
-              "Costo 2050 (USD/kW)"
+              "Costo 2033 (USD/kW)"
             ],
             "filas": [
               [
                 "Solar FV",
                 "27",
-                "661.787",
-                "2025",
+                "661.389",
+                "2027",
                 "628–794",
-                "454–573"
+                "594–750"
               ],
               [
                 "Eólica",
                 "20",
                 "53.877",
-                "2025",
+                "2027",
                 "1.020–1.408",
-                "852–1.192"
+                "970–1.342"
               ],
               [
                 "CSP (6, 9 y 13 h)",
@@ -40,13 +40,13 @@ module.exports = [
                 "51.875",
                 "2030 (13 h)",
                 "4.800",
-                "2.934–3.906"
+                "3.675–4.893"
               ],
               [
                 "Hidro de pasada",
                 "8",
                 "6.313",
-                "2035",
+                "2033",
                 "—",
                 "3.250"
               ],
@@ -56,7 +56,7 @@ module.exports = [
                 "1.682",
                 "2030",
                 "5.689",
-                "4.960"
+                "5.580"
               ],
               [
                 "Biomasa",
@@ -64,7 +64,7 @@ module.exports = [
                 "201",
                 "2027",
                 "2.948",
-                "2.761"
+                "2.916"
               ],
               [
                 "Gas natural, ciclo combinado",
@@ -88,7 +88,7 @@ module.exports = [
                 "sin límite práctico",
                 "2030",
                 "2.370",
-                "1.769"
+                "2.228"
               ],
               [
                 "Diésel, ciclo abierto",
@@ -102,17 +102,9 @@ module.exports = [
                 "Baterías (1, 2, 4, 6 y 8 h)",
                 "26",
                 "85.000",
-                "2025",
-                "413–1.524",
-                "314–1.144"
-              ],
-              [
-                "Baterías «ley» (4 h)",
-                "3",
-                "2.000",
                 "2027",
-                "0",
-                "0"
+                "413–1.524",
+                "398–1.468"
               ],
               [
                 "Bombeo hidráulico",
@@ -126,15 +118,15 @@ module.exports = [
                 "Aire comprimido (CAES, 4 h)",
                 "26",
                 "52.000",
-                "2025",
+                "2027",
                 "1.014",
-                "899"
+                "957"
               ],
               [
                 "Carnot (4 y 12 h)",
                 "2",
                 "1.242",
-                "2025",
+                "2027",
                 "796–1.433",
                 "796–1.433"
               ]
@@ -147,7 +139,7 @@ module.exports = [
               2.1,
               2.1
             ],
-            "letra": 11,
+            "letra": 12,
             "derecha": [
               1,
               2,
@@ -161,7 +153,7 @@ module.exports = [
       }
     ],
     "fuente": "Fuente: Ministerio de Energía (2025), datos del modelo AMEBA, escenario Carbono Neutralidad; elaboración propia.",
-    "notas": "Siglas: FV, fotovoltaica; CSP, concentración solar de potencia, con almacenamiento térmico de 6, 9 o 13 h; CAES, almacenamiento por aire comprimido; Carnot, batería térmica que devuelve electricidad con una turbina, en carboneras reconvertidas; CO₂, dióxido de carbono; PDGE, polos de desarrollo de generación eléctrica; AMEBA, modelo de optimización con que el Ministerio de Energía hizo la PELP 2023–2027 (PELP, Planificación Energética de Largo Plazo). Candidatos son los proyectos que el modelo puede construir entre 2025 y 2050. Solo lo existente y lo comprometido en los datos de entrada de la PELP entran como capacidad predeterminada. Ninguna inversión que decidió AMEBA entra como dato: el modelo decide todas las inversiones desde 2025, y el potencial es el tope completo de cada candidato. No son candidatas las conversiones ya programadas: la co-combustión con amoníaco de Guacolda y tres reconversiones de 2026 (dos a biomasa y una a gas). Baterías «ley» (Kimal 500, 1.000 MW; Cumbre 500, 500 MW; Nueva Cardones 500, 500 MW): 2.000 MW de 4 h que en los datos de la PELP tienen inversión y O&M fijo nulos; son candidatas desde el período 2027, el primero que parte en 2026 o después (O&M, operación y mantenimiento). Los topes anuales de inversión de AMEBA en FV y eólica (3.000 y 1.000 MW en 2025; 50.000 MW por año desde 2026) se suman en los años de cada período y no restringen. Potencial: suma de los topes de los proyectos de cada zona (clases de recurso y de costo). En CSP, baterías y Carnot cada duración tiene su propio tope en la zona; se informa el mayor, sin sumar duraciones (en CSP y Carnot el tope es el mismo para todas). Gas natural y diésel: 10.000 MW por sitio, sin límite práctico. CSP: la de 13 h desde 2030 y las de 6 y 9 h desde 2035. Hidro de pasada desde 2035, a 3.250 USD/kW. Costo de inversión overnight, en USD/kW, variante «Medio» de AMEBA; el rango de baterías y Carnot es entre duraciones, el de FV y eólica entre zonas y clases de costo, y el de CSP 2050 entre duraciones y zonas."
+    "notas": "Siglas: FV, fotovoltaica; CSP, concentración solar de potencia, con almacenamiento térmico de 6, 9 o 13 h; CAES, almacenamiento por aire comprimido; Carnot, batería térmica que devuelve electricidad con una turbina, en carboneras reconvertidas; CO₂, dióxido de carbono; PDGE, polos de desarrollo de generación eléctrica; AMEBA, modelo de optimización con que el Ministerio de Energía hizo la PELP 2023–2027 (PELP, Planificación Energética de Largo Plazo). Candidatos son los proyectos que el modelo puede construir entre 2027 y 2035 (períodos 2027, 2030 y 2033). En el período 2025 no invierte: tiene lo existente y lo comprometido en los datos de entrada de la PELP y la flota real desde 2024, que entran como capacidad predeterminada (ver anexo de flota real). Ninguna inversión que decidió AMEBA entra como dato, y el potencial es el tope de cada candidato. No son candidatas las conversiones ya programadas: la co-combustión con amoníaco de Guacolda y tres reconversiones de 2026 (dos a biomasa y una a gas). Las baterías «ley» de la PELP, candidatas a costo 0, se quitaron: las reemplaza la flota real de baterías. Los topes anuales de inversión de AMEBA en FV y eólica (50.000 MW por año desde 2026) se suman en los años de cada período y no restringen. Potencial: suma de los topes de los proyectos de cada zona (clases de recurso y de costo). En CSP, baterías y Carnot cada duración tiene su propio tope en la zona; se informa el mayor, sin sumar duraciones (en CSP y Carnot el tope es el mismo para todas). Gas natural y diésel: 10.000 MW por sitio, sin límite práctico. CSP: la de 13 h desde 2030 y las de 6 y 9 h desde 2033. Hidro de pasada desde 2033. Costo de inversión overnight, en USD/kW, variante «Medio» de AMEBA; el rango de baterías y Carnot es entre duraciones, el de FV y eólica entre zonas y clases de costo, y el de CSP 2033 entre duraciones y zonas."
   },
   {
     "titulo": "Anexo: candidatos por zona (norte)",
@@ -190,7 +182,7 @@ module.exports = [
             "filas": [
               [
                 "Parinacota 220",
-                "38.866",
+                "38.768",
                 "—",
                 "3.712",
                 "—",
@@ -205,7 +197,7 @@ module.exports = [
               ],
               [
                 "Nueva Pozo Almonte 220",
-                "40.317",
+                "40.308",
                 "—",
                 "7.653",
                 "—",
@@ -250,7 +242,7 @@ module.exports = [
               ],
               [
                 "Kimal 500",
-                "11.551",
+                "11.261",
                 "—",
                 "4.150",
                 "—",
@@ -435,7 +427,7 @@ module.exports = [
       }
     ],
     "fuente": "Fuente: Ministerio de Energía (2025), datos del modelo AMEBA, escenario Carbono Neutralidad; elaboración propia.",
-    "notas": "Cifras: potencial máximo en MW por zona; «✓», disponible sin límite práctico (10.000 MW por sitio); «—», sin candidato. Gas natural: ciclo combinado y ciclo abierto; «+ CCS» indica que además hay ciclo combinado con captura de CO₂ (CCS, captura y almacenamiento de carbono). Baterías: mayor tope entre duraciones (1, 2 y 4 h; las de 6 y 8 h tienen topes de 100 a 700 MW); no incluye las baterías «ley» (Kimal 500, 1.000 MW; Cumbre 500, 500 MW; Nueva Cardones 500, 500 MW). CSP y Carnot: tope común a todas sus duraciones. Los cinco polos PDGE (polos de desarrollo de generación eléctrica) se agrupan en una fila; por polo: Polo Tocopilla A1: FV 816 MW; Polo Tocopilla A2: FV 2.460 MW, CSP 1.413 MW; Polo Antofagasta B1: FV 4.174 MW, CSP 2.047 MW; Polo Antofagasta B2: Eólica 2.291 MW; Polo Antofagasta B3: FV 4.108 MW, CSP 2.282 MW."
+    "notas": "Cifras: potencial máximo en MW por zona; «✓», disponible sin límite práctico (10.000 MW por sitio); «—», sin candidato. Gas natural: ciclo combinado y ciclo abierto; «+ CCS» indica que además hay ciclo combinado con captura de CO₂ (CCS, captura y almacenamiento de carbono). Baterías: mayor tope entre duraciones (1, 2 y 4 h; las de 6 y 8 h tienen topes de 100 a 700 MW). CSP y Carnot: tope común a todas sus duraciones. Los cinco polos PDGE (polos de desarrollo de generación eléctrica) se agrupan en una fila; por polo: Polo Tocopilla A1: FV 816 MW; Polo Tocopilla A2: FV 2.460 MW, CSP 1.413 MW; Polo Antofagasta B1: FV 4.174 MW, CSP 2.047 MW; Polo Antofagasta B2: Eólica 2.291 MW; Polo Antofagasta B3: FV 4.108 MW, CSP 2.282 MW."
   },
   {
     "titulo": "Anexo: candidatos por zona (centro y sur)",
@@ -694,6 +686,6 @@ module.exports = [
       }
     ],
     "fuente": "Fuente: Ministerio de Energía (2025), datos del modelo AMEBA, escenario Carbono Neutralidad; elaboración propia.",
-    "notas": "Cifras: potencial máximo en MW por zona; «✓», disponible sin límite práctico (10.000 MW por sitio); «—», sin candidato. Gas natural: ciclo combinado y ciclo abierto; «+ CCS» indica que además hay ciclo combinado con captura de CO₂ (CCS, captura y almacenamiento de carbono). Baterías: mayor tope entre duraciones (1, 2 y 4 h; las de 6 y 8 h tienen topes de 100 a 700 MW); no incluye las baterías «ley» (Kimal 500, 1.000 MW; Cumbre 500, 500 MW; Nueva Cardones 500, 500 MW). CSP y Carnot: tope común a todas sus duraciones. Los cinco polos PDGE (polos de desarrollo de generación eléctrica) se agrupan en una fila; por polo: Polo Tocopilla A1: FV 816 MW; Polo Tocopilla A2: FV 2.460 MW, CSP 1.413 MW; Polo Antofagasta B1: FV 4.174 MW, CSP 2.047 MW; Polo Antofagasta B2: Eólica 2.291 MW; Polo Antofagasta B3: FV 4.108 MW, CSP 2.282 MW."
+    "notas": "Cifras: potencial máximo en MW por zona; «✓», disponible sin límite práctico (10.000 MW por sitio); «—», sin candidato. Gas natural: ciclo combinado y ciclo abierto; «+ CCS» indica que además hay ciclo combinado con captura de CO₂ (CCS, captura y almacenamiento de carbono). Baterías: mayor tope entre duraciones (1, 2 y 4 h; las de 6 y 8 h tienen topes de 100 a 700 MW). CSP y Carnot: tope común a todas sus duraciones. Los cinco polos PDGE (polos de desarrollo de generación eléctrica) se agrupan en una fila; por polo: Polo Tocopilla A1: FV 816 MW; Polo Tocopilla A2: FV 2.460 MW, CSP 1.413 MW; Polo Antofagasta B1: FV 4.174 MW, CSP 2.047 MW; Polo Antofagasta B2: Eólica 2.291 MW; Polo Antofagasta B3: FV 4.108 MW, CSP 2.282 MW."
   }
 ];

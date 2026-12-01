@@ -1,0 +1,19 @@
+21:17 lanzada SIN_DC outputs_base (libre 48 GB)
+21:20 lanzada PROPIO outputs_base (libre 41 GB)
+SIN_DC   base              código 0    6.2 min  costo total 14933858365.38404
+21:23 lanzada PELP_N1 outputs_base (libre 42 GB)
+PROPIO   base              código 0    6.4 min  costo total 17627015700.241554
+21:26 lanzada CEN outputs_base (libre 42 GB)
+PELP_N1  base              código 0    5.8 min  costo total 16067431642.82473
+21:30 lanzada PELP_E2 outputs_base (libre 42 GB)
+CEN      base              código 0    5.7 min  costo total 16234689376.253435
+21:33 lanzada PROPIO outputs_libre (libre 42 GB)
+PELP_E2  base              código 0    5.8 min  costo total 15274157531.818996
+21:36 lanzada PELP_N1 outputs_libre (libre 42 GB)
+PROPIO   libre             código 0    6.0 min  costo total 17255177528.529377
+21:39 lanzada CEN outputs_libre (libre 42 GB)
+PELP_N1  libre             código 0    6.0 min  costo total 15954940259.281498
+21:42 lanzada PELP_E2 outputs_libre (libre 42 GB)
+CEN      libre             código 0    5.8 min  costo total 16172506644.160227
+PELP_E2  libre             código 0    5.3 min  costo total 15244549972.288416
+fin 21:48

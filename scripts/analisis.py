@@ -10,10 +10,10 @@ Escribe en resultados/tablas/:
   - inversiones_por_tecnologia.csv       MW construidos en cada período: comprometidos y decididos por el modelo
   - inversiones_libre_menos_base.csv     MW construidos por grupo, base y libre, y su diferencia por período
   - transmision_ampliaciones.csv         MW ampliados por corredor y período, e inversión overnight
-  - transmision_libre_menos_base.csv     ampliación del horizonte (2025-2050) por corredor, base y libre, y su diferencia
+  - transmision_libre_menos_base.csv     ampliación del horizonte por corredor, base y libre, y su diferencia
   - expansion_por_zona.csv               MW nuevos de generación y almacenamiento por zona y período
-  - expansion_zona_libre_menos_base.csv  MW nuevos del horizonte (2025-2050) por zona, base y libre, y su diferencia
-  - expansion_por_macrozona.csv          MW nuevos del horizonte (2025-2050) por macrozona, en los 9 casos
+  - expansion_zona_libre_menos_base.csv  MW nuevos del horizonte por zona, base y libre, y su diferencia
+  - expansion_por_macrozona.csv          MW nuevos del horizonte por macrozona, en los 9 casos
   - emisiones_vertimiento.csv            emisiones, demanda, vertimiento y energía no suministrada por período
   - balance_por_macrozona.csv            inyección, demanda y exportación neta de energía por macrozona y período
   - precios_zonales.csv                  precio de una carga plana por zona y período, en los 9 casos
@@ -25,16 +25,23 @@ Solo lee archivos del repositorio, con rutas relativas a su raíz: casos/<CASO>/
 casos/<CASO>/outputs_<modo>. No usa las salidas horarias pesadas (dispatch.csv y otras), que no están
 en el repositorio: usa los resúmenes anuales, gen_cap.csv, BuildGen.csv, BuildTx.csv, SpillHydro.csv
 y load_balance.csv.
-Uso: python -I scripts/analisis.py
+Uso: python -I scripts/analisis.py [--casos casos_sensibilidad/<nombre> --salida resultados/sensibilidad/<nombre>/tablas]
 """
+import argparse
 import re
 from pathlib import Path
 
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[1]
-CASOS = RAIZ / 'casos'
-SALIDA = RAIZ / 'resultados' / 'tablas'
+# Por defecto, los casos de referencia; con --casos y --salida, un juego de sensibilidad, p. ej.
+#   --casos casos_sensibilidad/capex_eolica_10 --salida resultados/sensibilidad/capex_eolica_10/tablas
+parser = argparse.ArgumentParser()
+parser.add_argument('--casos', default='casos', help='carpeta de casos, relativa a la raíz del repositorio')
+parser.add_argument('--salida', default='resultados/tablas', help='carpeta de salida, relativa a la raíz')
+args = parser.parse_args()
+CASOS = RAIZ / args.casos
+SALIDA = RAIZ / args.salida
 SALIDA.mkdir(parents=True, exist_ok=True)
 
 ESCENARIOS = ['PELP_E2', 'CEN', 'PELP_N1', 'PROPIO']   # de menor a mayor demanda de data centers
@@ -195,7 +202,7 @@ def periodo_de(anio):
     return None
 
 
-print('Tablas de análisis en resultados/tablas:')
+print(f'Tablas de análisis en {SALIDA.relative_to(RAIZ).as_posix()}:')
 guardar(zonas, 'zonas.csv')
 
 
@@ -233,8 +240,8 @@ guardar(escenarios_dc, 'escenarios_dc.csv')
 # Resumen por escenario: ahorro de ubicar bien (base - libre), por MWh de data centers y por MWh
 # reubicable, ambos con la energía en VP del año base (la misma tasa con que Switch descuenta los costos).
 resumen_dc = escenarios_dc.groupby('escenario', sort=False).agg(
-    **{f'dc_{PERIODOS[0]}_MW': ('dc_total_MW', 'first')}, dc_2050_MW=('dc_total_MW', 'last'),
-    reubicable_2050_MW=('dc_reubicable_MW', 'last'), reubicable_2050_pct=('dc_reubicable_pct', 'last'),
+    **{f'dc_{PERIODOS[0]}_MW': ('dc_total_MW', 'first')}, dc_ultimo_MW=('dc_total_MW', 'last'),
+    reubicable_ultimo_MW=('dc_reubicable_MW', 'last'), reubicable_ultimo_pct=('dc_reubicable_pct', 'last'),
     energia_dc_vp_TWh=('dc_energia_vp_TWh', 'sum'), energia_reubicable_vp_TWh=('dc_reubicable_vp_TWh', 'sum'))
 resumen_dc['costo_base_MMUSD'] = [costo_total[(e, 'base')] for e in resumen_dc.index]
 resumen_dc['costo_libre_MMUSD'] = [costo_total[(e, 'libre')] for e in resumen_dc.index]
@@ -293,7 +300,9 @@ construcciones = []
 for e, m in CASOS_MODOS:
     obra = leer(e, m, 'BuildGen.csv')
     obra.columns = ['proyecto', 'anio', 'MW']
-    obra = obra[obra['anio'] >= PERIODOS[0]].copy()
+    # Solo lo que se construye dentro del horizonte: BuildGen trae también obras comprometidas con año posterior
+    # al último período (p. ej., co-combustión con amoníaco en 2040 y 2050), que no operan en el horizonte.
+    obra = obra[(obra['anio'] >= PERIODOS[0]) & (obra['anio'] <= periodos['period_end'].max())].copy()
     energia = leer(e, m, 'BuildStorageEnergy.csv')
     energia.columns = ['proyecto', 'anio', 'MWh']
     obra = obra.merge(energia, on=['proyecto', 'anio'], how='left').fillna({'MWh': 0.0})

@@ -1,0 +1,46 @@
+escenario,modo,macrozona,orden,generacion_MW,almacenamiento_MW
+CEN,base,Norte Grande,1,15584.227,6811.978
+CEN,base,Norte Chico,2,4522.179,2373.0
+CEN,base,Centro,3,2278.606,935.0
+CEN,base,Centro-Sur,4,5395.209,410.0
+CEN,base,Sur,5,2932.824,37.5
+CEN,libre,Norte Grande,1,14986.432,6627.143
+CEN,libre,Norte Chico,2,4537.198,2373.0
+CEN,libre,Centro,3,2311.899,935.0
+CEN,libre,Centro-Sur,4,5697.915,410.0
+CEN,libre,Sur,5,3149.645,37.5
+PELP_E2,base,Norte Grande,1,14944.668,6534.2
+PELP_E2,base,Norte Chico,2,4446.072,2373.0
+PELP_E2,base,Centro,3,1771.468,935.0
+PELP_E2,base,Centro-Sur,4,5262.442,410.0
+PELP_E2,base,Sur,5,2932.525,37.5
+PELP_E2,libre,Norte Grande,1,14835.352,6534.2
+PELP_E2,libre,Norte Chico,2,4379.618,2373.0
+PELP_E2,libre,Centro,3,1771.468,935.0
+PELP_E2,libre,Centro-Sur,4,5382.39,410.0
+PELP_E2,libre,Sur,5,2955.864,37.5
+PELP_N1,base,Norte Grande,1,16399.86,6811.978
+PELP_N1,base,Norte Chico,2,4632.91,2373.0
+PELP_N1,base,Centro,3,1817.354,935.0
+PELP_N1,base,Centro-Sur,4,5500.888,410.0
+PELP_N1,base,Sur,5,2908.445,37.5
+PELP_N1,libre,Norte Grande,1,15956.889,6658.291
+PELP_N1,libre,Norte Chico,2,4279.721,2373.0
+PELP_N1,libre,Centro,3,1802.754,935.0
+PELP_N1,libre,Centro-Sur,4,5825.763,410.0
+PELP_N1,libre,Sur,5,3541.437,37.5
+PROPIO,base,Norte Grande,1,18391.455,7757.32
+PROPIO,base,Norte Chico,2,5266.657,2373.0
+PROPIO,base,Centro,3,2744.572,935.0
+PROPIO,base,Centro-Sur,4,6052.244,410.0
+PROPIO,base,Sur,5,2878.75,37.5
+PROPIO,libre,Norte Grande,1,16617.873,6811.978
+PROPIO,libre,Norte Chico,2,4904.085,2373.0
+PROPIO,libre,Centro,3,2650.919,935.0
+PROPIO,libre,Centro-Sur,4,6532.188,410.0
+PROPIO,libre,Sur,5,4426.989,37.5
+SIN_DC,base,Norte Grande,1,14664.52,6534.2
+SIN_DC,base,Norte Chico,2,4303.61,2373.0
+SIN_DC,base,Centro,3,1720.012,935.0
+SIN_DC,base,Centro-Sur,4,5279.959,410.0
+SIN_DC,base,Sur,5,2684.212,37.5

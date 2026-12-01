@@ -13,6 +13,25 @@ Cada afirmación de las tres láminas de anexo se mapea a su sección en los doc
 
 La búsqueda literal no prueba que la cifra esté en el contexto correcto. Eso se revisó a mano en las tablas de abajo.
 
+## Cambios del 30-nov-2026 (horizonte 2035)
+
+Las cifras nuevas salen de las entradas de los casos con horizonte 2035 (`casos\SIN_DC\inputs\` una vez copiados al repositorio; hoy en `proyecto-dc-pelp\modelo_switch\casos_2035\`) y de los registros de Gurobi; se comprobaron contra esos archivos. Las tablas de abajo siguen valiendo para lo demás; donde dicen 6 días, siete períodos o impuesto hasta 35 USD/t, manda esta sección.
+
+| Afirmación | Fuente |
+|---|---|
+| 4 períodos: 2025 (2025–2026), 2027 (2027–2029), 2030 (2030–2032) y 2033 (2033–2035); VP a 2025; tasa de 6 % | `periods.csv`; `financials.csv` |
+| 12 días típicos de 24 h por período, uno por mes (288 h por año), como AMEBA | `timeseries.csv` (48 series de 24 h); D §2 (AMEBA representa cada mes con un día de 24 bloques) |
+| Sin inversión en 2025–2026; desde 2027 decide el modelo; flota real como costo hundido | `gen_build_costs.csv` (en 2025 solo hay filas predeterminadas); `trans_build_limits.csv` (tope 0 en 2025); anexo de flota real y `anexo_flota_real.py` |
+| Se quitan las baterías de AMEBA desde 2025 y las 3 «ley» (2.000 MW) | `fuente\datos\bess_ameba_quitadas.csv`, comprobado por `anexo_flota_real.py` |
+| Impuesto al CO₂ promedio: 0; 3,33; 9 y 12,93 USD/t | `carbon_policies.csv` (0; 3,3333; 9,0000; 12,9333) |
+| AMEBA: 0 hasta 2027, 5 USD/t en 2028 y 2029, 8 en 2030 y 15,8 en 2035; 11 en 2033 | `co2_emission_tax.csv` de AMEBA (Carbono Neutralidad), año a año |
+| Reserva 551/407 MW; 113 proyectos elegibles; VOLL 650 USD/MWh | `reserva_requerimiento.csv`; `reserva_elegibles.csv` (113 filas); `lost_load_cost.csv` |
+| Programa lineal de 1,70 millones de restricciones, 1,48 millones de variables y 6,94 millones de coeficientes | registros de Gurobi de los 5 casos base: 1.697.203 filas, 1.483.682 columnas y 6.941.328 no ceros |
+| Unos 6 min por corrida | registro de las corridas: 5,5 a 5,8 min por caso base |
+| Tabla de traducción y réplica de AMEBA: versión con inicio en 2026, horizonte 2050 y 6 días típicos | V, introducción y §6 (la réplica no se repitió con las versiones posteriores) |
+| Entradas con horizonte 2035 verificadas de nuevo en forma independiente | verificación de entradas del 30-nov (modelo, `validacion\final_2035_entradas.md`) |
+| Optimalidad de la ubicación verificada con inicio en 2025 y horizonte 2050, no todavía con horizonte 2035 | V §6 |
+
 ---
 
 ## Lámina 1. Anexo: decisiones del modelo
