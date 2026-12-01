@@ -109,7 +109,6 @@ module.exports = {
     "Ministerio de Energía. (2026a). Planificación Energética de Largo Plazo 2028–2032: Informe preliminar.",
     "Ministerio de Energía. (2026b). Reporte de proyectos: junio 2026.",
     "Ministerio de Energía. (2026c). Reporte de proyectos en construcción e inversión en el sector energía: enero de 2024 a octubre de 2026 (34 reportes mensuales).",
-    "Newbery, D. (2026). Locating data centres efficiently in Britain – reformed transmission charging, energy subsidies or zonal pricing? (EPRG Working Paper 2623). University of Cambridge.",
     "Onodera, H., Shiraki, H., & Matsuhashi, K. (2026). Strategic data center siting can mitigate trade-offs between decarbonization and digitalization in Japan. Cell Reports Sustainability, 3(9), 100823.",
     "Shao, Z., Yu, N., & Wong, D. (2025). Stochastic long-term joint decarbonization planning for power systems and data centers: A case study in PJM. International Journal of Electrical Power & Energy Systems, 173, 111377.",
     "Shehabi, A., et al. (2024). 2024 United States data center energy usage report (LBNL-2001637). Lawrence Berkeley National Laboratory.",
